@@ -21,8 +21,8 @@
           </div>
 
           <!-- Right Section - Image -->
-          <div class="flex items-center justify-center lg:justify-end">
-            <img :src="image1" alt="Task Manager Obrázek" class="w-3/4" />
+          <div class="flex items-center justify-center lg:justify-end min-w-0 overflow-hidden">
+            <img :src="image1" alt="Task Manager Obrázek" class="w-full max-w-lg h-auto object-contain" />
           </div>
         </div>
       </div>
@@ -63,9 +63,9 @@
 <script>
 import Advantages from '@/components/Advantages.vue'
 import Features from '@/components/Features.vue'
-import image1 from '@/assets/product/TaskManager/1.png'
-import image2 from '@/assets/product/TaskManager/2.png'
-import image3 from '@/assets/product/TaskManager/3.png'
+import image1 from '@/assets/mockups/guest/showcase-six.png'
+import image2 from '@/assets/mockups/guest/dashboard.png'
+import image3 from '@/assets/mockups/guest/showcase-four.png'
 import HowItWorks from '@/components/HowItWorks.vue'
 import Benefits from '@/components/Benefits.vue'
 import Improvement from '@/components/Improvement.vue'

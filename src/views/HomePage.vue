@@ -9,7 +9,7 @@ const activeButton = ref('f&b')
     <section>
       <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
         <!-- Left Section - Text Content -->
-        <div class="space-y-4 sm:space-y-8">
+        <div class="space-y-4 sm:space-y-8 min-w-0">
           <h1
             class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight dark:text-white"
           >
@@ -36,10 +36,10 @@ const activeButton = ref('f&b')
         </div>
 
         <!-- Right Section - Image -->
-        <div class="flex justify-center lg:justify-start mt-8 lg:mt-0">
+        <div class="flex justify-center lg:justify-end mt-8 lg:mt-0 min-w-0 overflow-hidden">
           <img
-            src="../assets/home/image1.png"
-            class="max-w-full h-auto w-full lg:max-w-none"
+            src="../assets/mockups/guest/dashboard.png"
+            class="w-auto max-w-[min(100%,320px)] sm:max-w-[360px] max-h-[min(70vh,560px)] h-auto object-contain"
             alt="Hotel app mockup"
           />
         </div>
@@ -78,8 +78,8 @@ const activeButton = ref('f&b')
         <!-- Left Section - Image -->
         <div class="flex justify-center lg:justify-start order-2 lg:order-1">
           <img
-            src="../assets/home/image2.png"
-            class="max-w-full h-auto w-full lg:max-w-none"
+            src="../assets/mockups/guest/services-ordering.png"
+            class="w-full max-w-lg h-auto object-contain"
             alt="Mobile app interface"
           />
         </div>
@@ -387,8 +387,8 @@ const activeButton = ref('f&b')
         <!-- Right: Image -->
         <div class="flex justify-center lg:justify-end mt-8 lg:mt-0">
           <img
-            src="../assets/home/image3.png"
-            class="max-w-full h-auto w-full lg:max-w-none"
+            src="../assets/mockups/guest/showcase-four.png"
+            class="w-full max-w-lg h-auto object-contain"
             alt="Staff operations"
           />
         </div>
@@ -400,8 +400,8 @@ const activeButton = ref('f&b')
         <!-- Left: Image -->
         <div class="flex justify-center lg:justify-start order-2 lg:order-1">
           <img
-            src="../assets/home/image4.png"
-            class="max-w-full h-auto w-full lg:max-w-none"
+            src="../assets/mockups/guest/menu-home.png"
+            class="w-full max-w-lg h-auto object-contain"
             alt="Feedback analytics"
           />
         </div>
@@ -462,8 +462,8 @@ const activeButton = ref('f&b')
         <!-- Right: Image -->
         <div class="flex justify-center lg:justify-end mt-8 lg:mt-0">
           <img
-            src="../assets/home/image5.png"
-            class="max-w-full h-auto w-full lg:max-w-none"
+            src="../assets/mockups/guest/showcase-six.png"
+            class="w-full max-w-lg h-auto object-contain"
             alt="Branded guest experience"
           />
         </div>

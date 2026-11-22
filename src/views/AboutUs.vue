@@ -26,9 +26,9 @@
 
       <!-- Left side - Image -->
       <img
-        src="../assets/about/image1.png"
+        src="../assets/mockups/guest/dashboard.png"
         alt="Phone with app showcase"
-        class="box-content rounded-[1.875rem] w-full sm:w-[28rem] lg:w-[37.5rem] h-auto basis-1/2"
+        class="w-auto max-w-[min(100%,320px)] sm:max-w-[360px] max-h-[min(70vh,560px)] h-auto object-contain basis-1/2"
       />
     </section>
 
@@ -37,9 +37,9 @@
     >
       <!-- Right side - Image -->
       <img
-        src="../assets/about/image2.png"
+        src="../assets/mockups/guest/showcase-four.png"
         alt="Phone with app showcase"
-        class="box-content rounded-[1.875rem] w-full sm:w-[28rem] lg:w-[37.5rem] h-auto lg:h-[32rem] basis-1/2"
+        class="w-full max-w-lg h-auto object-contain basis-1/2"
       />
 
       <!-- Left side - Text -->
@@ -94,9 +94,9 @@
 
       <!-- Left side - Image -->
       <img
-        src="../assets/about/image3.png"
+        src="../assets/mockups/guest/detail-key-activities.png"
         alt="Phone with app showcase"
-        class="box-content rounded-[1.875rem] w-full sm:w-[28rem] lg:w-[37.5rem] h-auto basis-1/2"
+        class="w-full max-w-lg h-auto object-contain basis-1/2"
       />
     </section>
 

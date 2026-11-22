@@ -19,8 +19,12 @@
           </div>
 
           <!-- Right Section - Image -->
-          <div class="flex items-center justify-center lg:justify-end">
-            <img :src="image1" alt="City Center obrázek" class="w-4/5">
+          <div class="flex items-center justify-center lg:justify-end min-w-0 overflow-hidden">
+            <img
+              :src="image1"
+              alt="City Center obrázek"
+              class="w-auto max-w-[min(100%,320px)] sm:max-w-[360px] max-h-[min(70vh,560px)] h-auto object-contain"
+            >
           </div>
         </div>
       </div>
@@ -118,9 +122,9 @@
 
 <script>
 import HowItWorks from '@/components/HowItWorks.vue'
-import image1 from '@/assets/solutions/CityCenter/1.png'
-import image2 from '@/assets/solutions/CityCenter/2.png'
-import image3 from '@/assets/solutions/CityCenter/3.png'
+import image1 from '@/assets/mockups/guest/dashboard.png'
+import image2 from '@/assets/mockups/guest/home-services-rooms.png'
+import image3 from '@/assets/mockups/guest/showcase-six.png'
 import Benefits from '@/components/Benefits.vue'
 
 export default {

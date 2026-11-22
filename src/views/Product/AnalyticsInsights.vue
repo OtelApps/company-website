@@ -19,8 +19,12 @@
           </div>
 
           <!-- Right Section - Image -->
-          <div class="flex items-center justify-end">
-            <img :src="image1" alt="Analytics & Insights Obrázek" class="w-3/4">
+          <div class="flex items-center justify-end min-w-0 overflow-hidden">
+            <img
+              :src="image1"
+              alt="Analytics & Insights Obrázek"
+              class="w-auto max-w-[min(100%,320px)] sm:max-w-[360px] max-h-[min(70vh,560px)] h-auto object-contain"
+            >
           </div>
         </div>
       </div>
@@ -61,9 +65,9 @@
 <script>
 import Advantages from '@/components/Advantages.vue'
 import Features from '@/components/Features.vue'
-import image1 from '@/assets/product/Analytics/1.png'
-import image2 from '@/assets/product/Analytics/2.png'
-import image3 from '@/assets/product/Analytics/3.png'
+import image1 from '@/assets/mockups/guest/dashboard.png'
+import image2 from '@/assets/mockups/guest/showcase-four.png'
+import image3 from '@/assets/mockups/guest/showcase-six.png'
 import HowItWorks from '@/components/HowItWorks.vue'
 import Benefits from '@/components/Benefits.vue'
 
