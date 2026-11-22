@@ -2,7 +2,7 @@
   <main class="overflow-x-hidden">
     <!-- 1. Hero -->
     <section class="relative">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-20">
+      <div class="max-w-screen-2xl mx-auto page-gutter py-10 sm:py-14 lg:py-20">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div class="lg:col-span-5 space-y-6 lg:space-y-8">
             <p class="text-sm font-semibold uppercase tracking-wider text-[#f5a623]">{{ $t('webAdmin.hero.eyebrow') }}</p>
@@ -47,7 +47,7 @@
 
     <!-- 2. Úvodní „karta" -->
     <section class="border-y border-gray-100 bg-[#fafafa]">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="max-w-screen-2xl mx-auto page-gutter py-12 sm:py-16">
         <div class="max-w-4xl mx-auto text-center">
           <p class="text-base sm:text-lg md:text-xl text-gray-700 leading-relaxed">
             {{ $t('webAdmin.intro') }}
@@ -58,7 +58,7 @@
 
     <!-- 3. Content.png — práce s obsahem -->
     <section class="py-14 sm:py-20 lg:py-24 bg-white">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-screen-2xl mx-auto page-gutter">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <figure class="order-2 lg:order-1">
             <div class="rounded-2xl border border-gray-200 bg-gray-50 p-2 sm:p-3 shadow-lg">
@@ -103,7 +103,7 @@
 
     <!-- 4. O projektu (text, bez opakování stejného screenshotu) -->
     <section class="py-14 sm:py-20 lg:py-24 bg-[#f4f4f4]">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-screen-2xl mx-auto page-gutter">
         <div class="mx-auto max-w-3xl text-center mb-10 sm:mb-12">
           <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3">{{ $t('webAdmin.about.title') }}</h2>
           <p class="text-gray-600">{{ $t('webAdmin.about.subtitle') }}</p>
@@ -121,7 +121,7 @@
 
     <!-- 5. Tři pilíře -->
     <section class="py-14 sm:py-20 bg-white">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-screen-2xl mx-auto page-gutter">
         <div class="mx-auto max-w-2xl text-center mb-12 sm:mb-14">
           <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3">{{ $t('webAdmin.pillars.title') }}</h2>
           <p class="text-gray-600">{{ $t('webAdmin.pillars.subtitle') }}</p>
@@ -144,7 +144,7 @@
 
     <!-- 6. Galerie obou pohledů -->
     <section class="py-12 sm:py-16 bg-[#f4f4f4] border-t border-gray-200/60">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-screen-2xl mx-auto page-gutter">
         <h2 class="text-xl sm:text-2xl font-bold text-gray-900 text-center mb-8 sm:mb-10">{{ $t('webAdmin.gallery.title') }}</h2>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
           <figure class="group rounded-2xl border border-gray-200 bg-white p-3 shadow-sm overflow-hidden">
@@ -171,7 +171,7 @@
 
     <!-- 7. Technologie + CTA -->
     <section class="py-14 sm:py-20 bg-white">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-screen-2xl mx-auto page-gutter">
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8 items-stretch">
           <article
             class="lg:col-span-2 rounded-2xl border border-gray-200 bg-gradient-to-br from-[#fafafa] to-white p-8 sm:p-10 flex flex-col sm:flex-row gap-8 items-start"

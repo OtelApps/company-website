@@ -1,7 +1,7 @@
 <template>
   <main>
     <section>
-      <div class="max-w-screen-2xl mx-auto px-8 py-8 sm:py-12 lg:py-16">
+      <div class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <!-- Left Section - Text Content -->
           <div class="space-y-6">
@@ -23,7 +23,7 @@
             <img
               :src="image1"
               alt="Boutigues obrázek"
-              class="w-auto max-w-[min(100%,320px)] sm:max-w-[360px] max-h-[min(70vh,560px)] h-auto object-contain"
+              class="w-auto max-w-[min(100%,400px)] sm:max-w-[440px] max-h-[min(80vh,720px)] h-auto object-contain"
             />
           </div>
         </div>
@@ -31,7 +31,7 @@
     </section>
 
     <section class="py-16 bg-[#f4f4f4]">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-screen-2xl mx-auto page-gutter">
         <div class="text-center mb-12">
           <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
             {{ $t('boutiques.features.title') }}
@@ -66,15 +66,15 @@
 
     <!-- Key Functions Section -->
     <section class="py-16">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-5 gap-12 items-center">
+      <div class="max-w-screen-2xl mx-auto page-gutter">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <!-- Left visual placeholder -->
-          <div class="lg:col-span-2 flex items-center justify-center">
+          <div class="flex items-center justify-center min-w-0">
             <img :src="image2" alt="Boutigues obrázek" class="w-full" />
           </div>
 
           <!-- Right content: title, subtitle, features -->
-          <div class="lg:col-span-3 px-4">
+          <div class="min-w-0">
             <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
               {{ $t('boutiques.keyFunctions.title') }}
             </h2>

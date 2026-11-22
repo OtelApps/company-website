@@ -4,7 +4,7 @@
     class="border-b not-dark:border-gray-200 bg-white transition-transform duration-300 ease-out dark:bg-[#16171A]"
     :style="{ position: 'sticky', top: 0, zIndex: 50, transform: headerTransform }"
   >
-    <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-screen-2xl mx-auto page-gutter">
       <div class="flex justify-between items-center py-3 sm:py-4">
         <div class="flex items-center">
           <router-link to="/">
@@ -183,6 +183,7 @@
 
           <!-- Log in button -->
           <router-link
+            v-if="showLogin"
             to=""
             class="border border-gray-300 text-gray-700 px-2 md:px-3 lg:px-4 py-2 rounded-md not-dark:hover:bg-gray-50 transition-colors text-xs md:text-sm cursor-pointer dark:text-white whitespace-nowrap"
           >
@@ -503,6 +504,7 @@
         <!-- Buttons -->
         <div class="mt-8 space-y-4">
           <router-link
+            v-if="showLogin"
             to=""
             @click="closeMobileMenu"
             class="block w-full border border-black text-gray-900 text-center px-4 py-3 bg-white transition-colors text-base mb-5"
@@ -526,7 +528,7 @@
       class="hidden md:block absolute left-0 right-0 z-40 bg-white dark:bg-[#16171A] border-t border-b not-dark:border-gray-300 shadow-lg"
       @click.stop
     >
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="max-w-screen-2xl mx-auto page-gutter py-6">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
           <!-- Ecosystem -->
           <div>
@@ -652,7 +654,7 @@
       class="hidden md:block absolute left-0 right-0 z-40 bg-white dark:bg-[#16171A] border-t border-b not-dark:border-gray-300 shadow-lg"
       @click.stop
     >
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="max-w-screen-2xl mx-auto page-gutter py-6">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
           <!-- Ecosystem -->
           <div>
@@ -709,6 +711,8 @@ export default {
       isSolutionsOpen: false,
       isLangMenuOpen: false,
       localeOptions,
+      // Přihlášení zatím není hotové – tlačítko je skryté. Pro zobrazení stačí přepnout na true.
+      showLogin: false,
       headerTransform: 'none',
       lastScrollY: 0,
       ticking: false,

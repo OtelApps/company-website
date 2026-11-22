@@ -1,7 +1,7 @@
 <template>
   <main>
     <!-- Hero -->
-    <section class="max-w-screen-2xl mx-auto px-8 py-8 sm:py-12 lg:py-16">
+    <section class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
       <div class="max-w-4xl">
         <section class="space-y-6">
           <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
@@ -21,7 +21,7 @@
 
     <!-- Features -->
     <section class="py-16 bg-[#f4f4f4]">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-screen-2xl mx-auto page-gutter">
         <header class="text-center mb-12">
           <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
             {{ $t('guestApp.features.title') }}
@@ -135,7 +135,7 @@
     </section>
 
     <!-- Access Methods -->
-    <section class="max-w-screen-2xl mx-auto px-7 py-12 sm:py-12 lg:py-32">
+    <section class="max-w-screen-2xl mx-auto page-gutter py-12 sm:py-12 lg:py-32">
       <header class="sm:text-center mb-12">
         <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
           {{ $t('guestApp.accessMethods.title') }}
@@ -210,7 +210,7 @@
 
     <!-- Why Choose -->
     <section class="py-12 bg-[#f4f4f4]">
-      <div class="max-w-screen-2xl mx-auto px-7 py-8 sm:py-12 lg:py-16">
+      <div class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <!-- Left Section - Text Content -->
           <section class="space-y-8">
@@ -292,14 +292,14 @@
 
           <!-- Right Section - Image -->
           <figure class="flex items-center justify-center">
-            <img src="../../assets/mockups/guest/showcase-six.png" alt="Guest app page image" class="w-full max-w-lg h-auto object-contain">
+            <img src="../../assets/mockups/guest/showcase-six.png" alt="Guest app page image" class="w-full h-auto object-contain">
           </figure>
         </div>
       </div>
     </section>
 
     <!-- Explore More -->
-    <section class="max-w-screen-2xl mx-auto px-7 py-12 sm:py-12 lg:py-32">
+    <section class="max-w-screen-2xl mx-auto page-gutter py-12 sm:py-12 lg:py-32">
       <header class="sm:text-center mb-12">
         <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 not-sm:mr-4">
           {{ $t('guestApp.exploreMore.title') }}

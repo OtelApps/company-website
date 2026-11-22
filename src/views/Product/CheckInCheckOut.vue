@@ -1,7 +1,7 @@
 <template>
   <main>
     <!-- Hero Section -->
-    <section class="max-w-screen-2xl mx-auto px-8 py-8 sm:py-12 lg:py-16">
+    <section class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <!-- Left Section - Text -->
         <section class="space-y-6">
@@ -52,7 +52,7 @@
 
     <!-- Timeline of Flow (Vertical Split Layout) -->
     <section class="py-20 bg-gray-900 text-white">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-screen-2xl mx-auto page-gutter">
         <div class="text-center mb-16">
           <h2 class="text-3xl md:text-4xl font-bold mb-4">{{ $t('checkInCheckOut.timeline.title') }}</h2>
           <p class="text-gray-400 max-w-2xl mx-auto text-base sm:text-lg">{{ $t('checkInCheckOut.timeline.subtitle') }}</p>
@@ -91,7 +91,7 @@
 
     <!-- Stat box and feature blocks (Split Screen Layout) -->
     <section class="py-20 bg-gray-50">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-screen-2xl mx-auto page-gutter">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 max-w-5xl mx-auto items-center">
 
           <!-- Statistics Card -->
@@ -138,7 +138,7 @@
     </section>
 
     <!-- Explore More -->
-    <section class="max-w-screen-2xl mx-auto px-7 py-12 sm:py-12 lg:py-32">
+    <section class="max-w-screen-2xl mx-auto page-gutter py-12 sm:py-12 lg:py-32">
       <header class="sm:text-center mb-12">
         <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 not-sm:mr-4">
           {{ $t('common.exploreMore.title') }}

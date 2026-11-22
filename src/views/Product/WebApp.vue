@@ -2,7 +2,7 @@
   <main>
     <!-- Hero -->
     <section>
-      <div class="max-w-screen-2xl mx-auto px-8 py-8 sm:py-12 lg:py-16">
+      <div class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div class="space-y-6">
             <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
@@ -22,7 +22,7 @@
             <img
               :src="image1"
               :alt="$t('webApp.preview.screens.0')"
-              class="w-auto max-w-[min(100%,320px)] sm:max-w-[360px] max-h-[min(70vh,560px)] h-auto object-contain"
+              class="w-auto max-w-[min(100%,400px)] sm:max-w-[440px] max-h-[min(80vh,720px)] h-auto object-contain"
             />
           </div>
         </div>
@@ -31,7 +31,7 @@
 
     <!-- App preview -->
     <section class="py-16 bg-[#f4f4f4]">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-screen-2xl mx-auto page-gutter">
         <header class="text-center mb-12">
           <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
             {{ $t('webApp.preview.title') }}
@@ -50,7 +50,7 @@
             <img
               :src="screen.src"
               :alt="screen.label"
-              class="w-auto max-w-full max-h-[min(70vh,520px)] h-auto object-contain rounded-2xl shadow-lg"
+              class="w-auto max-w-full max-h-[min(80vh,680px)] h-auto object-contain rounded-2xl shadow-lg"
             />
             <figcaption class="mt-4 text-sm sm:text-base font-semibold text-gray-900 text-center">
               {{ screen.label }}

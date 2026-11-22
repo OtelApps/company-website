@@ -1,7 +1,7 @@
 <template>
   <main>
     <section>
-      <div class="max-w-screen-2xl mx-auto px-8 py-8 sm:py-12 lg:py-16">
+      <div class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <!-- Left Section - Text Content -->
           <div class="space-y-6">
@@ -23,7 +23,7 @@
             <img
               :src="image1"
               alt="Analytics & Insights Obrázek"
-              class="w-auto max-w-[min(100%,320px)] sm:max-w-[360px] max-h-[min(70vh,560px)] h-auto object-contain"
+              class="w-auto max-w-[min(100%,400px)] sm:max-w-[440px] max-h-[min(80vh,720px)] h-auto object-contain"
             >
           </div>
         </div>

@@ -1,7 +1,7 @@
 <template>
   <main>
     <section>
-      <div class="max-w-screen-2xl mx-auto px-8 py-8 sm:py-12 lg:py-16">
+      <div class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <!-- Left Section - Text Content -->
           <div class="space-y-6">
@@ -22,7 +22,7 @@
 
           <!-- Right Section - Image -->
           <div class="flex items-center justify-center lg:justify-end min-w-0 overflow-hidden">
-            <img :src="image1" alt="Task Manager Obrázek" class="w-full max-w-lg h-auto object-contain" />
+            <img :src="image1" alt="Task Manager Obrázek" class="w-full h-auto object-contain" />
           </div>
         </div>
       </div>

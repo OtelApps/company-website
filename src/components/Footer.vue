@@ -24,7 +24,7 @@ const currentYear = new Date().getFullYear();
 <template>
   <footer class="bg-white dark:bg-[#16171A] text-gray-800 mt-16 sm:mt-20 lg:mt-24">
     <!-- Newsletter -->
-    <section class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 hidden">
+    <section class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-10 hidden">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 sm:gap-6">
         <div>
           <h3 class="text-base sm:text-lg font-semibold dark:text-white">Join our newsletter</h3>
@@ -60,7 +60,7 @@ const currentYear = new Date().getFullYear();
     <hr class="border-gray-800 w-full mx-auto" />
 
     <!-- Links columns -->
-    <section class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+    <section class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12">
       <div
         class="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 lg:gap-10"
       >
@@ -219,7 +219,7 @@ const currentYear = new Date().getFullYear();
 
     <!-- Bottom bar -->
     <section
-      class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6 flex flex-col sm:flex-row items-center justify-between gap-4"
+      class="max-w-screen-2xl mx-auto page-gutter py-4 sm:py-6 flex flex-col sm:flex-row items-center justify-between gap-4"
     >
       <img src="../assets/logo_text.jpg" alt="OtelApps logo" class="h-10 md:h-15 lg:h-20 w-auto" />
 

@@ -24,9 +24,9 @@ const { values, errors, status, honeypot, field, errorId, submit, startOver } = 
   <div class="relative min-h-screen bg-white font-sans antialiased">
     <div class="absolute top-0 left-0 w-full h-[35%] md:h-[800px] lg:h-[600px] bg-[#383e42] z-0"></div>
 
-    <main class="relative z-10 max-w-screen-2xl mx-auto px-6 sm:px-8">
+    <main class="relative z-10 max-w-screen-2xl mx-auto page-gutter">
       <article class="flex flex-col lg:flex-row min-h-screen lg:items-start pt-12 lg:pt-24">
-        <section class="text-white w-full lg:w-1/2 px-4 md:px-10 lg:px-16 mb-12 lg:mb-0">
+        <section class="text-white w-full lg:w-1/2 lg:pt-16 lg:pr-16 mb-12 lg:mb-0">
           <div class="max-w-2xl">
             <h1 class="text-3xl md:text-4xl font-bold mb-6 leading-tight">
               {{ $t('bookDemo.title') }}
@@ -39,7 +39,7 @@ const { values, errors, status, honeypot, field, errorId, submit, startOver } = 
 
         <!-- Right side - Dark Grey Background with Form -->
         <section
-          class="py-12 md:py-16 px-4 sm:px-6 md:px-10 lg:px-16 lg:w-1/2 flex items-center"
+          class="py-12 md:py-16 lg:pl-16 lg:w-1/2 flex items-center"
         >
           <div class="w-full max-w-2xl mx-auto">
             <div

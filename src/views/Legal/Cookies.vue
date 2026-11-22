@@ -25,7 +25,7 @@ function formatDate(date, locale) {
   <div class="relative bg-white font-sans antialiased">
     <div class="absolute top-0 left-0 w-full h-[320px] md:h-[380px] bg-[#383e42] z-0"></div>
 
-    <main class="relative z-10 max-w-screen-2xl mx-auto px-6 sm:px-8">
+    <main class="relative z-10 max-w-screen-2xl mx-auto page-gutter">
       <header class="pt-12 lg:pt-24 pb-10 md:pb-14 px-4 md:px-10 lg:px-16 text-white">
         <div class="max-w-4xl">
           <h1 class="text-3xl md:text-4xl font-bold mb-6 leading-tight">
