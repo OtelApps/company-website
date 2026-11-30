@@ -5,7 +5,7 @@ const activeButton = ref('f&b')
 </script>
 
 <template>
-  <main class="max-w-screen-2xl mx-auto px-8 py-8 sm:py-12 lg:py-16">
+  <main class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
     <section>
       <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
         <!-- Left Section - Text Content -->
@@ -28,18 +28,19 @@ const activeButton = ref('f&b')
             {{ $t('homepage.section1.desc') }}
           </p>
 
-          <button
-            class="w-12/12 sm:w-auto mx-auto sm:mx-0 bg-white text-black border border-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold cursor-pointer"
+          <router-link
+            to="/Contact#contact-form"
+            class="inline-block text-center w-12/12 sm:w-auto mx-auto sm:mx-0 bg-white text-black border border-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold cursor-pointer"
           >
             {{ $t('homepage.section1.button') }}
-          </button>
+          </router-link>
         </div>
 
         <!-- Right Section - Image -->
         <div class="flex justify-center lg:justify-end mt-8 lg:mt-0 min-w-0 overflow-hidden">
           <img
             src="../assets/mockups/guest/dashboard.png"
-            class="w-auto max-w-[min(100%,320px)] sm:max-w-[360px] max-h-[min(70vh,560px)] h-auto object-contain"
+            class="w-auto max-w-[min(100%,400px)] sm:max-w-[440px] max-h-[min(80vh,720px)] h-auto object-contain"
             alt="Hotel app mockup"
           />
         </div>
@@ -79,7 +80,7 @@ const activeButton = ref('f&b')
         <div class="flex justify-center lg:justify-start order-2 lg:order-1">
           <img
             src="../assets/mockups/guest/services-ordering.png"
-            class="w-full max-w-lg h-auto object-contain"
+            class="w-full h-auto object-contain"
             alt="Mobile app interface"
           />
         </div>
@@ -93,7 +94,7 @@ const activeButton = ref('f&b')
           </h2>
 
           <!-- Buttons -->
-          <div class="flex flex-col sm:flex-row gap-4 sm:gap-6">
+          <div class="flex flex-col sm:flex-row sm:flex-wrap gap-4 sm:gap-6">
             <button
               @click="activeButton = 'f&b'"
               :class="[
@@ -388,7 +389,7 @@ const activeButton = ref('f&b')
         <div class="flex justify-center lg:justify-end mt-8 lg:mt-0">
           <img
             src="../assets/mockups/guest/showcase-four.png"
-            class="w-full max-w-lg h-auto object-contain"
+            class="w-full h-auto object-contain"
             alt="Staff operations"
           />
         </div>
@@ -401,7 +402,7 @@ const activeButton = ref('f&b')
         <div class="flex justify-center lg:justify-start order-2 lg:order-1">
           <img
             src="../assets/mockups/guest/menu-home.png"
-            class="w-full max-w-lg h-auto object-contain"
+            class="w-full h-auto object-contain"
             alt="Feedback analytics"
           />
         </div>
@@ -463,14 +464,14 @@ const activeButton = ref('f&b')
         <div class="flex justify-center lg:justify-end mt-8 lg:mt-0">
           <img
             src="../assets/mockups/guest/showcase-six.png"
-            class="w-full max-w-lg h-auto object-contain"
+            class="w-full h-auto object-contain"
             alt="Branded guest experience"
           />
         </div>
       </div>
     </section>
     <section class="py-16 sm:py-20 lg:py-24">
-      <div class="max-w-screen-2xl mx-auto lg:px-8">
+      <div class="max-w-screen-2xl mx-auto">
         <div class="lg:text-center max-w-5xl mx-auto space-y-4 sm:space-y-8">
           <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-white">
             {{ $t('homepage.section7.title') }}

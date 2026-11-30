@@ -1,9 +1,9 @@
 <script></script>
 
 <template>
-  <main class="max-w-screen-2xl mx-auto px-8 py-8 sm:py-12 lg:py-16">
+  <main class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
     <section
-      class="flex flex-col lg:flex-row justify-around items-center gap-8 sm:gap-10 lg:gap-8 mb-24 lg:mb-80 mt-8 sm:mt-16 lg:mt-24"
+      class="flex flex-col lg:flex-row justify-around items-center gap-8 sm:gap-10 lg:gap-8 mb-24"
     >
       <!-- Right side - Text -->
       <div class="flex-auto flex-col basis-1/2 space-y-4 sm:space-y-8">
@@ -28,18 +28,18 @@
       <img
         src="../assets/mockups/guest/dashboard.png"
         alt="Phone with app showcase"
-        class="w-auto max-w-[min(100%,320px)] sm:max-w-[360px] max-h-[min(70vh,560px)] h-auto object-contain basis-1/2"
+        class="w-auto max-w-[min(100%,400px)] sm:max-w-[440px] max-h-[min(80vh,720px)] h-auto object-contain lg:object-right basis-1/2"
       />
     </section>
 
     <section
-      class="flex flex-col lg:flex-row justify-around items-center gap-8 sm:gap-10 lg:gap-8 mb-24 lg:mb-80 mt-8 sm:mt-16 lg:mt-24"
+      class="flex flex-col lg:flex-row justify-around items-center gap-8 sm:gap-10 lg:gap-8 mb-24 mt-8 sm:mt-16 lg:mt-24"
     >
       <!-- Right side - Image -->
       <img
         src="../assets/mockups/guest/showcase-four.png"
         alt="Phone with app showcase"
-        class="w-full max-w-lg h-auto object-contain basis-1/2"
+        class="w-full min-w-0 h-auto object-contain basis-1/2"
       />
 
       <!-- Left side - Text -->
@@ -65,7 +65,7 @@
     </section>
 
     <section
-      class="flex flex-col lg:flex-row justify-around items-center gap-8 sm:gap-10 lg:gap-8 mb-24 lg:mb-80 mt-8 sm:mt-16 lg:mt-24"
+      class="flex flex-col lg:flex-row justify-around items-center gap-8 sm:gap-10 lg:gap-8 mb-24 mt-8 sm:mt-16 lg:mt-24"
     >
       <!-- Right side - Text -->
       <div class="flex-auto flex-col basis-1/2">
@@ -96,7 +96,7 @@
       <img
         src="../assets/mockups/guest/detail-key-activities.png"
         alt="Phone with app showcase"
-        class="w-full max-w-lg h-auto object-contain basis-1/2"
+        class="w-full min-w-0 h-auto object-contain basis-1/2"
       />
     </section>
 

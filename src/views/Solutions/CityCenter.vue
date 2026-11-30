@@ -1,7 +1,7 @@
 <template>
   <main>
     <section>
-      <div class="max-w-screen-2xl mx-auto px-8 py-8 sm:py-12 lg:py-16">
+      <div class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <!-- Left Section - Text Content -->
           <div class="space-y-6">
@@ -11,11 +11,12 @@
             <p class="text-base sm:text-lg text-gray-700 leading-relaxed">
               {{ $t('cityCenter.hero.desc') }}
             </p>
-            <button
-              class="w-12/12 sm:w-auto mx-auto sm:mx-0 bg-white text-black border border-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold cursor-pointer"
+            <router-link
+              to="/Contact#contact-form"
+              class="inline-block text-center w-12/12 sm:w-auto mx-auto sm:mx-0 bg-white text-black border border-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold cursor-pointer"
             >
             {{ $t('cityCenter.hero.button') }}
-            </button>
+            </router-link>
           </div>
 
           <!-- Right Section - Image -->
@@ -23,7 +24,7 @@
             <img
               :src="image1"
               alt="City Center obrázek"
-              class="w-auto max-w-[min(100%,320px)] sm:max-w-[360px] max-h-[min(70vh,560px)] h-auto object-contain"
+              class="w-auto max-w-[min(100%,400px)] sm:max-w-[440px] max-h-[min(80vh,720px)] h-auto object-contain"
             >
           </div>
         </div>
@@ -31,7 +32,7 @@
     </section>
 
     <section class="py-16 bg-[#f4f4f4]">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-screen-2xl mx-auto page-gutter">
         <div class="text-center mb-12">
           <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
             {{ $t('cityCenter.era.title') }}
@@ -63,15 +64,15 @@
 
     <!-- Key Functions Section -->
     <section class="py-16">
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-5 gap-12 items-center">
+      <div class="max-w-screen-2xl mx-auto page-gutter">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <!-- Left visual placeholder -->
-          <div class="lg:col-span-2 flex items-center justify-center">
+          <div class="flex items-center justify-center min-w-0">
             <img :src="image2" alt="City Center obrázek" class="w-full">
           </div>
 
           <!-- Right content: title, subtitle, features -->
-          <div class="lg:col-span-3 px-4">
+          <div class="min-w-0">
             <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">{{ $t('cityCenter.ecosystem.title') }}</h2>
             <p class="text-base sm:text-lg text-gray-600 mb-8 max-w-2xl">
               {{ $t('cityCenter.ecosystem.desc') }}

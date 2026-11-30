@@ -1,7 +1,7 @@
 <template>
   <main>
     <section>
-      <div class="max-w-screen-2xl mx-auto px-8 py-8 sm:py-12 lg:py-16">
+      <div class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <!-- Left Section - Text Content -->
           <div class="space-y-6">
@@ -13,16 +13,17 @@
             <p class="text-base sm:text-lg text-gray-700 leading-relaxed">
               {{ $t('taskManager.section1.desc') }}
             </p>
-            <button
-              class="w-12/12 sm:w-auto mx-auto sm:mx-0 bg-white text-black border border-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold cursor-pointer"
+            <router-link
+              to="/Contact#contact-form"
+              class="inline-block text-center w-12/12 sm:w-auto mx-auto sm:mx-0 bg-white text-black border border-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold cursor-pointer"
             >
               {{ $t('taskManager.section1.button') }}
-            </button>
+            </router-link>
           </div>
 
           <!-- Right Section - Image -->
           <div class="flex items-center justify-center lg:justify-end min-w-0 overflow-hidden">
-            <img :src="image1" alt="Task Manager Obrázek" class="w-full max-w-lg h-auto object-contain" />
+            <img :src="image1" alt="Task Manager Obrázek" class="w-full h-auto object-contain" />
           </div>
         </div>
       </div>

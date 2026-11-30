@@ -1,6 +1,6 @@
 <template>
-  <section class="py-16 px-6" :class="backgroundColor">
-    <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+  <section class="py-16" :class="backgroundColor">
+    <div class="max-w-screen-2xl mx-auto page-gutter">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <!-- Levá strana - title, subtitle a kroky -->
         <div>
@@ -31,8 +31,8 @@
 
         <!-- Pravá strana - obrázek -->
         <div class="flex justify-center lg:justify-end min-w-0 overflow-hidden">
-          <div class="relative w-full max-w-lg">
-            <img :src="image" :alt="imageAlt" class="w-full h-auto object-contain" />
+          <div class="relative w-full">
+            <img :src="image" :alt="imageAlt" class="w-full h-auto max-h-[min(80vh,720px)] object-contain lg:object-right" />
           </div>
         </div>
       </div>

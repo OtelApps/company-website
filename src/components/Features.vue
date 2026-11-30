@@ -1,10 +1,10 @@
 <template>
-  <section class="py-16 px-6">
-    <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+  <section class="py-16">
+    <div class="max-w-screen-2xl mx-auto page-gutter">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <!-- Left side - Image -->
         <div class="flex justify-center lg:justify-start min-w-0 overflow-hidden">
-          <img :src="imageSrc" :alt="imageAlt" class="w-full max-w-lg h-auto object-contain" />
+          <img :src="imageSrc" :alt="imageAlt" class="w-full h-auto max-h-[min(80vh,720px)] object-contain lg:object-left" />
         </div>
 
         <!-- Right side - Features -->

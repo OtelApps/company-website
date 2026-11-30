@@ -4,7 +4,7 @@
     class="border-b not-dark:border-gray-200 bg-white transition-transform duration-300 ease-out dark:bg-[#16171A]"
     :style="{ position: 'sticky', top: 0, zIndex: 50, transform: headerTransform }"
   >
-    <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-screen-2xl mx-auto page-gutter">
       <div class="flex justify-between items-center py-3 sm:py-4">
         <div class="flex items-center">
           <router-link to="/">
@@ -13,7 +13,7 @@
           </router-link>
 
           <!-- Desktop Navigation (grouped with logo) -->
-          <nav class="hidden md:flex items-center space-x-3 md:space-x-4 lg:space-x-8 ml-2 md:ml-4">
+          <nav class="hidden md:flex items-center space-x-2 lg:space-x-6 xl:space-x-8 ml-2 lg:ml-4">
             <button
               class="flex items-center space-x-1 cursor-pointer text-gray-700 hover:text-gray-900 text-xs md:text-sm lg:text-base dark:text-white"
               :class="{ 'font-bold': isProductActive }"
@@ -38,11 +38,11 @@
               {{ $t('header.nav.pricing') }}
             </router-link>
             <router-link
-              to="/Product/StayProgress"
+              to="/StayProgress"
               class="text-gray-700 hover:text-gray-900 text-xs md:text-sm lg:text-base dark:text-white whitespace-nowrap"
               :class="{ 'font-bold': isStayProgressActive }"
             >
-              Průběh pobytu
+              {{ $t('header.nav.stayProgress') }}
             </router-link>
             <router-link
               to="/AboutUs"
@@ -183,6 +183,7 @@
 
           <!-- Log in button -->
           <router-link
+            v-if="showLogin"
             to=""
             class="border border-gray-300 text-gray-700 px-2 md:px-3 lg:px-4 py-2 rounded-md not-dark:hover:bg-gray-50 transition-colors text-xs md:text-sm cursor-pointer dark:text-white whitespace-nowrap"
           >
@@ -191,7 +192,7 @@
 
           <!-- Book a demo button -->
           <router-link
-            to="/BookDemo"
+            to="/Contact#contact-form"
             class="border border-gray-300 text-gray-700 px-2 md:px-3 lg:px-4 py-2 rounded-md not-dark:hover:bg-gray-50 transition-colors text-xs md:text-sm cursor-pointer dark:text-white whitespace-nowrap"
           >
             {{ $t('header.nav.bookDemo') }}
@@ -324,9 +325,9 @@
                   <div class="flex items-start space-x-3">
                     <span class="material-symbols-outlined">admin_panel_settings</span>
                     <router-link to="/Product/WebAdmin" @click="closeMobileMenu" class="flex flex-col">
-                      <div class="font-medium text-gray-900 dark:text-white">WebAdmin pro obsluhu hotelu</div>
+                      <div class="font-medium text-gray-900 dark:text-white">{{ $t('header.menu.webAdmin.title') }}</div>
                       <p class="text-sm text-gray-600 dark:text-white">
-                        Jedno místo pro správu obsahu a služeb mobilní aplikace — bez chaosu v e-mailech a tabulkách.
+                        {{ $t('header.menu.webAdmin.desc') }}
                       </p>
                     </router-link>
                   </div>
@@ -392,22 +393,22 @@
                   <div class="flex items-start space-x-3">
                     <span class="material-symbols-outlined">chat_info</span>
                     <router-link to="/Product/VirtualReceptionist" @click="closeMobileMenu" class="flex flex-col text-left">
-                      <div class="font-medium text-gray-900 dark:text-white">Live chat + AI virtuální recepční</div>
-                      <p class="text-sm text-gray-600 dark:text-white">Buďte neustále ve spojení se svými hosty, kdykoliv to potřebují.</p>
+                      <div class="font-medium text-gray-900 dark:text-white">{{ $t('header.menu.liveChat.title') }}</div>
+                      <p class="text-sm text-gray-600 dark:text-white">{{ $t('header.menu.liveChat.desc') }}</p>
                     </router-link>
                   </div>
                   <div class="flex items-start space-x-3">
                     <span class="material-symbols-outlined">desktop_cloud</span>
                     <router-link to="/Product/CheckInCheckOut" @click="closeMobileMenu" class="flex flex-col text-left">
-                      <div class="font-medium text-gray-900 dark:text-white">Online check-in + check-out</div>
-                      <p class="text-sm text-gray-600 dark:text-white">Ušetřete čas svému personálu i hostům při příjezdu či odjezdu.</p>
+                      <div class="font-medium text-gray-900 dark:text-white">{{ $t('header.menu.checkInOut.title') }}</div>
+                      <p class="text-sm text-gray-600 dark:text-white">{{ $t('header.menu.checkInOut.desc') }}</p>
                     </router-link>
                   </div>
                   <div class="flex items-start space-x-3">
                     <span class="material-symbols-outlined">credit_card</span>
                     <router-link to="/Product/VirtualKey" @click="closeMobileMenu" class="flex flex-col text-left">
-                      <div class="font-medium text-gray-900 dark:text-white">Virtuální pokojová karta</div>
-                      <p class="text-sm text-gray-600 dark:text-white">Bez zbytečných karet, otevírejte pokoj i celý hotel jednoduše svým mobilem.</p>
+                      <div class="font-medium text-gray-900 dark:text-white">{{ $t('header.menu.virtualKey.title') }}</div>
+                      <p class="text-sm text-gray-600 dark:text-white">{{ $t('header.menu.virtualKey.desc') }}</p>
                     </router-link>
                   </div>
                 </div>
@@ -442,7 +443,7 @@
                     <router-link to="/Solution/Boutiques" @click="closeMobileMenu" class="flex flex-col">
                       <div class="font-medium text-gray-900 dark:text-white">{{ $t('header.menu.boutiqueHotels.title') }}</div>
                       <p class="text-sm text-gray-600 dark:text-white">
-                        {{ $t('menu.boutiqueHotels.desc') }}
+                        {{ $t('header.menu.boutiqueHotels.desc') }}
                       </p>
                     </router-link>
                   </div>
@@ -473,12 +474,12 @@
           </router-link>
 
           <router-link
-            to="/Product/StayProgress"
+            to="/StayProgress"
             @click="closeMobileMenu"
             class="block py-4 border-b border-gray-200 text-gray-900 text-base dark:text-white"
             :class="{ 'font-bold': isStayProgressActive }"
           >
-            Průběh pobytu
+            {{ $t('header.nav.stayProgress') }}
           </router-link>
 
           <router-link
@@ -503,6 +504,7 @@
         <!-- Buttons -->
         <div class="mt-8 space-y-4">
           <router-link
+            v-if="showLogin"
             to=""
             @click="closeMobileMenu"
             class="block w-full border border-black text-gray-900 text-center px-4 py-3 bg-white transition-colors text-base mb-5"
@@ -511,7 +513,7 @@
           </router-link>
 
           <router-link
-            to="/BookDemo"
+            to="/Contact#contact-form"
             @click="closeMobileMenu"
             class="block w-full bg-black dark:bg-white text-white dark:text-black text-center px-4 py-3 hover:bg-gray-900 transition-colors text-base cursor-pointer"
           >
@@ -526,7 +528,7 @@
       class="hidden md:block absolute left-0 right-0 z-40 bg-white dark:bg-[#16171A] border-t border-b not-dark:border-gray-300 shadow-lg"
       @click.stop
     >
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="max-w-screen-2xl mx-auto page-gutter py-6">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
           <!-- Ecosystem -->
           <div>
@@ -553,9 +555,9 @@
               <div class="flex items-start space-x-3">
                 <span class="material-symbols-outlined">admin_panel_settings</span>
                 <router-link to="/Product/WebAdmin" @click="isProductOpen = false" class="flex flex-col">
-                  <div class="font-medium text-gray-900 dark:text-white">WebAdmin pro obsluhu hotelu</div>
+                  <div class="font-medium text-gray-900 dark:text-white">{{ $t('header.menu.webAdmin.title') }}</div>
                   <p class="text-sm text-gray-600 dark:text-white">
-                    Jedno místo pro správu obsahu a služeb mobilní aplikace — bez chaosu v e-mailech a tabulkách.
+                    {{ $t('header.menu.webAdmin.desc') }}
                   </p>
                 </router-link>
               </div>
@@ -622,22 +624,22 @@
               <div class="flex items-start space-x-3">
                 <span class="material-symbols-outlined">chat_info</span>
                 <router-link to="/Product/VirtualReceptionist" @click="isProductOpen = false" class="flex flex-col text-left">
-                  <div class="font-medium text-gray-900 dark:text-white">Live chat + AI virtuální recepční</div>
-                  <p class="text-sm text-gray-600 dark:text-white">Buďte neustále ve spojení se svými hosty, kdykoliv to potřebují.</p>
+                  <div class="font-medium text-gray-900 dark:text-white">{{ $t('header.menu.liveChat.title') }}</div>
+                  <p class="text-sm text-gray-600 dark:text-white">{{ $t('header.menu.liveChat.desc') }}</p>
                 </router-link>
               </div>
               <div class="flex items-start space-x-3">
                 <span class="material-symbols-outlined">desktop_cloud</span>
                 <router-link to="/Product/CheckInCheckOut" @click="isProductOpen = false" class="flex flex-col text-left">
-                  <div class="font-medium text-gray-900 dark:text-white">Online check-in + check-out</div>
-                  <p class="text-sm text-gray-600 dark:text-white">Ušetřete čas svému personálu i hostům při příjezdu či odjezdu.</p>
+                  <div class="font-medium text-gray-900 dark:text-white">{{ $t('header.menu.checkInOut.title') }}</div>
+                  <p class="text-sm text-gray-600 dark:text-white">{{ $t('header.menu.checkInOut.desc') }}</p>
                 </router-link>
               </div>
               <div class="flex items-start space-x-3">
                 <span class="material-symbols-outlined">credit_card</span>
                 <router-link to="/Product/VirtualKey" @click="isProductOpen = false" class="flex flex-col text-left">
-                  <div class="font-medium text-gray-900 dark:text-white">Virtuální pokojová karta</div>
-                  <p class="text-sm text-gray-600 dark:text-white">Bez zbytečných karet, otevírejte pokoj i celý hotel jednoduše svým mobilem.</p>
+                  <div class="font-medium text-gray-900 dark:text-white">{{ $t('header.menu.virtualKey.title') }}</div>
+                  <p class="text-sm text-gray-600 dark:text-white">{{ $t('header.menu.virtualKey.desc') }}</p>
                 </router-link>
               </div>
             </div>
@@ -652,7 +654,7 @@
       class="hidden md:block absolute left-0 right-0 z-40 bg-white dark:bg-[#16171A] border-t border-b not-dark:border-gray-300 shadow-lg"
       @click.stop
     >
-      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="max-w-screen-2xl mx-auto page-gutter py-6">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
           <!-- Ecosystem -->
           <div>
@@ -709,6 +711,8 @@ export default {
       isSolutionsOpen: false,
       isLangMenuOpen: false,
       localeOptions,
+      // Přihlášení zatím není hotové – tlačítko je skryté. Pro zobrazení stačí přepnout na true.
+      showLogin: false,
       headerTransform: 'none',
       lastScrollY: 0,
       ticking: false,
@@ -731,7 +735,7 @@ export default {
       return this.$route.path === '/Pricing'
     },
     isStayProgressActive() {
-      return this.$route.path === '/Product/StayProgress'
+      return this.$route.path === '/StayProgress'
     },
     isAboutUsActive() {
       return this.$route.path === '/AboutUs'

@@ -7,7 +7,8 @@
       "aboutUs": "Über uns",
       "contact": "Kontakt",
       "login": "Anmelden",
-      "bookDemo": "Demo testen"
+      "bookDemo": "Demo vereinbaren",
+      "stayProgress": "Aufenthaltsverlauf"
     },
     "menu": {
       "ecosystem": "Ecosystem",
@@ -19,6 +20,10 @@
       "guestWebApp": {
         "title": "Gäste-Web-App",
         "desc": "Kein App-Download nötig. Gäste haben alles im Browser zur Hand."
+      },
+      "webAdmin": {
+        "title": "WebAdmin für das Hotelteam",
+        "desc": "Ein Ort für die Verwaltung von Inhalten und Diensten der mobilen App — ohne Chaos in E-Mails und Tabellen."
       },
       "hotelDirectory": {
         "title": "Hotelinformationen",
@@ -87,7 +92,8 @@
         "Live-Chat + KI-gestützter virtueller Rezeptionist",
         "Online-Check-in + Check-out",
         "Virtuelle Zimmerkarte",
-        "Reservierungen"
+        "Analytik und Statistiken",
+        "Aufenthaltsverlauf"
       ]
     },
     "button3": {
@@ -117,7 +123,7 @@
       "desc": "Mit unserer intuitiven mobilen App bieten wir Gästen ein Tool für einfache Kommunikation und den Zugriff auf Services. Wir stellen Hotels eine Weboberfläche zur Verfügung, die die Bearbeitung dieser Anfragen vereinfacht, interne Prozesse unterstützt, Kosten effektiv senkt, den Umsatz steigert und die Gästezufriedenheit erhöht.",
       "desc1": "Mit unserer intuitiven mobilen App bieten wir Gästen ein Tool für einfache Kommunikation und den Zugriff auf Services.",
       "desc2": "Wir stellen Hotels eine Weboberfläche zur Verfügung, die die Bearbeitung dieser Anfragen vereinfacht, interne Prozesse unterstützt, Kosten effektiv senkt, den Umsatz steigert und die Gästezufriedenheit erhöht.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "section2": {
       "title": "Steigern Sie den Umsatz Ihres Hotels und die Zufriedenheit Ihrer Gäste.",
@@ -255,8 +261,7 @@
       "message2": "Ihre Nachricht",
       "communication": "Ich bin damit einverstanden, Mitteilungen von OtelApps zu erhalten",
       "agreement": ["Ich akzeptiere", "Bedingungen und Bedingungen", "a", "Datenschutzrichtlinie"],
-      "button": "Absenden",
-      "errors": ["Nur Buchstaben eingeben", "Telefonnummer im internationalen Format eingeben"]
+      "button": "Absenden"
     }
   },
   "aboutUs": {
@@ -337,7 +342,7 @@
     "section1": {
       "title": "Digitaler Hotelguide",
       "desc": "Schaffen Sie einen digitalen Bereich für Ihre Gäste, in dem sie alles finden, was sie brauchen. Alle wichtigen Hotelinformationen sind an einem Ort, jederzeit zugänglich und aktuell.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "section2": {
       "title": "Virtueller Hotelguide",
@@ -401,7 +406,7 @@
     "section1": {
       "title": "Einfacheres Bestellen, höherer Umsatz",
       "desc": "Ermöglichen Sie Ihren Gästen, direkt über ihr Smartphone zu bestellen und zu bezahlen. Verbinden Sie Gästewünsche mit der Küche und sichern Sie sich mit schnellem und reibungslosem Service ein rasantes Umsatzwachstum in Ihrem Restaurant und Ihrer Lobbybar.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "section2": {
       "title": "Revolutionieren Sie Ihren Service",
@@ -475,7 +480,7 @@
     "section1": {
       "title": "Web-App für Gäste",
       "desc": "Belasten Sie Ihre Gäste nicht mit dem Herunterladen von Apps. Öffnen Sie einfach einen Webbrowser – und Ihr Gast hat alles zur Hand: Hotelinformationen, Bestellungen, Reservierungen und Feedback.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "preview": {
       "title": "Erlebnis wie in einer nativen App",
@@ -559,7 +564,7 @@
     "section1": {
       "title": "Reagieren Sie sofort auf negative Gästeerfahrungen",
       "desc": "Negative Bewertungen schmerzen, besonders solche, die Sie hätten verhindern können. Mit Otel Apps können Sie die Unzufriedenheit Ihrer Gäste direkt während ihres Aufenthalts erfassen und ein schlechtes Erlebnis in ein positives verwandeln.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "section2": {
       "title": "Nutzen Sie Feedback zu Ihrem größten Vorteil",
@@ -627,7 +632,7 @@
     "section1": {
       "title": "Behalten Sie die Wünsche Ihrer Gäste im Griff",
       "desc": "Steigern Sie die Produktivität Ihres Teams bei der Gästebetreuung. Durch die zentrale Verwaltung aller Aufgaben und Anfragen erhalten Sie einen perfekten Überblick und stellen sicher, dass keine Anfrage unbeantwortet bleibt.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "section2": {
       "title": "Nie wieder vergessene Gästewünsche",
@@ -701,7 +706,7 @@
     "section1": {
       "title": "Treffen Sie Entscheidungen auf Basis realer Daten",
       "desc": "Erhalten Sie sofortige Einblicke in die Nutzung Ihrer Services durch Ihre Gäste. Mit diesen Einblicken sehen Sie genau, was gut funktioniert und wo Verbesserungspotenzial besteht. Mit klaren Daten können Sie intelligentere Entscheidungen treffen, die das Wachstum Ihres Hotels unterstützen.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "section2": {
       "title": "Daten in intelligente Entscheidungen verwandeln",
@@ -773,7 +778,7 @@
     "hero": {
       "title": "Verbessern Sie die Kommunikation und stärken Sie die Beziehungen zu Ihren Gästen",
       "desc": "Ihre Gäste steuern und kommunizieren bereits über ihr Smartphone mit ihrer gesamten Welt. Mit OTEL APPS öffnen Sie die Tür zu all Ihren Services direkt auf ihren Mobiltelefonen – und erhalten die einzigartige Chance, eine stärkere Beziehung zu ihnen aufzubauen.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "features": {
       "title": "Ihre Services stehen Ihren Gästen jederzeit und überall zur Verfügung.",
@@ -838,7 +843,7 @@
     "hero": {
       "title": "Gästeerlebnissystem für Stadthotels",
       "desc": "Die Gäste von heute erwarten einen unbeschwerten Aufenthalt. Unsere digitalen Lösungen sorgen dafür, dass jeder ihrer Wünsche schnell, reibungslos und genau so erfüllt wird, wie sie es von einem modernen Hotel des 21. Jahrhunderts erwarten.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "era": {
       "title": "Eine neue Ära für Stadthotels",
@@ -874,7 +879,7 @@
       "f9": "Online-Check-in & -Check-out",
       "f10": "Und viele weitere Funktionen..."
     },
-    "So funktioniert's": {
+    "howItWorks": {
       "title": "Reibungslose Implementierung und modernste Technologien",
       "subtitle": "Unsere flexible Plattform passt sich optimal an die spezifischen Bedürfnisse Ihres Hotels an. Wir bieten eine barrierefreie Technologielösung, die Ihren Gästen höchsten Komfort und Ihren Mitarbeitern maximale Effizienz garantiert.",
       "step1": {
@@ -915,7 +920,7 @@
     "hero": {
       "title": "Gästeerlebnissystem für Boutique-Hotels",
       "desc": "Otel Apps wurde entwickelt, um die Exklusivität Ihres Hotels zu bewahren und Ihnen gleichzeitig die hochwertige und individuelle Betreuung zu ermöglichen, die Ihre Gäste erwarten.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "features": {
       "title": "Unvergessliche Erlebnisse schaffen",
@@ -1001,7 +1006,7 @@
     "hero": {
       "title": "Mehr Komfort für kleinere Hotels",
       "desc": "Modernisieren Sie Ihren Hotelbetrieb mit Otel Apps. Automatisieren Sie Abläufe, erreichen Sie die richtigen Gäste und gewinnen Sie die Freiheit, Ihr Hotel so zu führen, wie Sie es möchten.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "advantages": {
       "title": "Leistung, Einfachheit und Flexibilität in einem System",
@@ -1082,6 +1087,615 @@
         "title": "Alle Reservierungen unter einem Dach",
         "desc": "Verbinden Sie sich mit Vertriebskanälen und verwalten Sie alles zentral."
       }
+    }
+  },
+  "common": {
+    "exploreMore": {
+      "title": "Entdecken Sie weitere Möglichkeiten mit Otel Apps",
+      "cards": {
+        "mobileApp": {
+          "title": "Mobile App",
+          "desc": "Lassen Sie Gäste ihren gesamten Aufenthalt über ihr Telefon verwalten."
+        },
+        "mobileOrdering": {
+          "title": "Mobile Bestellungen",
+          "desc": "Steigern Sie den Umsatz durch einfache Bestellungen aufs Zimmer."
+        },
+        "hotelGuide": {
+          "title": "Hotelführer",
+          "desc": "Alle Informationen zum Hotel und zu den Services übersichtlich an einem Ort."
+        },
+        "taskManager": {
+          "title": "Task-Manager",
+          "desc": "Effiziente Bearbeitung von Gästewünschen für das Personal."
+        }
+      }
+    }
+  },
+  "stayProgress": {
+    "hero": {
+      "title": "Begleiten Sie Gäste durch ihren gesamten Aufenthalt",
+      "desc": "Vom Moment der Buchung über einen sorgenfreien Aufenthalt bis zur bequemen Abreise. Otel Apps digitalisiert und vereinfacht jeden Schritt der Gästereise, steigert Ihren Umsatz und spart Ihrem Personal Zeit.",
+      "button": "Demo vereinbaren",
+      "mock": {
+        "heading": "Die Reise Ihres Gastes",
+        "badge": "Aktiver Aufenthalt",
+        "step1": {
+          "title": "1. Vor der Ankunft",
+          "desc": "Online-Check-in abgeschlossen, Präferenzen gespeichert und Dokumente verifiziert."
+        },
+        "step2": {
+          "title": "2. Während des Aufenthalts",
+          "now": "Gerade jetzt",
+          "room": "Zimmer 204",
+          "connected": "Verbunden",
+          "openKey": "Zimmer mit Schlüssel öffnen"
+        },
+        "step3": {
+          "title": "3. Abreise aus dem Hotel",
+          "desc": "Online-Abrechnung von Minibar und Services, Zahlung vom Zimmer aus ohne Warteschlangen."
+        }
+      }
+    },
+    "phase1": {
+      "badge": "PHASE 1",
+      "title": "Vor der Ankunft: Der erste Eindruck wirkt Wunder",
+      "desc": "Begeistern Sie Gäste, noch bevor sie die Schwelle Ihres Hotels überschreiten. Bieten Sie ihnen einen vollständig digitalen Check-in von zu Hause aus und erfahren Sie ihre Präferenzen.",
+      "cards": [
+        { "title": "Willkommensnachricht und E-Mail", "desc": "Automatischer Versand von SMS und E-Mails mit Begrüßung und Anweisungen für eine reibungslose Ankunft." },
+        { "title": "Digitaler Check-in und Zahlung", "desc": "Der Gast füllt die Registrierung bequem im Voraus aus, scannt Dokumente und zahlt online." },
+        { "title": "Digitaler Reiseführer", "desc": "Beantworten Sie häufige Fragen, bevor die Gäste überhaupt fragen können." },
+        { "title": "Gästepräferenzen", "desc": "Erfahren Sie Details (Allergien, Kissen, Zweck) und bereiten Sie ein maßgeschneidertes Erlebnis vor." }
+      ],
+      "mock": {
+        "label": "eingehende Nachricht • Jetzt",
+        "title": "Willkommen im Hotel, Herr Dvořák! 👋",
+        "desc": "Ihr Aufenthalt beginnt morgen. Um die Warteschlangen an der Rezeption zu vermeiden, füllen Sie bitte den Online-Check-in in weniger als 2 Minuten aus.",
+        "button": "Schnellen Check-in starten"
+      }
+    },
+    "phase2": {
+      "badge": "PHASE 2",
+      "title": "Während des Aufenthalts: ein Erlebnis ohne Komplikationen",
+      "desc": "Machen Sie den Aufenthalt Ihrer Gäste komfortabel und unvergesslich. Alle Services, mobile Schlüssel und die Kommunikation mit der Rezeption haben sie sofort auf ihrem Telefon zur Verfügung.",
+      "cards": [
+        { "title": "Virtueller Zimmerschlüssel", "desc": "Kontaktloses und sicheres Öffnen der Zimmertüren vom Telefon des Gastes." },
+        { "title": "Intelligenter Servicekatalog", "desc": "Zimmerservice bestellen, Wellness und Produkte aus dem Hotelangebot mit einem Klick buchen." },
+        { "title": "WiFi-Landingpage & QR", "desc": "Die Verbindung mit dem Hotel-WiFi öffnet automatisch das Hotelportal und Promo-Aktionen über QR-Codes." },
+        { "title": "Kommunikation mit der Rezeption", "desc": "Gäste können über die mobile App mit der Rezeption kommunizieren." }
+      ],
+      "mock": {
+        "hotel": "Hotel Otel Apps",
+        "roomWifi": "Zimmer 204 • Wifi: Grand_Guest",
+        "servicesLabel": "Hotelservices",
+        "service1": { "title": "Frühstück aufs Zimmer", "time": "Bestellen bis 10:00", "button": "Bestellen" },
+        "service2": { "title": "Privates Wellness", "time": "Freie Termine buchen", "button": "Buchen" }
+      }
+    },
+    "phase3": {
+      "badge": "PHASE 3",
+      "title": "Vor der Abreise: Ein perfekter Eindruck bis zum Schluss",
+      "desc": "Sorgen Sie dafür, dass die Abreise ohne Warteschlangen an der Rezeption verläuft. Lassen Sie Gäste die Rechnung prüfen und vom Zimmer aus zahlen, und erfreuen Sie sie dann mit einem personalisierten Abschied.",
+      "cards": [
+        { "title": "Online-Check-out und Zahlung", "desc": "Der Gast prüft die endgültige Zimmerrechnung und bezahlt sie online beim Check-out." },
+        { "title": "Digitale Rechnung", "desc": "Automatischer Versand der Rechnung an die E-Mail des Gastes sofort nach dem Check-out." },
+        { "title": "Feedback & Fragebogen", "desc": "Versand einer Abschiedsnachricht mit Zufriedenheitsfragebogen und einem Angebot an Treuerabatten." },
+        { "title": "Treueprogramm", "desc": "Einfacher Beziehungsaufbau für Direktbuchungen und Vermeidung hoher Provisionen auf OTA-Portalen." }
+      ],
+      "mock": {
+        "title": "Hotelrechnung",
+        "roomDeparture": "Zimmer 204 • Abreise heute",
+        "quickCheckout": "Schnelle Abreise",
+        "items": [
+          { "label": "Unterkunft (2 Nächte)", "price": "4.200 CZK" },
+          { "label": "Minibar (Pilsner, Nüsse)", "price": "180 CZK" },
+          { "label": "Kurtaxe", "price": "100 CZK" }
+        ],
+        "totalLabel": "Gesamtbetrag",
+        "totalPrice": "4.480 CZK",
+        "payButton": "Bezahlen und auschecken",
+        "note": "Die Rechnung wird automatisch an Ihre E-Mail gesendet."
+      }
+    },
+    "exploreMore": {
+      "title": "Entdecken Sie weitere Möglichkeiten mit Otel Apps",
+      "desc": "Der Aufenthaltsverlauf ist nur ein Teil der Plattform. Entdecken Sie weitere spezialisierte Funktionen, die Ihnen helfen, den Hotelbetrieb zu digitalisieren und effizienter zu gestalten.",
+      "cards": [
+        { "title": "Mobile App", "desc": "Lassen Sie Gäste ihren gesamten Aufenthalt über ihr Telefon verwalten." },
+        { "title": "Live-Chat + KI-Rezeption", "desc": "Optimieren Sie die Kommunikation mit Gästen und steigern Sie den Serviceverkauf." },
+        { "title": "Online Check-in/out", "desc": "Beschleunigen Sie An- und Abreise der Gäste ohne unnötige Warteschlangen." },
+        { "title": "Virtuelle Zimmerkarte", "desc": "Modernes Öffnen der Zimmertür per Telefon statt mit Schlüsseln." }
+      ]
+    }
+  },
+  "tripPlanner": {
+    "hero": {
+      "title": "Planen Sie unvergessliche Erlebnisse in Prag für Ihre Gäste",
+      "desc": "Mit der Funktion Trip Planner in unserer mobilen App haben Ihre Gäste ganz Prag in der Hand. Helfen Sie ihnen, die bekanntesten Orte zu entdecken, tolle Ausflüge zu planen und ihren Aufenthalt in vollen Zügen zu genießen.",
+      "button": "Demo vereinbaren"
+    },
+    "mockup": {
+      "appName": "Trip Planner",
+      "city": "Prag",
+      "search": "Wohin möchten Sie gehen?",
+      "castle": "Prager Burg",
+      "bridge": "Karlsbrücke",
+      "clock": "Astronomische Uhr",
+      "distance": "1,2 km von Ihrem Hotel",
+      "navigate": "Navigieren"
+    },
+    "features": {
+      "title": "Alles für die perfekte Stadterkundung",
+      "subtitle": "Ein interaktives Tool, das jeden Spaziergang durch Prag zu einem perfekten Erlebnis macht.",
+      "items": [
+        { "title": "Interaktive Karte", "desc": "Eine übersichtliche Karte von Prag mit markierten Punkten, die Gäste direkt zum Ziel führt." },
+        { "title": "Bekannteste Sehenswürdigkeiten", "desc": "Veitsdom, Karlsbrücke oder Altstädter Ring. Gäste finden leicht die benötigten Informationen." },
+        { "title": "Routenplanung", "desc": "Punkte lassen sich einfach zu einer Route verbinden, um die Zeit beim Spaziergang durch Prag effizient zu nutzen." },
+        { "title": "Empfehlungen vom Hotel", "desc": "Die Möglichkeit, Ihre persönlichen Tipps für versteckte Cafés, Restaurants oder Lieblingsorte hinzuzufügen, die in keinem Reiseführer stehen." },
+        { "title": "Auf dem Handy verfügbar", "desc": "Der Planer ist immer auf dem Smartphone des Gastes zur Hand, genau dann, wenn er ihn beim Erkunden der Stadt braucht." },
+        { "title": "Intelligente Navigation", "desc": "Integration mit gängigen Karten-Apps für einen reibungslosen Übergang zur eigentlichen Schritt-für-Schritt-Navigation." }
+      ]
+    },
+    "whyChoose": {
+      "title": "Warum Gästen die Ausflugsplanung anbieten?",
+      "desc": "Trip Planner ist nicht nur eine Karte, sondern Ihr digitaler Reiseführer. Sie erleichtern den Gästen den Aufenthalt und bieten ihnen zugleich professionelle Betreuung.",
+      "benefits": [
+        { "title": "Zeitersparnis für die Rezeption", "desc": "Weniger wiederholte Fragen nach dem Weg und Sehenswürdigkeiten bedeutet mehr Zeit für das Personal für wichtigere Aufgaben." },
+        { "title": "Wertvolle Empfehlungen", "desc": "Teilen Sie Ihr lokales Wissen und helfen Sie Gästen, das authentische Prag zu erleben, was sie in positiven Bewertungen würdigen." },
+        { "title": "Besseres Aufenthaltserlebnis", "desc": "Gäste, die sich in der Stadt leicht zurechtfinden und das Beste sehen, reisen viel zufriedener ab." }
+      ],
+      "imageCaption": "Vorschau der interaktiven Karte in der App"
+    },
+    "exploreMore": {
+      "desc": "Trip Planner ist nur eine von vielen Funktionen. Entdecken Sie, wie die gesamte Plattform Ihrem Hotel helfen kann."
+    }
+  },
+  "virtualReceptionist": {
+    "hero": {
+      "title": "Bleiben Sie jederzeit mit Ihren Gästen verbunden",
+      "desc": "Kommunizieren Sie einfach und schnell mit Ihren Gästen und entlasten Sie Ihr Personal dank einer smarten KI-Rezeption, die Routineanfragen sofort bearbeitet und Ihre Services rund um die Uhr empfiehlt, 7 Tage die Woche.",
+      "button": "Demo vereinbaren"
+    },
+    "mockup": {
+      "name": "Virtuelle Rezeption",
+      "status": "Online",
+      "msg1": "Guten Tag! Ich bin Ihre virtuelle Assistentin des Hotels. Wie kann ich Ihren Aufenthalt angenehmer gestalten?",
+      "msg2": "Bis wie viel Uhr gibt es morgen Frühstück?",
+      "msg3": "Das Frühstück wird von 7:00 bis 10:30 Uhr im Hauptrestaurant serviert. Möchten Sie das Frühstück aufs Zimmer gebracht bekommen?"
+    },
+    "features": {
+      "title": "Eine umfassende Lösung für die Gästekommunikation",
+      "subtitle": "Sichern Sie eine sofortige Antwort auf jede Gästeanfrage. Unser System kombiniert geschickt künstliche Intelligenz mit einem menschlichen Ansatz.",
+      "items": [
+        { "title": "KI-Rezeption", "desc": "Automatische und sofortige Antworten auf die häufigsten Fragen. Befreien Sie Ihr Personal von Routinefragen und geben Sie ihm Zeit für die echte Betreuung der Gäste." },
+        { "title": "Nahtloser Übergang zum Live-Chat", "desc": "Wenn die KI auf eine komplexere Anfrage stößt, wird der Chat ohne Unterbrechung an das Hotelpersonal weitergeleitet, einschließlich der gesamten Historie des laufenden Gesprächs." },
+        { "title": "Intelligentes Upselling", "desc": "Die KI kann den Kontext lesen und im richtigen Moment Zusatzleistungen anbieten – zum Beispiel eine Massage nach einem langen Ausflug oder einen späten Check-out vor dem Abflug." },
+        { "title": "Mehrsprachiger Support und automatische Übersetzung", "desc": "Überwinden Sie Sprachbarrieren. Kommunizieren Sie mit Gästen in ihrer Muttersprache. Unser System übersetzt die Kommunikation automatisch in Echtzeit." }
+      ]
+    },
+    "whyChoose": {
+      "title": "Drei Hauptgründe, einen KI-Chat einzuführen",
+      "items": [
+        { "title": "Entlastung für die Rezeption", "desc": "Bis zu 70 % der gängigen Fragen wie „wann gibt es Frühstück“ oder „wie lautet das WLAN-Passwort“ werden von der KI-Rezeption automatisch beantwortet. So kann sich das Personal voll auf Ihre Gäste konzentrieren." },
+        { "title": "Umsatzsteigerung", "desc": "Wenn ein Gast nach Massagen fragt, sendet die künstliche Intelligenz ihm sofort einen Buchungslink oder bietet einen Rabatt an und fördert so deutlich den Verkauf von Zusatzleistungen." },
+        { "title": "Perfekter Eindruck bei den Gästen", "desc": "Gäste erhalten auch um 3 Uhr morgens eine sofortige und höfliche Antwort. Dieser ständige und zuverlässige Service zeigt sich sehr schnell in Ihren Bewertungen und Rezensionen." }
+      ]
+    },
+    "exploreMore": {
+      "desc": "Live-Chat + KI-Rezeption ist nur eine von vielen Funktionen. Entdecken Sie, wie die gesamte Plattform Ihrem Hotel helfen kann."
+    }
+  },
+  "checkInCheckOut": {
+    "hero": {
+      "title": "Begrüßen Sie Gäste ohne Warteschlangen und Papierkram",
+      "desc": "Lassen Sie Ihre Gäste die Rezeption überspringen. Mit dem vollständigen Online-Check-in und Check-out erledigen sie die Registrierung, scannen Dokumente, bezahlen die Rechnung und unterschreiben die Meldekarte direkt auf ihrem Telefon.",
+      "button": "Ich möchte eine unverbindliche Demo"
+    },
+    "mockup": {
+      "title": "Online Check-in",
+      "step": "Schritt 2 von 3",
+      "heading": "Fotografieren Sie Ihren Personalausweis oder Reisepass",
+      "desc": "Für eine sichere und schnelle Datenerfassung legen Sie das Dokument in den markierten Rahmen.",
+      "hint": "Dokument ausrichten und den Auslöser drücken",
+      "button": "Scannen und fortfahren"
+    },
+    "timeline": {
+      "title": "Ein Aufenthaltsverlauf ohne eine einzige Papierkarte",
+      "subtitle": "Von der Buchung bis zum endgültigen Check-out aus dem Hotel.",
+      "steps": [
+        { "title": "Vor der Ankunft", "desc": "Der Gast erhält 24 Stunden vor der Ankunft eine E-Mail oder SMS mit der Aufforderung zum Online-Check-in. Er füllt seine Kontaktdaten aus, scannt sicher sein Ausweisdokument (Reisepass/Ausweis) und bestätigt mit einer digitalen Unterschrift." },
+        { "title": "Ankunft", "desc": "Die Rezeption hat bereits alle gesetzlichen Anforderungen im Voraus genehmigt und im PMS-System erfasst. Der Gast muss an der Rezeption keine Formulare ausfüllen. Nach der Ankunft öffnet er sein Zimmer direkt über den digitalen Schlüssel auf dem Telefon." },
+        { "title": "Abreise (Check-out)", "desc": "Am Morgen der Abreise prüft der Gast in der App seine Hotelrechnung (Unterkunft, Minibar-Konsum, Wellness), führt sicher eine Online-Zahlung über das integrierte Gateway durch und bestätigt die Abreise mit einem Klick." }
+      ]
+    },
+    "stats": {
+      "value": "-80%",
+      "label": "Reduzierung der Warteschlangen an der Rezeption",
+      "desc": "Kein unnötiger Papierkram und langwieriges Abschreiben von Ausweisen an der Rezeption während der Morgen- und Nachmittagsspitzen mehr.",
+      "features": [
+        { "title": "Zahlungsgateway und Vorautorisierung", "desc": "Der Gast kann sicher mit Karte, Apple Pay oder Google Pay bezahlen. Möglichkeit der Vorautorisierung der Karte als Garantie für den Verbrauch." },
+        { "title": "Elektronische Unterschrift der Meldekarte", "desc": "Eine vollständig digitale Meldekarte mit rechtlich anerkannter Unterschrift direkt auf dem Mobilbildschirm. Sie erfüllt alle lokalen gesetzlichen Standards." },
+        { "title": "Volle PMS-Integration", "desc": "Gästedaten und Zahlungen werden sofort und sicher mit Ihrem Hotelsystem synchronisiert. Keine manuelle Arbeit und null Risiko menschlicher Fehler." }
+      ]
+    },
+    "exploreMore": {
+      "desc": "Online Check-in + Check-out ist nur eine von vielen Funktionen. Entdecken Sie, wie die gesamte Plattform Ihrem Hotel helfen kann."
+    }
+  },
+  "virtualKey": {
+    "hero": {
+      "title": "Das Telefon als Schlüssel",
+      "desc": "Vergessen Sie verlorene Plastikkarten und Warteschlangen an der Rezeption. Mit der virtuellen Zimmerkarte in der App können Ihre Gäste die Tür ihres Zimmers einfach durch Auflegen des Telefons öffnen.",
+      "button": "Mehr über Integrationen erfahren"
+    },
+    "mockup": {
+      "room": "Zimmer",
+      "tap": "Zum Entsperren an das Schloss halten",
+      "statusLabel": "Status:",
+      "statusValue": "Aktiv"
+    },
+    "howItWorks": {
+      "title": "Wie funktioniert das Ganze?",
+      "subtitle": "Ein völlig kontaktloser Prozess von der Buchung bis zum Betreten des Zimmers.",
+      "steps": [
+        { "title": "1. Check-in in der App", "desc": "Der Gast führt den Online-Check-in direkt auf seinem Mobiltelefon durch, bevor er im Hotel ankommt." },
+        { "title": "2. Schlüsselausgabe", "desc": "Das System generiert automatisch einen sicheren digitalen Schlüssel und lädt ihn in die App des Gastes herunter." },
+        { "title": "3. Tür entsperren", "desc": "Bei der Ankunft genügt es, das Telefon mit aktiviertem Bluetooth oder NFC an das Türschloss zu halten." }
+      ]
+    },
+    "benefits": {
+      "title": "Vorteile des virtuellen Schlüssels",
+      "security": { "title": "Höchste Sicherheit", "desc": "Digitale Schlüssel sind mit moderner Verschlüsselung gesichert. Sie lassen sich nicht einfach kopieren, und wenn ein Gast sein Telefon verliert, kann der Zugang sofort aus der Ferne über das Rezeptionssystem gesperrt werden." },
+      "eco": { "title": "Umweltfreundlich", "desc": "Eliminieren Sie jährlich Tausende verlorener und weggeworfener Plastikkarten. Alles ist zu 100 % digital." },
+      "noWaiting": { "title": "Kein Warten", "desc": "Direkt aufs Zimmer." },
+      "compatibility": { "title": "Kompatibilität", "desc": "Salto, Assa Abloy und weitere." }
+    },
+    "exploreMore": {
+      "desc": "Die virtuelle Zimmerkarte ist nur eine von vielen Funktionen. Entdecken Sie, wie die gesamte Plattform Ihrem Hotel helfen kann."
+    }
+  },
+  "webAdmin": {
+    "hero": {
+      "eyebrow": "Hotelverwaltung",
+      "title": "OtelApps WebAdmin",
+      "desc": "Ich gebe Hotels einen Ort, von dem aus sie die mobile Gäste-App steuern — Inhalte, Services und Feedback ohne Chaos in E-Mails und Tabellen.",
+      "demoButton": "Demo vereinbaren",
+      "guestAppButton": "Mobile App für Gäste",
+      "imageAlt": "OtelApps WebAdmin — Übersicht und Dashboard",
+      "imageCaption": "Eine Übersicht der Module und des Inhaltsstatus auf einen Blick"
+    },
+    "intro": "OtelApps WebAdmin ist ein Verwaltungstool für das Hotelteam, das Gästen ein modernes mobiles Erlebnis bieten möchte, ohne täglich eine IT-Abteilung am Telefon zu haben. Über ein übersichtliches Portal verwalten Sie, was der Gast in der App sieht: Restaurant- und Barangebote, Zimmerservices, Freizeittipps und wichtige Informationen — schnell, konsistent und entsprechend dem, was Ihr Hotel tatsächlich anbietet. Der modulare Aufbau bedeutet, dass Sie nur das aktivieren, was Sie brauchen, sodass die Oberfläche übersichtlich bleibt und die Personalschulung kurz ist.",
+    "content": {
+      "imageAlt": "OtelApps WebAdmin — Bearbeitung von Inhalten für Gäste",
+      "imageCaption": "Der Editor und die Struktur dessen, was der Gast auf dem Handy sieht",
+      "title": "Inhalte unter Kontrolle",
+      "desc": "Ein übersichtlicher Ort für alles, was Sie regeln und unter Kontrolle haben müssen.",
+      "rows": [
+        { "title": "Restaurants, Bars und Zimmerservice: ", "text": "Speise- und Getränkeangebote, Zimmerservices und Bestellinformationen — verständlich für den Gast." },
+        { "title": "Inhalte und Tipps: ", "text": "Freizeittipps, Hotelregeln und wichtige Informationen ohne unnötige Fragen an der Rezeption." },
+        { "title": "Betrieb und Feedback: ", "text": "eine Übersicht über Aktivitäten, Concierge-Anfragen und Signale von Gästen noch während des Aufenthalts." }
+      ]
+    },
+    "about": {
+      "title": "Über das Projekt",
+      "subtitle": "Von der Rezeption bis zum Management — eine einzige Wahrheit über die Inhalte auf dem Handy des Gastes.",
+      "p1": "Hotels konkurrieren heute nicht nur mit Betten, sondern auch mit digitalem Service. Ich habe OtelApps WebAdmin als Steuerungszentrum für eine solche mobile App konzipiert: ein Ort, an dem Rezeption, Gastronomie oder Concierge mit einem Klick Angebote, Öffnungszeiten und Gästeinhalte aktualisieren und an dem das Management einen Überblick über Aktivitäten, Feedback oder Concierge-Anfragen hat.",
+      "p2": "Das Ziel ist nicht „ein weiteres Admin“, sondern weniger Fehler, schnellere Reaktion auf den Gast und eine einheitliche Marke über das, was der Gast auf seinem Telefon sieht. Dank der Module passt sich das System an die Größe des Betriebs an, vom Boutique-Hotel bis zum Resort mit breitem Serviceangebot."
+    },
+    "pillars": {
+      "title": "Was Sie von WebAdmin erhalten",
+      "subtitle": "Drei Prinzipien, die Inhalte, Team und Skalierung zusammenhalten.",
+      "cards": [
+        { "title": "Aktuelle Informationen für den Gast", "text": "Sie ändern Inhalte zentral, nicht Zimmer für Zimmer und Kanal für Kanal." },
+        { "title": "Ein Ort für das Personal", "text": "Weniger manuelles Umschreiben und Abstimmen, „wer es bearbeitet“." },
+        { "title": "Skaliert mit dem Hotel", "text": "Module je nachdem, was Sie tatsächlich betreiben." }
+      ]
+    },
+    "gallery": {
+      "title": "Zwei Ansichten desselben Systems",
+      "dashboard": { "alt": "WebAdmin Dashboard", "caption": "Dashboard und Module", "desc": "Eine Übersicht darüber, was aktiviert ist und wo das Team gerade arbeitet" },
+      "content": { "alt": "WebAdmin Inhaltseditor", "caption": "Inhaltseditor für den Gast", "desc": "Die Struktur der Angebote, Texte und Services, die der Gast in der App sieht" }
+    },
+    "cta": {
+      "tech": "Unser WebAdmin dient der Verwaltung von Gästen und ihren Bedürfnissen - ein einfaches CRM für Übersicht, Effizienz und höhere Erträge aus jedem Gast, dank personalisiertem und einfachem Upselling.",
+      "title": "Eine maßgeschneiderte Demo",
+      "desc": "Wir gehen WebAdmin im Kontext Ihres Betriebs durch.",
+      "button": "Demo vereinbaren",
+      "guestApp": "Mobile App für Gäste",
+      "hotelInfo": "Hotelinformationen"
+    }
+  },
+  "legal": {
+    "updated": "Letzte Aktualisierung",
+    "contents": "Inhalt",
+    "related": "Verwandte Dokumente",
+    "gdpr": {
+      "title": "Datenschutzerklärung",
+      "subtitle": "Wie OtelApps mit Ihren personenbezogenen Daten umgeht, warum wir sie verarbeiten und welche Rechte Sie haben.",
+      "date": "14. August 2026",
+      "intro": "Der Schutz Ihrer personenbezogenen Daten ist uns wichtig. In dieser Erklärung erläutern wir, welche Daten wir über Sie erheben, wofür wir sie verwenden, an wen wir sie weitergeben und wie Sie Ihre Rechte nach der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates (DSGVO) sowie dem tschechischen Gesetz Nr. 110/2019 Slg. über die Verarbeitung personenbezogener Daten ausüben können.",
+      "sections": [
+        {
+          "title": "Verantwortlicher",
+          "paragraphs": [
+            "Verantwortlicher für die Verarbeitung Ihrer personenbezogenen Daten ist OtelApps, IdNr. 23905719, USt-IdNr. 23905719, mit Sitz in Příčná 1892/4, Nové Město, 110 00 Prag 1, Tschechische Republik (nachfolgend „wir“ oder „Verantwortlicher“).",
+            "In allen Angelegenheiten der Verarbeitung personenbezogener Daten erreichen Sie uns per E-Mail unter info{'@'}otelapps.com oder telefonisch unter +420 604 607 225.",
+            "Wir haben keinen Datenschutzbeauftragten benannt, da wir dazu gesetzlich nicht verpflichtet sind."
+          ]
+        },
+        {
+          "title": "Geltungsbereich dieser Erklärung",
+          "paragraphs": [
+            "Diese Erklärung beschreibt, wie wir mit den personenbezogenen Daten von Besucherinnen und Besuchern unserer Website, Interessenten an unseren Produkten sowie Ansprechpersonen unserer Kunden und Geschäftspartner umgehen.",
+            "Wenn wir für ein Hotel eine Gäste-App betreiben, verarbeiten wir die Daten der Gäste in der Regel als Auftragsverarbeiter nach Weisung des jeweiligen Hotels, das in diesem Fall Verantwortlicher ist. Informationen zu dieser Verarbeitung erhalten Sie vom betreffenden Hotel."
+          ]
+        },
+        {
+          "title": "Welche Daten wir verarbeiten",
+          "paragraphs": [
+            "Je nachdem, wie Sie mit uns in Kontakt treten, verarbeiten wir insbesondere folgende Datenkategorien:"
+          ],
+          "items": [
+            "Identifikations- und Kontaktdaten – Vor- und Nachname, E-Mail-Adresse, Telefonnummer, Land, Firmenname und Position.",
+            "Kommunikationsdaten – Inhalte von Nachrichten aus dem Kontaktformular, E-Mails sowie Aufzeichnungen über telefonische oder sonstige Kommunikation mit Ihnen.",
+            "Anfragedaten – Informationen über Ihr Interesse an einem bestimmten Produkt, Ihren Wunschtermin für eine Demo und Notizen aus Gesprächen.",
+            "Technische Daten – IP-Adresse, Browsertyp und -version, Betriebssystem, Sprache, Datum und Uhrzeit des Zugriffs sowie die Seite, von der Sie gekommen sind.",
+            "Daten aus Cookies und ähnlichen Technologien – im Umfang der Cookie-Richtlinie."
+          ]
+        },
+        {
+          "title": "Zwecke und Rechtsgrundlagen",
+          "paragraphs": [
+            "Wir verarbeiten personenbezogene Daten stets für einen konkreten Zweck und auf einer geeigneten Rechtsgrundlage:"
+          ],
+          "items": [
+            "Bearbeitung Ihrer Anfrage und Kommunikation mit Ihnen – Durchführung vorvertraglicher Maßnahmen auf Ihre Anfrage sowie unser berechtigtes Interesse an der Beantwortung von Anfragen [Art. 6 Abs. 1 lit. b und f DSGVO].",
+            "Abschluss und Erfüllung eines Vertrags – Bereitstellung unserer Produkte und Leistungen, Support und Abrechnung [Art. 6 Abs. 1 lit. b DSGVO].",
+            "Versand von Werbemitteilungen – Ihre Einwilligung bzw. unser berechtigtes Interesse, Bestandskunden ähnliche Leistungen anzubieten [Art. 6 Abs. 1 lit. a und f DSGVO]. Sie können sich jederzeit abmelden.",
+            "Betrieb, Sicherheit und Verbesserung der Website – unser berechtigtes Interesse an einer sicheren und funktionsfähigen Website [Art. 6 Abs. 1 lit. f DSGVO].",
+            "Reichweitenmessung und Analyse – Ihre über das Cookie-Banner erteilte Einwilligung [Art. 6 Abs. 1 lit. a DSGVO].",
+            "Erfüllung rechtlicher Pflichten – insbesondere im Bereich Buchhaltung, Steuern und Archivierung [Art. 6 Abs. 1 lit. c DSGVO].",
+            "Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen – unser berechtigtes Interesse [Art. 6 Abs. 1 lit. f DSGVO]."
+          ]
+        },
+        {
+          "title": "Woher wir Ihre Daten erhalten",
+          "paragraphs": [
+            "Die meisten Daten erhalten wir direkt von Ihnen – über das Formular auf unserer Website, per E-Mail, telefonisch oder bei einer Messe bzw. einem Geschäftstermin.",
+            "Technische Daten werden beim Besuch unserer Website automatisch erhoben. Daten zu Ansprechpersonen können wir auch von Ihrem Arbeitgeber oder aus öffentlich zugänglichen Quellen wie öffentlichen Registern und Unternehmenswebsites erhalten.",
+            "Die Angabe Ihrer Daten ist freiwillig. Ohne die in den Formularen als Pflichtangaben gekennzeichneten Daten können wir Ihre Anfrage jedoch nicht bearbeiten."
+          ]
+        },
+        {
+          "title": "An wen wir Daten weitergeben",
+          "paragraphs": [
+            "Zugriff auf Ihre Daten haben unsere Mitarbeitenden und Mitarbeiter, die sie für ihre Tätigkeit benötigen, sowie folgende Empfängerkategorien:"
+          ],
+          "items": [
+            "Anbieter von Hosting, Cloud-Infrastruktur und Website-Betrieb.",
+            "Der Anbieter des Formulardienstes, der uns die über das Kontaktformular gesendeten Nachrichten zustellt.",
+            "Anbieter von E-Mail-, Kommunikations- und Office-Werkzeugen.",
+            "Anbieter von Werkzeugen zur Reichweitenmessung, sofern Sie eingewilligt haben.",
+            "Steuer-, Buchhaltungs- und Rechtsberater.",
+            "Behörden, sofern wir gesetzlich zur Weitergabe verpflichtet sind."
+          ],
+          "note": "Mit Dienstleistern, die personenbezogene Daten in unserem Auftrag verarbeiten, schließen wir Auftragsverarbeitungsverträge. Wir verkaufen Ihre Daten nicht und geben sie nicht für eigene Marketingzwecke Dritter weiter."
+        },
+        {
+          "title": "Übermittlung in Drittländer",
+          "paragraphs": [
+            "Wir verarbeiten Ihre personenbezogenen Daten vorrangig innerhalb der Europäischen Union.",
+            "Sofern einer unserer Dienstleister Daten außerhalb der EU oder des Europäischen Wirtschaftsraums verarbeitet, erfolgt dies ausschließlich auf Grundlage eines Angemessenheitsbeschlusses der Europäischen Kommission, von der Europäischen Kommission genehmigter Standardvertragsklauseln oder einer anderen geeigneten Garantie nach Kapitel V DSGVO."
+          ]
+        },
+        {
+          "title": "Speicherdauer",
+          "paragraphs": [
+            "Wir speichern personenbezogene Daten nur so lange, wie es für den jeweiligen Zweck erforderlich ist:"
+          ],
+          "items": [
+            "Anfragen, die nicht zu einem Vertrag geführt haben – längstens 12 Monate ab der letzten Kommunikation.",
+            "Daten im Zusammenhang mit einem geschlossenen Vertrag – für dessen Laufzeit und anschließend 10 Jahre nach Vertragsende, insbesondere im Hinblick auf Verjährungsfristen.",
+            "Auf Grundlage einer Einwilligung verarbeitete Daten – bis zum Widerruf der Einwilligung, längstens jedoch 3 Jahre ab deren Erteilung.",
+            "Buchhaltungs- und Steuerunterlagen – für den gesetzlich vorgeschriebenen Zeitraum, in der Regel 10 Jahre.",
+            "Technische Daten und Protokolle – in der Regel 12 Monate."
+          ],
+          "note": "Nach Ablauf dieser Fristen löschen wir die personenbezogenen Daten sicher oder anonymisieren sie unwiderruflich."
+        },
+        {
+          "title": "Datensicherheit",
+          "paragraphs": [
+            "Wir haben technische und organisatorische Maßnahmen getroffen, die der Art der Verarbeitung und den Risiken für Ihre Rechte und Freiheiten entsprechen.",
+            "Dazu gehören verschlüsselte Datenübertragung (HTTPS), Zugriffsrechte nach dem Prinzip der minimalen Berechtigung, regelmäßige Updates und Absicherung der Systeme, Datensicherungen sowie Schulung und Verschwiegenheitspflicht aller Personen, die mit den Daten arbeiten."
+          ]
+        },
+        {
+          "title": "Ihre Rechte",
+          "paragraphs": [
+            "Im Zusammenhang mit der Verarbeitung Ihrer personenbezogenen Daten haben Sie folgende Rechte:"
+          ],
+          "items": [
+            "Recht auf Auskunft – eine Bestätigung darüber zu erhalten, ob wir Ihre Daten verarbeiten, sowie eine Kopie dieser Daten samt Informationen zur Verarbeitung.",
+            "Recht auf Berichtigung – unrichtige Daten berichtigen und unvollständige Daten vervollständigen zu lassen.",
+            "Recht auf Löschung – Ihre Daten löschen zu lassen, wenn sie nicht mehr benötigt werden, Sie Ihre Einwilligung widerrufen oder die Verarbeitung keine andere Rechtsgrundlage hat.",
+            "Recht auf Einschränkung der Verarbeitung – zu verlangen, dass wir Ihre Daten vorübergehend nur speichern, etwa während der Überprüfung ihrer Richtigkeit.",
+            "Recht auf Datenübertragbarkeit – die von Ihnen bereitgestellten Daten in einem strukturierten, gängigen und maschinenlesbaren Format zu erhalten.",
+            "Widerspruchsrecht – gegen eine auf berechtigtem Interesse beruhende Verarbeitung. Gegen Direktwerbung können Sie jederzeit Widerspruch einlegen; wir beenden die Verarbeitung zu diesem Zweck sofort.",
+            "Recht auf Widerruf der Einwilligung – jederzeit und ohne Angabe von Gründen, unbeschadet der Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung.",
+            "Beschwerderecht – bei der tschechischen Datenschutzbehörde (Úřad pro ochranu osobních údajů), Pplk. Sochora 27, 170 00 Prag 7, www.uoou.cz."
+          ],
+          "note": "Ihre Rechte können Sie per E-Mail an info{'@'}otelapps.com oder schriftlich an unsere Geschäftsadresse geltend machen. Zum Schutz Ihrer Daten können wir Sie um einen Identitätsnachweis bitten. Wir bearbeiten Ihre Anfrage unverzüglich, spätestens innerhalb eines Monats; in komplexen Fällen können wir diese Frist um weitere zwei Monate verlängern und informieren Sie darüber."
+        },
+        {
+          "title": "Automatisierte Entscheidungsfindung und Profiling",
+          "paragraphs": [
+            "Bei der Verarbeitung Ihrer personenbezogenen Daten findet keine automatisierte Entscheidungsfindung statt, die Ihnen gegenüber rechtliche Wirkung entfaltet oder Sie in ähnlicher Weise erheblich beeinträchtigt, und auch kein Profiling in diesem Umfang."
+          ]
+        },
+        {
+          "title": "Cookies",
+          "paragraphs": [
+            "Unsere Website verwendet Cookies und ähnliche Technologien. Einzelheiten zu ihren Arten, ihrem Zweck und ihrer Speicherdauer sowie zur jederzeitigen Änderung Ihrer Einwilligung finden Sie in der Cookie-Richtlinie."
+          ]
+        },
+        {
+          "title": "Änderungen dieser Erklärung",
+          "paragraphs": [
+            "Wir können diese Erklärung aktualisieren, insbesondere bei Änderungen der Rechtsvorschriften, unserer Leistungen oder der Art der Datenverarbeitung.",
+            "Die jeweils aktuelle Fassung ist stets auf dieser Seite verfügbar; das Datum der letzten Aktualisierung finden Sie im Seitenkopf. Über wesentliche Änderungen informieren wir Sie in geeigneter Weise, etwa durch einen Hinweis auf der Website."
+          ]
+        },
+        {
+          "title": "Kontakt",
+          "paragraphs": [
+            "Bei Fragen zum Datenschutz oder zur Ausübung Ihrer Rechte schreiben Sie uns an info{'@'}otelapps.com oder rufen Sie uns an unter +420 604 607 225.",
+            "Schriftlich erreichen Sie uns unter OtelApps, Příčná 1892/4, Nové Město, 110 00 Prag 1, Tschechische Republik."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookie-Richtlinie",
+      "subtitle": "Welche Cookies die Website von OtelApps verwendet, warum wir sie benötigen und wie Sie Ihre Einwilligung jederzeit ändern können.",
+      "date": "14. August 2026",
+      "intro": "Cookies helfen uns, den ordnungsgemäßen Betrieb der Website sicherzustellen und – mit Ihrer Einwilligung – besser zu verstehen, wie Besucher sie nutzen. Nachfolgend finden Sie eine Übersicht darüber, welche Cookies wir speichern, wozu sie dienen und wie Sie die Kontrolle darüber behalten.",
+      "sections": [
+        {
+          "title": "Was Cookies sind",
+          "paragraphs": [
+            "Cookies sind kleine Textdateien, die beim Besuch einer Website auf Ihrem Gerät gespeichert werden. Sie ermöglichen es der Website, sich Ihre Einstellungen zu merken und Ihr Gerät beim nächsten Besuch wiederzuerkennen.",
+            "Neben Cookies können auch ähnliche Technologien wie der lokale Speicher des Browsers (Local Storage) eingesetzt werden. Der Einfachheit halber bezeichnen wir sie in dieser Richtlinie einheitlich als Cookies."
+          ]
+        },
+        {
+          "title": "Warum wir Cookies verwenden",
+          "paragraphs": [
+            "Cookies auf unserer Website dienen folgenden Zwecken:"
+          ],
+          "items": [
+            "Damit die Website korrekt funktioniert und sich Ihre Auswahl merkt, etwa die gewählte Sprache.",
+            "Damit wir uns Ihre Entscheidung zur Cookie-Einwilligung merken und Sie nicht bei jedem Besuch erneut fragen müssen.",
+            "Damit wir nachvollziehen können, wie die Website genutzt wird, und sie weiter verbessern können.",
+            "Damit wir die Sicherheit der Website gewährleisten und Missbrauch vorbeugen."
+          ]
+        },
+        {
+          "title": "Welche Cookies wir verwenden",
+          "paragraphs": [
+            "Notwendige Cookies sind für die Grundfunktionen der Website erforderlich und können nicht deaktiviert werden. Wir speichern sie ohne Ihre Einwilligung gemäß § 89 Abs. 3 des tschechischen Gesetzes Nr. 127/2005 Slg. über elektronische Kommunikation.",
+            "Analyse-Cookies helfen uns, Reichweite und Nutzungsverhalten zu messen. Marketing-Cookies dienen der Ausrichtung von Werbung und der Messung ihrer Wirksamkeit. Beide Kategorien speichern wir ausschließlich mit Ihrer Einwilligung.",
+            "Derzeit speichert unsere Website ausschließlich die in der folgenden Tabelle aufgeführten notwendigen Cookies. Sollten wir Analyse- oder Marketingwerkzeuge einsetzen, ergänzen wir die Tabelle und holen Ihre Einwilligung erneut ein."
+          ]
+        },
+        {
+          "title": "Einwilligung und ihre Änderung",
+          "paragraphs": [
+            "Beim ersten Besuch der Website wird Ihnen ein Banner mit der Frage angezeigt, ob Sie der Verwendung von Cookies zustimmen. Ihre Auswahl – ja oder nein – speichern wir in Ihrem Browser, damit wir Sie nicht bei jedem Besuch erneut fragen müssen.",
+            "Wenn Sie ablehnen, speichern wir ausschließlich die notwendigen Cookies, ohne die die Website nicht funktionieren würde.",
+            "Ihre Entscheidung können Sie jederzeit im Abschnitt Cookie-Einstellungen ändern. Die Änderung wird sofort wirksam.",
+            "Der Widerruf der Einwilligung berührt nicht die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung."
+          ]
+        },
+        {
+          "title": "Cookies von Drittanbietern",
+          "paragraphs": [
+            "Einige Cookies können von Partnern gesetzt werden, deren Werkzeuge wir auf der Website einsetzen, etwa Anbieter von Reichweitenmessung oder eingebetteten Karten und Videos. Diese Partner können als eigenständige Verantwortliche auftreten und Daten über Ihren Besuch erhalten.",
+            "Werkzeuge von Drittanbietern aktivieren wir erst, nachdem Sie eingewilligt haben. Einzelheiten zur Verarbeitung finden Sie in der Datenschutzerklärung des jeweiligen Partners."
+          ]
+        },
+        {
+          "title": "Cookie-Einstellungen im Browser",
+          "paragraphs": [
+            "Sie können Cookies auch direkt in Ihrem Browser verwalten – sie löschen, blockieren oder sich vor dem Speichern warnen lassen:"
+          ],
+          "items": [
+            "Google Chrome: Einstellungen → Datenschutz und Sicherheit → Cookies",
+            "Mozilla Firefox: Einstellungen → Datenschutz & Sicherheit → Cookies und Website-Daten",
+            "Safari: Einstellungen → Datenschutz → Website-Daten verwalten",
+            "Microsoft Edge: Einstellungen → Cookies und Websiteberechtigungen"
+          ],
+          "note": "Bitte beachten Sie, dass das Blockieren aller Cookies die Funktionalität unserer Website einschränken kann."
+        },
+        {
+          "title": "Speicherdauer von Cookies",
+          "paragraphs": [
+            "Sitzungs-Cookies werden nach dem Schließen des Browsers automatisch gelöscht. Dauerhafte Cookies verbleiben für den in der obigen Tabelle angegebenen Zeitraum auf Ihrem Gerät, längstens jedoch 12 Monate, sofern Sie sie nicht vorher löschen.",
+            "Nach spätestens 12 Monaten fragen wir Sie erneut nach Ihrer Cookie-Einwilligung."
+          ]
+        },
+        {
+          "title": "Datenschutz und Kontakt",
+          "paragraphs": [
+            "Soweit die über Cookies erhobenen Daten personenbezogene Daten sind, verarbeiten wir sie im Einklang mit unserer Datenschutzerklärung, in der Sie auch Informationen zu Ihren Rechten finden.",
+            "Bei Fragen zu Cookies wenden Sie sich bitte an info{'@'}otelapps.com."
+          ]
+        }
+      ],
+      "table": {
+        "title": "Übersicht der Cookies und ähnlichen Technologien",
+        "headers": ["Name", "Zweck", "Kategorie", "Speicherdauer"],
+        "categoryNecessary": "Notwendig",
+        "rows": [
+          [
+            "cookie_consent",
+            "Speichert Ihre Entscheidung über die Einwilligung in die Verwendung von Cookies.",
+            "Notwendig",
+            "12 Monate"
+          ],
+          [
+            "locale",
+            "Merkt sich die von Ihnen auf der Website gewählte Sprache.",
+            "Notwendig",
+            "12 Monate"
+          ],
+          [
+            "theme",
+            "Speichert die Einstellung des Website-Erscheinungsbilds.",
+            "Notwendig",
+            "12 Monate"
+          ]
+        ]
+      },
+      "settings": {
+        "title": "Cookie-Einstellungen",
+        "desc": "Hier können Sie Ihre Einwilligung in optionale Cookies jederzeit erteilen oder widerrufen. Notwendige Cookies bleiben immer aktiv.",
+        "question": "Stimmen Sie der Verwendung von Cookies zu?",
+        "accept": "Ja, ich stimme zu",
+        "reject": "Nein, ich stimme nicht zu",
+        "statusLabel": "Ihre aktuelle Auswahl",
+        "accepted": "Einwilligung erteilt",
+        "rejected": "Einwilligung abgelehnt",
+        "unset": "Sie haben noch nicht entschieden",
+        "savedAt": "Gespeichert am",
+        "saved": "Ihre Auswahl wurde gespeichert."
+      }
+    }
+  },
+  "cookieBanner": {
+    "title": "Stimmen Sie der Verwendung von Cookies zu?",
+    "text": "Notwendige Cookies setzen wir ein, damit die Website funktioniert. Mit Ihrer Einwilligung möchten wir zusätzlich Cookies zur Reichweitenmessung verwenden. Sie können Ihre Auswahl jederzeit ändern.",
+    "more": "Mehr Informationen",
+    "accept": "Ja, ich stimme zu",
+    "reject": "Nein, danke",
+    "aria": "Einwilligung zur Verwendung von Cookies"
+  },
+  "forms": {
+    "errors": {
+      "required": "Bitte füllen Sie dieses Feld aus.",
+      "select": "Bitte wählen Sie eine Option aus.",
+      "consent": "Zum Absenden ist Ihre Zustimmung erforderlich.",
+      "name": "Bitte nur Buchstaben, Leerzeichen, Bindestriche oder Apostrophe verwenden.",
+      "email": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "phone": "Bitte geben Sie eine gültige Telefonnummer ein, z. B. +49 30 1234567.",
+      "message": "Ihre Nachricht muss mindestens 10 Zeichen lang sein.",
+      "tooLong": "Der Text ist zu lang."
+    },
+    "sending": "Wird gesendet…",
+    "failure": "Das Formular konnte nicht gesendet werden. Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+    "success": {
+      "title": "Vielen Dank!",
+      "text": "Wir haben Ihre Nachricht erhalten und melden uns in Kürze bei Ihnen.",
+      "again": "Weitere Nachricht senden"
     }
   }
 }

@@ -24,7 +24,7 @@ const currentYear = new Date().getFullYear();
 <template>
   <footer class="bg-white dark:bg-[#16171A] text-gray-800 mt-16 sm:mt-20 lg:mt-24">
     <!-- Newsletter -->
-    <section class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 hidden">
+    <section class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-10 hidden">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 sm:gap-6">
         <div>
           <h3 class="text-base sm:text-lg font-semibold dark:text-white">Join our newsletter</h3>
@@ -60,7 +60,7 @@ const currentYear = new Date().getFullYear();
     <hr class="border-gray-800 w-full mx-auto" />
 
     <!-- Links columns -->
-    <section class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+    <section class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12">
       <div
         class="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 lg:gap-10"
       >
@@ -116,14 +116,14 @@ const currentYear = new Date().getFullYear();
               'max-h-96 opacity-100': openDropdowns.klicoveFunkce
             }"
           >
-            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/HotelDirectory" @click="closeDropdown('klicoveFunkce')">Informace o hotelu</router-link></li>
-            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/MobileOrdering" @click="closeDropdown('klicoveFunkce')">Objednávání</router-link></li>
-            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/TripPlanner" @click="closeDropdown('klicoveFunkce')">Trip Planner</router-link></li>
-            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/VirtualReceptionist" @click="closeDropdown('klicoveFunkce')">Live chat + AI virtuální recepční</router-link></li>
-            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/CheckInCheckOut" @click="closeDropdown('klicoveFunkce')">Online check-in + check-out</router-link></li>
-            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/VirtualKey" @click="closeDropdown('klicoveFunkce')">Virtuální pokojová karta</router-link></li>
-            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/AnalyticsInsights" @click="closeDropdown('klicoveFunkce')">Analytika a statistiky</router-link></li>
-            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/StayProgress" @click="closeDropdown('klicoveFunkce')">Průběh pobytu</router-link></li>
+            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/HotelDirectory" @click="closeDropdown('klicoveFunkce')">{{ $t('footer.button2.items[0]') }}</router-link></li>
+            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/MobileOrdering" @click="closeDropdown('klicoveFunkce')">{{ $t('footer.button2.items[1]') }}</router-link></li>
+            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/TripPlanner" @click="closeDropdown('klicoveFunkce')">{{ $t('footer.button2.items[2]') }}</router-link></li>
+            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/VirtualReceptionist" @click="closeDropdown('klicoveFunkce')">{{ $t('footer.button2.items[3]') }}</router-link></li>
+            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/CheckInCheckOut" @click="closeDropdown('klicoveFunkce')">{{ $t('footer.button2.items[4]') }}</router-link></li>
+            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/VirtualKey" @click="closeDropdown('klicoveFunkce')">{{ $t('footer.button2.items[5]') }}</router-link></li>
+            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Product/AnalyticsInsights" @click="closeDropdown('klicoveFunkce')">{{ $t('footer.button2.items[6]') }}</router-link></li>
+            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/StayProgress" @click="closeDropdown('klicoveFunkce')">{{ $t('footer.button2.items[7]') }}</router-link></li>
           </ul>
         </article>
 
@@ -208,8 +208,8 @@ const currentYear = new Date().getFullYear();
             }"
           >
             <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="" @click="closeDropdown('legal')">{{ $t('footer.button5.items[0]') }}</router-link></li>
-            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="" @click="closeDropdown('legal')">{{ $t('footer.button5.items[1]') }}</router-link></li>
-            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="" @click="closeDropdown('legal')">{{ $t('footer.button5.items[2]') }}</router-link></li>
+            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Legal/Cookies" @click="closeDropdown('legal')">{{ $t('footer.button5.items[1]') }}</router-link></li>
+            <li class="not-dark:hover:text-gray-900 cursor-pointer"><router-link to="/Legal/GDPR" @click="closeDropdown('legal')">{{ $t('footer.button5.items[2]') }}</router-link></li>
           </ul>
         </article>
       </div>
@@ -219,7 +219,7 @@ const currentYear = new Date().getFullYear();
 
     <!-- Bottom bar -->
     <section
-      class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6 flex flex-col sm:flex-row items-center justify-between gap-4"
+      class="max-w-screen-2xl mx-auto page-gutter py-4 sm:py-6 flex flex-col sm:flex-row items-center justify-between gap-4"
     >
       <img src="../assets/logo_text.jpg" alt="OtelApps logo" class="h-10 md:h-15 lg:h-20 w-auto" />
 
@@ -246,7 +246,7 @@ const currentYear = new Date().getFullYear();
         </article>
       </div>
 
-      <p class="text-xs text-gray-600 dark:text-white">© {{ currentYear }} OtelApps. All rights reserved.</p>
+      <p class="text-xs text-gray-600 dark:text-white">© {{ currentYear }} OtelApps. {{ $t('footer.rights') }}</p>
     </section>
   </footer>
 </template>

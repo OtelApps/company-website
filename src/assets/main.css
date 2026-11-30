@@ -1,2 +1,20 @@
 @config "../../tailwind.config.js";
 @import 'tailwindcss';
+
+/*
+ * Společná šířka a boční odsazení hlavičky, sekcí stránek a patičky.
+ */
+@utility page-gutter {
+  padding-inline: 1.5rem; /* 24px – mobil */
+
+  &.max-w-screen-2xl {
+    max-width: 104rem; /* 1664px */
+  }
+
+  @media (width >= 40rem) {
+    padding-inline: 2.5rem; /* 40px – sm */
+  }
+  @media (width >= 64rem) {
+    padding-inline: 4rem; /* 64px – lg a víc */
+  }
+}

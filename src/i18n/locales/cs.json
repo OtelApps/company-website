@@ -7,7 +7,8 @@
       "aboutUs": "O nás",
       "contact": "Kontakt",
       "login": "Přihlásit se",
-      "bookDemo": "Vyzkoušet demo-verzi"
+      "bookDemo": "Domluvit ukázku",
+      "stayProgress": "Průběh pobytu"
     },
     "menu": {
       "ecosystem": "Ecosystem",
@@ -19,6 +20,10 @@
       "guestWebApp": {
         "title": "Webová aplikace pro hosty",
         "desc": "Nezatěžujte hosty stahováním aplikací. Stačí otevřít webový prohlížeč k tomu, aby měl váš host vše na dosah ruky."
+      },
+      "webAdmin": {
+        "title": "WebAdmin pro obsluhu hotelu",
+        "desc": "Jedno místo pro správu obsahu a služeb mobilní aplikace — bez chaosu v e-mailech a tabulkách."
       },
       "hotelDirectory": {
         "title": "Informace o hotelu",
@@ -87,7 +92,8 @@
         "Live chat + AI virtuální recepční",
         "Online check-in + check-out",
         "Virtuální pokojová karta",
-        "Rezervace"
+        "Analytika a statistiky",
+        "Průběh pobytu"
       ]
     },
     "button3": {
@@ -117,7 +123,7 @@
       "desc": "Prostřednictvím naší intuitivní mobilní aplikace dáváme hostům do rukou nástroj pro snadnou komunikaci a přístup ke službám. Hotelům poskytujeme webové rozhraní, které zjednodušuje správu těchto požadavků, pomáhá řídit interní procesy, efektivně spravovat náklady, navyšovat tržby a spokojenost hostů.",
       "desc1": "Prostřednictvím naší intuitivní mobilní aplikace dáváme hostům do rukou nástroj pro snadnou komunikaci a přístup ke službám.",
       "desc2": "Hotelům poskytujeme webové rozhraní, které zjednodušuje správu těchto požadavků, pomáhá řídit interní procesy, efektivně spravovat náklady, navyšovat tržby a spokojenost hostů.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "section2": {
       "title": "Zvyšte tržby svého hotelu a spokojenost vašich hostů.",
@@ -253,8 +259,7 @@
       "message2": "Vaše zpráva",
       "communication": "Souhlasím se zasíláním sdělení od OtelApps",
       "agreement": ["Příjmám", "Obchodní podmínky", "a", "Zásady ochrany osobních údajů"],
-      "button": "Odeslat",
-      "errors": ["Zadej pouze písmena", "Zadejte telefonní číslo v mezinárodním formátu"]
+      "button": "Odeslat"
     }
   },
   "aboutUs": {
@@ -330,7 +335,7 @@
     "section1": {
       "title": "Digitální průvodce hotelem",
       "desc": "Vytvořte pro své hosty digitální prostor, kde najdou vše potřebné. Veškeré důležité informace o hotelu tak budou mít na jednom místě, vždy dostupné a aktuální.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "section2": {
       "title": "Virtuální průvodce hotelem",
@@ -394,7 +399,7 @@
     "section1": {
       "title": "Jednodušší objednávky, vyšší tržby",
       "desc": "Umožněte hostům objednávat a platit přímo z jejich telefonu. Propojte přání hosta s kuchyní a zajistěte raketový růst tržeb v restauraci i lobby baru díky rychlému a bezchybnému servisu.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "section2": {
       "title": "Revoluce vašeho servisu služeb",
@@ -468,7 +473,7 @@
     "section1": {
       "title": "Webová aplikace pro hosty",
       "desc": "Nezatěžujte hosty stahováním aplikací. Stačí otevřít webový prohlížeč k tomu, aby měl váš host vše na dosah ruky – informace o hotelu, objednávky, rezervace i zpětnou vazbu.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "preview": {
       "title": "Zážitek jako v nativní aplikaci",
@@ -552,7 +557,7 @@
     "section1": {
       "title": "Řešte negativní zážitky hostů hned, když nastanou",
       "desc": "Negativní recenze bolí a to zejména ty, kterým jste mohli předejít. Otel Apps vám dává šanci zachytit nespokojenost hosta okamžitě, ještě během jeho pobytu, a proměnit tak špatnou zkušenost v pozitivní.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "section2": {
       "title": "Proměňte zpětnou vazbu ve svou největší výhodu",
@@ -620,7 +625,7 @@
     "section1": {
       "title": "Mějte přání svých hostů pod kontrolou",
       "desc": "Zvyšte produktivitu svého týmu při péči o hosty. Díky centralizaci všech úkolů a požadavků na jednom místě získáte dokonalý přehled a zajistíte, že žádné přání nezůstane bez odezvy.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "section2": {
       "title": "Už žádné zapomenuté přání hosta",
@@ -694,7 +699,7 @@
     "section1": {
       "title": "Dělejte rozhodnutí na základě reálných dat",
       "desc": "Získejte okamžitý přehled o tom, jak hosté využívají vaše služby. Díky statistikám přesně zjistíte, co funguje skvěle a kde je prostor pro zlepšení. S jasnými daty v ruce učiníte moudřejší rozhodnutí, která podpoří růst vašeho hotelu.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "section2": {
       "title": "Proměňte data v chytrá rozhodnutí",
@@ -762,7 +767,7 @@
     "hero": {
       "title": "Zlepšete komunikaci a budujte vztahy s vašimi hosty",
       "desc": "Vaši hosté už dnes telefonem ovládají a komunikují s celým svým světem. S OTEL APPS jim otevřete dveře ke všem vašim službám přímo v jejich mobilu – a získáte jedinečnou šanci, jak s nimi vybudovat silnější vztah.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "features": {
       "title": "Vaše služby budou dostupné kdykoliv a kdekoliv pro vaše hosty.",
@@ -827,7 +832,7 @@
     "hero": {
       "title": "Guest Experience systém pro městské hotely",
       "desc": "Dnešní hosté vyžadují pobyt bez starostí. Naše digitální řešení se postarají o to, aby každé jejich přání bylo splněno rychle, hladce a přesně tak, jak očekávají od moderního hotelu 21. století.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "era": {
       "title": "Nová éra městských hotelů",
@@ -904,7 +909,7 @@
     "hero": {
       "title": "Guest Experience systém pro boutique hotely",
       "desc": "Otel Apps je navržen tak, aby zachoval exkluzivitu vašeho hotelu a zároveň vám umožnil poskytovat kvalitní a vysoce personalizovanou péči, kterou vaši hosté očekávají.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "features": {
       "title": "Tvořte nezapomenutelné zážitky",
@@ -990,7 +995,7 @@
     "hero": {
       "title": "Vyšší úroveň zážitku pro menší hotely",
       "desc": "Modernizujte svůj provoz s Otel Apps. Automatizujte rutinu, oslovte správné hosty a získejte svobodu řídit svůj hotel po svém.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "advantages": {
       "title": "Výkon, jednoduchost a flexibilita v jednom systému",
@@ -1071,6 +1076,608 @@
         "title": "Všechny rezervace pod jednou střechou",
         "desc": "Připojte se k distribučním kanálům a spravujte vše z jednoho místa."
       }
+    }
+  },
+  "common": {
+    "exploreMore": {
+      "title": "Objevte další možnosti s Otel Apps",
+      "cards": {
+        "mobileApp": {
+          "title": "Mobilní aplikace",
+          "desc": "Umožněte hostům spravovat celý pobyt z jejich telefonu."
+        },
+        "mobileOrdering": {
+          "title": "Mobilní objednávky",
+          "desc": "Zvyšte prodeje díky snadnému objednávání na pokoj."
+        },
+        "hotelGuide": {
+          "title": "Hotelový průvodce",
+          "desc": "Veškeré informace o hotelu a službách přehledně na jednom místě."
+        },
+        "taskManager": {
+          "title": "Task manager",
+          "desc": "Efektivní vyřizování požadavků hostů pro personál."
+        }
+      }
+    }
+  },
+  "stayProgress": {
+    "hero": {
+      "title": "Provázejte hosty celým jejich pobytem",
+      "desc": "Od okamžiku rezervace, přes bezstarostný pobyt, až po pohodlný odjezd. Otel Apps digitalizuje a zjednodušuje každý krok na hostově cestě, zvyšuje vaše tržby a šetří čas vašemu personálu.",
+      "button": "Domluvit ukázku",
+      "mock": {
+        "heading": "Cesta vašeho hosta",
+        "badge": "Aktivní pobyt",
+        "step1": {
+          "title": "1. Před příjezdem",
+          "desc": "Online Check-in dokončen, preference uloženy a doklady ověřeny."
+        },
+        "step2": {
+          "title": "2. Během pobytu",
+          "now": "Právě teď",
+          "room": "Pokoj 204",
+          "connected": "Připojeno",
+          "openKey": "Otevřít pokoj klíčem"
+        },
+        "step3": {
+          "title": "3. Odjezd z hotelu",
+          "desc": "Online vyúčtování minibaru a služeb, platba z pokoje bez front."
+        }
+      }
+    },
+    "phase1": {
+      "badge": "1. FÁZE",
+      "title": "Před příjezdem: První dojem dělá divy",
+      "desc": "Zaujměte hosty ještě předtím, než překročí práh vašeho hotelu. Nabídněte jim plně digitální check-in z pohodlí domova a zjistěte jejich preference.",
+      "cards": [
+        { "title": "Uvítací zpráva a e-mail", "desc": "Automatické rozesílání SMS a e-mailů s uvítáním a instrukcemi pro hladký příjezd." },
+        { "title": "Digitální Check-in a platba", "desc": "Host pohodlně předem vyplní registraci, naskenuje doklady a provede platbu online." },
+        { "title": "Digitální průvodce", "desc": "Zodpovězte často kladené dotazy dříve, než se hosté vůbec stihnou zeptat." },
+        { "title": "Preference hostů", "desc": "Zjistěte detaily (alergie, polštáře, účel) a připravte jim zážitek šitý na míru." }
+      ],
+      "mock": {
+        "label": "příchozí zpráva • Nyní",
+        "title": "Vítejte v hotelu, pane Dvořáku! 👋",
+        "desc": "Váš pobyt začíná zítra. Chcete-li přeskočit fronty na recepci, vyplňte prosím online check-in za méně než 2 minuty.",
+        "button": "Spustit rychlý check-in"
+      }
+    },
+    "phase2": {
+      "badge": "2. FÁZE",
+      "title": "Během pobytu: zážitek bez komplikací",
+      "desc": "Udělejte pobyt svých hostů pohodlným a nezapomenutelným. Veškeré služby, mobilní klíče i komunikaci s recepcí mají okamžitě k dispozici ve svém telefonu.",
+      "cards": [
+        { "title": "Virtuální klíč od pokoje", "desc": "Bezkontaktní a bezpečné otevírání pokojových dveří ze telefonu hosta." },
+        { "title": "Chytrý katalog služeb", "desc": "Objednávání pokojové služby, rezervace wellness a produktů z nabídky hotelu na jeden klik." },
+        { "title": "WiFi Landing Page & QR", "desc": "Připojení na hotelovou WiFi automaticky otevře hotelový rozcestník a promo akce přes QR kódy." },
+        { "title": "Komunikace s recepcí", "desc": "Hosté mohou komunikovat s recepcí prostřednictvím mobilní aplikace." }
+      ],
+      "mock": {
+        "hotel": "Hotel Otel Apps",
+        "roomWifi": "Pokoj 204 • Wifi: Grand_Guest",
+        "servicesLabel": "Hotelové služby",
+        "service1": { "title": "Snídaně na pokoj", "time": "Objednat do 10:00", "button": "Objednat" },
+        "service2": { "title": "Privátní wellness", "time": "Rezervovat volné termíny", "button": "Rezervovat" }
+      }
+    },
+    "phase3": {
+      "badge": "3. FÁZE",
+      "title": "Před odjezdem: Perfektní dojem až do konce",
+      "desc": "Ujistěte se, že odjezd proběhne bez front na recepci. Umožněte hostům zkontrolovat účet a zaplatit z pokoje, a poté je potěšte personalizovaným rozloučením.",
+      "cards": [
+        { "title": "Online Check-out a platba", "desc": "Host zkontroluje finální pokojový účet a zaplatí jej online při check-outu." },
+        { "title": "Digitální faktura", "desc": "Automatické zaslání faktury na e-mail hosta ihned po odhlášení z hotelu." },
+        { "title": "Feedback & Dotazník", "desc": "Odeslání zprávy na rozloučenou s dotazníkem spokojenosti a nabídkou věrnostních slev." },
+        { "title": "Věrnostní program", "desc": "Snadné navázání vztahu pro přímé rezervace a zamezení vysokým provizím na OTA portálech." }
+      ],
+      "mock": {
+        "title": "Hotelové vyúčtování",
+        "roomDeparture": "Pokoj 204 • Odjezd dnes",
+        "quickCheckout": "Rychlý odjezd",
+        "items": [
+          { "label": "Ubytování (2 noci)", "price": "4 200 Kč" },
+          { "label": "Minibar (Pilsner, Oříšky)", "price": "180 Kč" },
+          { "label": "Městský poplatek", "price": "100 Kč" }
+        ],
+        "totalLabel": "Celkem k úhradě",
+        "totalPrice": "4 480 Kč",
+        "payButton": "Zaplatit a odhlásit se",
+        "note": "Faktura Vám bude automaticky odeslána na e-mail."
+      }
+    },
+    "exploreMore": {
+      "title": "Objevte další možnosti s Otel Apps",
+      "desc": "Průběh pobytu je jen jednou z částí platformy. Prozkoumejte další specializované funkce, které vám pomohou digitalizovat a zefektivnit provoz hotelu.",
+      "cards": [
+        { "title": "Mobilní aplikace", "desc": "Umožněte hostům spravovat celý pobyt z jejich telefonu." },
+        { "title": "Live chat + AI recepční", "desc": "Zefektivněte komunikaci s hosty a zvyšte prodeje služeb." },
+        { "title": "Online check-in/out", "desc": "Urychlete proces příjezdu a odjezdu hostů bez zbytečných front." },
+        { "title": "Virtuální pokojová karta", "desc": "Moderní otevírání dveří pokoje pomocí mobilu místo klíčů." }
+      ]
+    }
+  },
+  "tripPlanner": {
+    "hero": {
+      "title": "Naplánujte hostům nezapomenutelné zážitky v Praze",
+      "desc": "S funkcí Trip Planner v naší mobilní aplikaci mají vaši hosté celou Prahu jako na dlani. Pomozte jim objevit nejznámější místa, naplánovat skvělé výlety a užít si pobyt na maximum.",
+      "button": "Domluvit ukázku"
+    },
+    "mockup": {
+      "appName": "Trip Planner",
+      "city": "Praha",
+      "search": "Kam se chcete vydat?",
+      "castle": "Pražský hrad",
+      "bridge": "Karlův most",
+      "clock": "Orloj",
+      "distance": "1.2 km od Vašeho hotelu",
+      "navigate": "Navigovat"
+    },
+    "features": {
+      "title": "Vše pro dokonalé objevování města",
+      "subtitle": "Interaktivní nástroj, který udělá z každé procházky Prahou perfektní zážitek.",
+      "items": [
+        { "title": "Interaktivní mapa", "desc": "Přehledná mapa Prahy s vyznačenými body, která hosty navede přímo k cíli." },
+        { "title": "Nejznámější památky", "desc": "Katedrála sv. Víta, Karlův most nebo Staroměstské náměstí. Hosté snadno zjistí potřebné informace." },
+        { "title": "Plánování tras", "desc": "Jednoduše propojitelné body do jedné trasy pro efektivní využití času při procházkách Prahou." },
+        { "title": "Doporučení od hotelu", "desc": "Možnost přidat vaše osobní tipy na skryté kavárny, restaurace nebo oblíbená místa, která v průvodci nenajdou." },
+        { "title": "Dostupné v mobilu", "desc": "Plánovač je vždy po ruce v hostově chytrém telefonu, přesně když ho potřebují na cestách městem." },
+        { "title": "Chytrá navigace", "desc": "Propojení s běžnými mapovými aplikacemi pro plynulý přechod k samotné navigaci krok za krokem." }
+      ]
+    },
+    "whyChoose": {
+      "title": "Proč nabídnout hostům plánování výletů?",
+      "desc": "Trip Planner není jen mapa, je to váš digitální průvodce. Usnadníte hostům pobyt a zároveň jim nabídnete profesionální péči.",
+      "benefits": [
+        { "title": "Úspora času pro recepci", "desc": "Méně opakujících se dotazů na cestu a památky znamená více času pro personál na důležitější úkoly." },
+        { "title": "Hodnotná doporučení", "desc": "Sdílejte své lokální znalosti a pomozte hostům zažít autentickou Prahu, což ocení v pozitivních recenzích." },
+        { "title": "Lepší zážitek z pobytu", "desc": "Hosté, kteří se ve městě snadno orientují a vidí to nejlepší, odjíždějí mnohem spokojenější." }
+      ],
+      "imageCaption": "Ukázka interaktivní mapy v aplikaci"
+    },
+    "exploreMore": {
+      "desc": "Trip Planner je jen jedna z mnoha funkcí. Prozkoumejte, jak může celá platforma pomoci vašemu hotelu."
+    }
+  },
+  "virtualReceptionist": {
+    "hero": {
+      "title": "Buďte neustále ve spojení se svými hosty",
+      "desc": "Komunikujte snadno a rychle se svými hosty a ulevte personálů díky chytré AI virtuální recepční, která okamžitě vyřídí rutinní dotazy a doporučuje vaše služby 24 hodin denně, 7 dní v týdnu.",
+      "button": "Domluvit ukázku"
+    },
+    "mockup": {
+      "name": "Virtuální recepční",
+      "status": "Online",
+      "msg1": "Dobrý den! Jsem vaše virtuální asistentka z hotelu. Jak vám mohu zpříjemnit pobyt?",
+      "msg2": "Do kolika hodin jsou zítra snídaně?",
+      "msg3": "Snídaně se podávají od 7:00 do 10:30 v hlavní restauraci. Přejete si donést snídani na pokoj?"
+    },
+    "features": {
+      "title": "Komplexní řešení pro komunikaci s hosty",
+      "subtitle": "Zajistěte okamžitou odpověď na každý dotaz hostů. Náš systém chytře kombinuje umělou inteligenci s lidským přístupem.",
+      "items": [
+        { "title": "AI virtuální recepční", "desc": "Automatické a okamžité odpovědi na nejčastější dotazy. Uvolněte ruce svému personálu od rutinních otázek a dopřejte jim čas na skutečnou péči o hosty." },
+        { "title": "Plynulý přechod na živý chat", "desc": "Když AI narazí na složitější požadavek, chat se bez přerušení přesměruje na personál hotelu, a to včetně celé historie probíhající konverzace." },
+        { "title": "Inteligentní upselling", "desc": "AI dokáže číst kontext a v pravý okamžik nabídnout doplňkové služby – například masáž po dlouhém výletě nebo prodloužený check-out před odletem." },
+        { "title": "Vícejazyčná podpora a automatický překlad", "desc": "Překonejte jazykové bariéry. Komunikujte s hosty v jejich mateřském jazyce. Náš systém automaticky překládá komunikaci v reálném čase." }
+      ]
+    },
+    "whyChoose": {
+      "title": "Tři hlavní důvody, proč zavést chat s AI",
+      "items": [
+        { "title": "Úleva pro recepci", "desc": "Až 70 % běžných dotazů typu „kdy jsou snídaně“ nebo „jaké je heslo na Wi-Fi“ vyřeší AI recepční automaticky. Personál se tak může plně věnovat vašim hostům." },
+        { "title": "Zvýšení tržeb", "desc": "Pokud se host ptá na masáže, umělá inteligence mu okamžitě pošle odkaz na rezervaci nebo nabídne slevu, a významně tak podpoří prodej doplňkových služeb." },
+        { "title": "Perfektní dojem u hostů", "desc": "Hosté získají okamžitou a zdvořilou odpověď i ve 3 ráno. Tento neustálý a spolehlivý servis se velmi rychle projeví na vašem hodnocení a recenzích." }
+      ]
+    },
+    "exploreMore": {
+      "desc": "Live chat + AI virtuální recepční je jen jednou z mnoha funkcí. Prozkoumejte, jak může celá platforma pomoci vašemu hotelu."
+    }
+  },
+  "checkInCheckOut": {
+    "hero": {
+      "title": "Přivítejte hosty bez front a papírování",
+      "desc": "Umožněte svým hostům přeskočit recepci. S kompletním online check-inem a check-outem vyřídí registraci, naskenují doklady, zaplatí účet a podepíšou ubytovací kartu přímo ve svém telefonu.",
+      "button": "Chci nezávaznou ukázku"
+    },
+    "mockup": {
+      "title": "Online Check-in",
+      "step": "Krok 2 ze 3",
+      "heading": "Vyfoťte svůj občanský průkaz nebo pas",
+      "desc": "Pro bezpečné a rychlé načtení údajů umístěte doklad do vyznačeného rámečku.",
+      "hint": "Zarovnejte doklad a stiskněte spoušť",
+      "button": "Naskenovat a pokračovat"
+    },
+    "timeline": {
+      "title": "Průběh pobytu bez jediné papírové karty",
+      "subtitle": "Od rezervace až po finální odhlášení z hotelu.",
+      "steps": [
+        { "title": "Před příjezdem", "desc": "Host obdrží 24 hodin před příjezdem e-mail nebo SMS s výzvou k online check-inu. Vyplní své kontaktní údaje, bezpečně naskenuje doklad totožnosti (pas/OP) a potvrdí digitálním podpisem." },
+        { "title": "Příjezd", "desc": "Recepce má již všechny legislativní náležitosti předem schválené a zadané v PMS systému. Host nemusí na recepci vyplňovat žádné formuláře. Po příjezdu rovnou otevírá svůj pokoj přes digitální klíč v telefonu." },
+        { "title": "Odjezd (Check-out)", "desc": "Ráno v den odjezdu host v aplikaci zkontroluje svůj hotelový účet (ubytování, konzumaci z minibaru, wellness), provede bezpečně online platbu přes integrovanou bránu a kliknutím potvrdí odjezd." }
+      ]
+    },
+    "stats": {
+      "value": "-80%",
+      "label": "Zkrácení front na recepci",
+      "desc": "Už žádné zbytečné papírování a zdlouhavé přepisování občanských průkazů na recepci během ranních a odpoledních špiček.",
+      "features": [
+        { "title": "Platební brána a pre-autorizace", "desc": "Host může bezpečně zaplatit kartou, Apple Pay nebo Google Pay. Možnost předběžné autorizace karty jako záruky na útratu." },
+        { "title": "Elektronický podpis ubytovací karty", "desc": "Plně digitální ubytovací karta s právně uznávaným podpisem přímo na obrazovce mobilu. Splňuje veškeré místní legislativní standardy." },
+        { "title": "Plná integrace s PMS", "desc": "Data hosta i platby se okamžitě a bezpečně synchronizují s vaším hotelovým systémem. Žádná ruční práce a nulové riziko lidské chyby." }
+      ]
+    },
+    "exploreMore": {
+      "desc": "Online check-in + check-out je jen jednou z mnoha funkcí. Prozkoumejte, jak může celá platforma pomoci vašemu hotelu."
+    }
+  },
+  "virtualKey": {
+    "hero": {
+      "title": "Telefon jako klíč",
+      "desc": "Zapomeňte na ztracené plastové karty a fronty na recepci. S virtuální pokojovou kartou v aplikaci mohou vaši hosté odemknout dveře svého pokoje pouhým přiložením telefonu.",
+      "button": "Zjistit více o integracích"
+    },
+    "mockup": {
+      "room": "Pokoj",
+      "tap": "Přiložte k zámku pro odemčení",
+      "statusLabel": "Stav:",
+      "statusValue": "Aktivní"
+    },
+    "howItWorks": {
+      "title": "Jak to celé funguje?",
+      "subtitle": "Zcela bezkontaktní proces od rezervace až po vstup do pokoje.",
+      "steps": [
+        { "title": "1. Check-in v aplikaci", "desc": "Host provede online check-in přímo ve svém mobilním telefonu před příjezdem do hotelu." },
+        { "title": "2. Vydání klíče", "desc": "Systém automaticky vygeneruje bezpečný digitální klíč a stáhne ho do aplikace hosta." },
+        { "title": "3. Odemčení dveří", "desc": "Při příchodu stačí přiložit telefon se zapnutým Bluetooth nebo NFC ke dveřnímu zámku." }
+      ]
+    },
+    "benefits": {
+      "title": "Výhody virtuálního klíče",
+      "security": { "title": "Nejvyšší bezpečnost", "desc": "Digitální klíče jsou zabezpečeny moderním šifrováním. Nelze je snadno zkopírovat, a pokud host ztratí telefon, přístup lze okamžitě na dálku zablokovat přes recepční systém." },
+      "eco": { "title": "Šetrné k přírodě", "desc": "Eliminujte tisíce ztracených a vyhozených plastových karet ročně. Vše je 100% digitální." },
+      "noWaiting": { "title": "Žádné čekání", "desc": "Rovnou na pokoj." },
+      "compatibility": { "title": "Kompatibilita", "desc": "Salto, Assa Abloy a další." }
+    },
+    "exploreMore": {
+      "desc": "Virtuální pokojová karta je jen jednou z mnoha funkcí. Prozkoumejte, jak může celá platforma pomoci vašemu hotelu."
+    }
+  },
+  "webAdmin": {
+    "hero": {
+      "eyebrow": "Administrace hotelu",
+      "title": "OtelApps WebAdmin",
+      "desc": "Dávám hotelům jedno místo, odkud ovládají mobilní aplikaci pro hosty — obsah, služby i zpětnou vazbu bez chaosu v e-mailech a tabulkách.",
+      "demoButton": "Domluvit ukázku",
+      "guestAppButton": "Mobilní app pro hosty",
+      "imageAlt": "OtelApps WebAdmin — přehled a dashboard",
+      "imageCaption": "Přehled modulů a stavu obsahu v jednom pohledu"
+    },
+    "intro": "OtelApps WebAdmin je administrace pro hotelový tým, který chce hostům nabídnout moderní mobilní zážitek bez IT oddělení na telefonu každý den. Z jednoho přehledného portálu spravujete to, co host uvidí v aplikaci: nabídky restaurací a barů, služby na pokoji, volnočasové tipy i důležité informace — rychle, konzistentně a podle toho, co váš hotel skutečně nabízí. Modulární stavba znamená, že zapínáte jen to, co potřebujete, takže rozhraní zůstává čisté a školení personálu je krátké.",
+    "content": {
+      "imageAlt": "OtelApps WebAdmin — úpravy obsahu pro hosty",
+      "imageCaption": "Editor a struktura toho, co host uvidí v mobilu",
+      "title": "Obsah pod kontrolou",
+      "desc": "Jedno přehledné místo pro všechno, co potřebujete řešit a mít pod kontrolou.",
+      "rows": [
+        { "title": "Restaurace, bary a pokojová služba: ", "text": "nabídky jídel a nápojů, služby na pokoji a informace k objednání — srozumitelně pro hosta." },
+        { "title": "Obsah a tipy: ", "text": "volnočasové tipy, pravidla hotelu a důležité informace bez zbytečných dotazů na recepci." },
+        { "title": "Provoz a zpětná vazba: ", "text": "přehled aktivit, concierge požadavků a signálů od hostů ještě během pobytu." }
+      ]
+    },
+    "about": {
+      "title": "O projektu",
+      "subtitle": "Od recepce po management — jedna pravda o obsahu v mobilu hosta.",
+      "p1": "Hotely dnes soutěží nejen postelí, ale i digitálním servisem. OtelApps WebAdmin jsem navrhl jako řídicí centrum pro takovou mobilní aplikaci: místo, kde recepce, gastronomie nebo concierge jedním klikem aktualizují nabídky, otevírací dobu, obsah pro hosta a kde má management přehled o aktivitách, zpětné vazbě nebo concierge požadavcích.",
+      "p2": "Cílem není „další admin“, ale méně chyb, rychlejší reakce na hosta a jednotná značka napříč tím, co host v telefonu vidí. Díky modulům se systém přizpůsobí velikosti provozu, od butikového hotelu po resort s širokým výběrem služeb."
+    },
+    "pillars": {
+      "title": "Co z WebAdminu získáte",
+      "subtitle": "Tři principy, které drží obsah, tým i škálování pohromadě.",
+      "cards": [
+        { "title": "Aktuální informace pro hosta", "text": "Měníte obsah centralizovaně, ne po pokojích a kanálech." },
+        { "title": "Jedno místo pro personál", "text": "Méně ručního přepisování a domluvy „kdo to upraví“." },
+        { "title": "Škáluje se s hotelem", "text": "Moduly podle toho, co opravdu provozujete." }
+      ]
+    },
+    "gallery": {
+      "title": "Dva pohledy na stejný systém",
+      "dashboard": { "alt": "Dashboard WebAdmin", "caption": "Dashboard a moduly", "desc": "Přehled toho, co je zapnuté a kde tým právě pracuje" },
+      "content": { "alt": "Editor obsahu WebAdmin", "caption": "Editor obsahu pro hosta", "desc": "Struktura nabídek, textů a služeb, které host uvidí v aplikaci" }
+    },
+    "cta": {
+      "tech": "Náš WebAdmin slouží k správě hostů a jejich potřebám - jednoduché CRM pro přehlednost, efektivnost a vyšší výnosnost z každého hosta, díky personalizovanému a jednoduchému upsellu.",
+      "title": "Ukázka na míru",
+      "desc": "Projdem WebAdmin v kontextu vašeho provozu.",
+      "button": "Domluvit demo",
+      "guestApp": "Mobilní aplikace pro hosty",
+      "hotelInfo": "Informace o hotelu"
+    }
+  },
+  "legal": {
+    "updated": "Poslední aktualizace",
+    "contents": "Obsah",
+    "related": "Související dokumenty",
+    "gdpr": {
+      "title": "Zásady ochrany osobních údajů",
+      "subtitle": "Jak ve společnosti OtelApps nakládáme s vašimi osobními údaji, proč je zpracováváme a jaká práva v souvislosti s tím máte.",
+      "date": "14. srpna 2026",
+      "intro": "Ochrana vašich osobních údajů je pro nás důležitá. V těchto zásadách vysvětlujeme, jaké údaje o vás shromažďujeme, k čemu je používáme, komu je předáváme a jak můžete uplatnit svá práva podle nařízení Evropského parlamentu a Rady (EU) 2016/679 (GDPR) a zákona č. 110/2019 Sb., o zpracování osobních údajů.",
+      "sections": [
+        {
+          "title": "Správce osobních údajů",
+          "paragraphs": [
+            "Správcem vašich osobních údajů je společnost OtelApps, IČO 23905719, DIČ 23905719, se sídlem Příčná 1892/4, Nové Město, 110 00 Praha 1, Česká republika (dále jen „my“ nebo „správce“).",
+            "Ve všech záležitostech týkajících se zpracování osobních údajů nás můžete kontaktovat na e-mailu info{'@'}otelapps.com nebo telefonicky na čísle +420 604 607 225.",
+            "Nejmenovali jsme pověřence pro ochranu osobních údajů, protože nám tuto povinnost právní předpisy neukládají."
+          ]
+        },
+        {
+          "title": "Rozsah těchto zásad",
+          "paragraphs": [
+            "Tyto zásady popisují, jak nakládáme s osobními údaji návštěvníků našich webových stránek, zájemců o naše produkty a kontaktních osob našich zákazníků a obchodních partnerů.",
+            "Pokud pro hotel provozujeme aplikaci pro jeho hosty, zpracováváme údaje hostů zpravidla v roli zpracovatele podle pokynů daného hotelu, který je v takovém případě správcem. Informace o tomto zpracování vám poskytne příslušný hotel."
+          ]
+        },
+        {
+          "title": "Jaké osobní údaje zpracováváme",
+          "paragraphs": [
+            "Podle toho, jak s námi přijdete do kontaktu, zpracováváme zejména tyto kategorie údajů:"
+          ],
+          "items": [
+            "Identifikační a kontaktní údaje – jméno a příjmení, e-mailová adresa, telefonní číslo, země, název společnosti a pracovní pozice.",
+            "Údaje z komunikace – obsah zpráv z kontaktního formuláře, e-mailů a záznamy o telefonické či jiné komunikaci s vámi.",
+            "Údaje o poptávce – informace o vašem zájmu o konkrétní produkt, preferovaný termín ukázky a poznámky z jednání.",
+            "Technické údaje – IP adresa, typ a verze prohlížeče, operační systém, jazyk, datum a čas přístupu a stránka, ze které jste přišli.",
+            "Údaje z cookies a obdobných technologií – v rozsahu popsaném v Zásadách používání cookies."
+          ]
+        },
+        {
+          "title": "Účely a právní základy zpracování",
+          "paragraphs": [
+            "Osobní údaje zpracováváme vždy pro konkrétní účel a na základě odpovídajícího právního titulu:"
+          ],
+          "items": [
+            "Vyřízení vaší poptávky a komunikace s vámi – provedení opatření před uzavřením smlouvy na vaši žádost a náš oprávněný zájem odpovědět na dotaz [čl. 6 odst. 1 písm. b) a f) GDPR].",
+            "Uzavření a plnění smlouvy – poskytování našich produktů a služeb, podpora a fakturace [čl. 6 odst. 1 písm. b) GDPR].",
+            "Zasílání obchodních sdělení – váš souhlas, u našich stávajících zákazníků náš oprávněný zájem nabízet obdobné služby [čl. 6 odst. 1 písm. a) a f) GDPR]. Odběr můžete kdykoli odhlásit.",
+            "Provoz, zabezpečení a zlepšování webových stránek – náš oprávněný zájem na bezpečném a funkčním webu [čl. 6 odst. 1 písm. f) GDPR].",
+            "Měření návštěvnosti a analytika – váš souhlas udělený prostřednictvím cookie lišty [čl. 6 odst. 1 písm. a) GDPR].",
+            "Plnění právních povinností – zejména v oblasti účetnictví, daní a archivace [čl. 6 odst. 1 písm. c) GDPR].",
+            "Určení, výkon nebo obhajoba právních nároků – náš oprávněný zájem [čl. 6 odst. 1 písm. f) GDPR]."
+          ]
+        },
+        {
+          "title": "Odkud osobní údaje získáváme",
+          "paragraphs": [
+            "Většinu údajů získáváme přímo od vás – vyplněním formuláře na webu, e-mailovou nebo telefonickou komunikací, případně na veletrhu či obchodním jednání.",
+            "Technické údaje získáváme automaticky při vaší návštěvě webových stránek. Údaje o kontaktních osobách můžeme získat také od vašeho zaměstnavatele nebo z veřejně dostupných zdrojů, jako jsou veřejné rejstříky a firemní webové stránky.",
+            "Poskytnutí údajů je dobrovolné. Bez údajů označených ve formulářích jako povinné však nemůžeme vaši poptávku vyřídit."
+          ]
+        },
+        {
+          "title": "Komu osobní údaje předáváme",
+          "paragraphs": [
+            "K vašim údajům mají přístup naši zaměstnanci a spolupracovníci, kteří je potřebují pro výkon své práce, a dále tyto kategorie příjemců:"
+          ],
+          "items": [
+            "Poskytovatelé hostingu, cloudové infrastruktury a provozu webových stránek.",
+            "Poskytovatel služby pro zpracování formulářů, který nám doručuje zprávy odeslané z kontaktního formuláře.",
+            "Poskytovatelé e-mailových, komunikačních a kancelářských nástrojů.",
+            "Poskytovatelé nástrojů pro měření návštěvnosti, pokud jste k tomu udělili souhlas.",
+            "Účetní, daňoví a právní poradci.",
+            "Orgány veřejné moci, pokud nám povinnost údaje předat ukládá právní předpis."
+          ],
+          "note": "S dodavateli, kteří pro nás osobní údaje zpracovávají, uzavíráme smlouvy o zpracování osobních údajů. Vaše údaje neprodáváme ani je nepředáváme třetím stranám pro jejich vlastní marketing."
+        },
+        {
+          "title": "Předávání do třetích zemí",
+          "paragraphs": [
+            "Vaše osobní údaje zpracováváme primárně na území Evropské unie.",
+            "Pokud některý z našich dodavatelů zpracovává údaje mimo EU nebo Evropský hospodářský prostor, děje se tak výhradně na základě rozhodnutí Evropské komise o odpovídající úrovni ochrany, standardních smluvních doložek schválených Evropskou komisí nebo jiné vhodné záruky podle kapitoly V GDPR."
+          ]
+        },
+        {
+          "title": "Jak dlouho údaje uchováváme",
+          "paragraphs": [
+            "Osobní údaje uchováváme pouze po dobu nezbytnou k danému účelu:"
+          ],
+          "items": [
+            "Poptávka, která nevedla k uzavření smlouvy – nejdéle 12 měsíců od poslední komunikace.",
+            "Údaje související s uzavřenou smlouvou – po dobu jejího trvání a následně 10 let od jejího ukončení, zejména s ohledem na promlčecí lhůty.",
+            "Údaje zpracovávané na základě souhlasu – do odvolání souhlasu, nejdéle však 3 roky od jeho udělení.",
+            "Účetní a daňové doklady – po dobu stanovenou právními předpisy, zpravidla 10 let.",
+            "Technické a logovací údaje – zpravidla 12 měsíců."
+          ],
+          "note": "Po uplynutí uvedených dob osobní údaje bezpečně zlikvidujeme nebo nevratně anonymizujeme."
+        },
+        {
+          "title": "Zabezpečení osobních údajů",
+          "paragraphs": [
+            "Přijali jsme technická a organizační opatření, která odpovídají povaze zpracování a rizikům pro vaše práva a svobody.",
+            "Patří mezi ně šifrovaný přenos dat (HTTPS), řízení přístupových oprávnění podle zásady nezbytného minima, pravidelné aktualizace a zabezpečení systémů, zálohování dat a poučení a mlčenlivost osob, které s údaji pracují."
+          ]
+        },
+        {
+          "title": "Vaše práva",
+          "paragraphs": [
+            "V souvislosti se zpracováním osobních údajů máte tato práva:"
+          ],
+          "items": [
+            "Právo na přístup – získat potvrzení, zda vaše údaje zpracováváme, a obdržet jejich kopii spolu s informacemi o zpracování.",
+            "Právo na opravu – nechat opravit nepřesné údaje nebo doplnit neúplné údaje.",
+            "Právo na výmaz – nechat údaje smazat, pokud již nejsou potřebné, odvoláte souhlas nebo zpracování nemá jiný právní základ.",
+            "Právo na omezení zpracování – požadovat, abychom údaje dočasně pouze uchovávali, například po dobu ověření jejich přesnosti.",
+            "Právo na přenositelnost – získat údaje, které jste nám poskytli, ve strukturovaném, běžně používaném a strojově čitelném formátu.",
+            "Právo vznést námitku – proti zpracování založenému na oprávněném zájmu. Proti přímému marketingu můžete vznést námitku kdykoli a zpracování pro tento účel ihned ukončíme.",
+            "Právo odvolat souhlas – kdykoli a bez uvedení důvodu, aniž je tím dotčena zákonnost zpracování před jeho odvoláním.",
+            "Právo podat stížnost – u Úřadu pro ochranu osobních údajů, Pplk. Sochora 27, 170 00 Praha 7, www.uoou.cz."
+          ],
+          "note": "Svá práva u nás uplatníte e-mailem na info{'@'}otelapps.com nebo písemně na adrese našeho sídla. Abychom chránili vaše údaje, můžeme vás požádat o ověření totožnosti. Žádost vyřídíme bez zbytečného odkladu, nejpozději do jednoho měsíce; ve složitých případech můžeme lhůtu prodloužit o další dva měsíce, o čemž vás budeme informovat."
+        },
+        {
+          "title": "Automatizované rozhodování a profilování",
+          "paragraphs": [
+            "Při zpracování vašich osobních údajů nedochází k automatizovanému rozhodování, které by pro vás mělo právní účinky nebo se vás obdobně významně dotýkalo, ani k profilování v tomto rozsahu."
+          ]
+        },
+        {
+          "title": "Cookies",
+          "paragraphs": [
+            "Naše webové stránky používají cookies a obdobné technologie. Podrobnosti o jejich druzích, účelu a době uložení, včetně možnosti kdykoli změnit svůj souhlas, najdete v Zásadách používání cookies."
+          ]
+        },
+        {
+          "title": "Změny těchto zásad",
+          "paragraphs": [
+            "Tyto zásady můžeme aktualizovat, zejména při změně právních předpisů, našich služeb nebo způsobu zpracování údajů.",
+            "Aktuální znění je vždy dostupné na této stránce a datum poslední aktualizace najdete v jejím záhlaví. O podstatných změnách vás budeme informovat vhodným způsobem, například upozorněním na webu."
+          ]
+        },
+        {
+          "title": "Kontaktujte nás",
+          "paragraphs": [
+            "Máte-li jakýkoli dotaz k ochraně osobních údajů nebo chcete uplatnit svá práva, napište nám na info{'@'}otelapps.com nebo zavolejte na +420 604 607 225.",
+            "Písemně nás zastihnete na adrese OtelApps, Příčná 1892/4, Nové Město, 110 00 Praha 1."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Zásady používání cookies",
+      "subtitle": "Jaké cookies na webu OtelApps používáme, proč je potřebujeme a jak můžete svůj souhlas kdykoli změnit.",
+      "date": "14. srpna 2026",
+      "intro": "Cookies nám pomáhají zajistit správné fungování webu a s vaším souhlasem také lépe rozumět tomu, jak jej návštěvníci používají. Níže najdete přehled, jaké cookies ukládáme, k čemu slouží a jak nad nimi máte kontrolu.",
+      "sections": [
+        {
+          "title": "Co jsou cookies",
+          "paragraphs": [
+            "Cookies jsou malé textové soubory, které se ukládají do vašeho zařízení při návštěvě webových stránek. Umožňují webu zapamatovat si vaše nastavení a rozpoznat vaše zařízení při další návštěvě.",
+            "Vedle cookies mohou být využívány i obdobné technologie, například úložiště prohlížeče (local storage). Pro zjednodušení je v těchto zásadách označujeme souhrnně jako cookies."
+          ]
+        },
+        {
+          "title": "Proč cookies používáme",
+          "paragraphs": ["Cookies na našem webu slouží k těmto účelům:"],
+          "items": [
+            "Aby web správně fungoval a pamatoval si vaše volby, například zvolený jazyk.",
+            "Abychom si zapamatovali vaše rozhodnutí o souhlasu s cookies a neptali se vás při každé návštěvě.",
+            "Abychom rozuměli tomu, jak je web používán, a mohli jej dále zlepšovat.",
+            "Abychom zajistili bezpečnost webu a předcházeli jeho zneužití."
+          ]
+        },
+        {
+          "title": "Jaké cookies používáme",
+          "paragraphs": [
+            "Nezbytné cookies jsou nutné pro základní fungování webu a nelze je vypnout. Ukládáme je bez vašeho souhlasu v souladu s § 89 odst. 3 zákona č. 127/2005 Sb., o elektronických komunikacích.",
+            "Analytické cookies nám pomáhají měřit návštěvnost a chování na webu. Marketingové cookies slouží k cílení reklamy a měření její účinnosti. Obě tyto kategorie ukládáme výhradně tehdy, pokud nám k tomu dáte souhlas.",
+            "V současné době náš web ukládá pouze nezbytné cookies uvedené v následující tabulce. Pokud nasadíme analytické nebo marketingové nástroje, doplníme je do tabulky a znovu se vás zeptáme na souhlas."
+          ]
+        },
+        {
+          "title": "Souhlas a jak jej změnit",
+          "paragraphs": [
+            "Při první návštěvě webu se vám zobrazí lišta s dotazem, zda souhlasíte s použitím cookies. Vaši volbu – ano i ne – uložíme do vašeho prohlížeče, abychom se vás neptali při každé návštěvě.",
+            "Pokud souhlas odmítnete, ukládáme pouze nezbytné cookies, bez kterých by web nefungoval.",
+            "Své rozhodnutí můžete kdykoli změnit v sekci Nastavení cookies. Změna se projeví okamžitě.",
+            "Odvolání souhlasu nemá vliv na zákonnost zpracování, ke kterému došlo před jeho odvoláním."
+          ]
+        },
+        {
+          "title": "Cookies třetích stran",
+          "paragraphs": [
+            "Některé cookies mohou ukládat naši partneři, jejichž nástroje na webu využíváme, například poskytovatelé měření návštěvnosti nebo vložených map a videí. Tito partneři mohou vystupovat jako samostatní správci a získat údaje o vaší návštěvě.",
+            "Nástroje třetích stran aktivujeme až poté, co k tomu udělíte souhlas. Podrobnosti o zpracování najdete v zásadách ochrany osobních údajů příslušného partnera."
+          ]
+        },
+        {
+          "title": "Nastavení cookies v prohlížeči",
+          "paragraphs": [
+            "Cookies můžete spravovat také přímo ve svém prohlížeči – smazat je, blokovat, nebo si nechat zobrazit upozornění před jejich uložením:"
+          ],
+          "items": [
+            "Google Chrome: Nastavení → Ochrana soukromí a zabezpečení → Soubory cookie",
+            "Mozilla Firefox: Nastavení → Soukromí a zabezpečení → Cookies a data stránek",
+            "Safari: Nastavení → Soukromí → Spravovat data webů",
+            "Microsoft Edge: Nastavení → Soubory cookie a oprávnění webu"
+          ],
+          "note": "Upozorňujeme, že zablokování všech cookies může omezit funkčnost našeho webu."
+        },
+        {
+          "title": "Jak dlouho jsou cookies uloženy",
+          "paragraphs": [
+            "Krátkodobé (session) cookies se automaticky smažou po zavření prohlížeče. Trvalé cookies zůstávají ve vašem zařízení po dobu uvedenou v tabulce výše, nejdéle však 12 měsíců, pokud je nesmažete dříve.",
+            "Na souhlas s cookies se vás znovu zeptáme nejpozději po 12 měsících od jeho udělení."
+          ]
+        },
+        {
+          "title": "Ochrana osobních údajů a kontakt",
+          "paragraphs": [
+            "Pokud jsou údaje získané prostřednictvím cookies osobními údaji, zpracováváme je v souladu se Zásadami ochrany osobních údajů, kde najdete i informace o vašich právech.",
+            "S jakýmkoli dotazem k cookies se na nás obraťte na info{'@'}otelapps.com."
+          ]
+        }
+      ],
+      "table": {
+        "title": "Přehled cookies a obdobných technologií",
+        "headers": ["Název", "Účel", "Kategorie", "Doba uložení"],
+        "categoryNecessary": "Nezbytné",
+        "rows": [
+          [
+            "cookie_consent",
+            "Uchovává vaše rozhodnutí o souhlasu s použitím cookies.",
+            "Nezbytné",
+            "12 měsíců"
+          ],
+          [
+            "locale",
+            "Zapamatuje si jazyk, který jste si na webu zvolili.",
+            "Nezbytné",
+            "12 měsíců"
+          ],
+          ["theme", "Uchovává nastavení vzhledu webu.", "Nezbytné", "12 měsíců"]
+        ]
+      },
+      "settings": {
+        "title": "Nastavení cookies",
+        "desc": "Zde můžete kdykoli udělit nebo odvolat souhlas s používáním volitelných cookies. Nezbytné cookies zůstávají aktivní vždy.",
+        "question": "Souhlasíte s použitím cookies?",
+        "accept": "Ano, souhlasím",
+        "reject": "Ne, nesouhlasím",
+        "statusLabel": "Vaše aktuální volba",
+        "accepted": "Souhlas udělen",
+        "rejected": "Souhlas odmítnut",
+        "unset": "Zatím jste se nerozhodli",
+        "savedAt": "Uloženo dne",
+        "saved": "Vaše volba byla uložena."
+      }
+    }
+  },
+  "cookieBanner": {
+    "title": "Souhlasíte s použitím cookies?",
+    "text": "Nezbytné cookies používáme, aby web správně fungoval. S vaším souhlasem bychom rádi využili také cookies pro měření návštěvnosti. Volbu můžete kdykoli změnit.",
+    "more": "Více informací",
+    "accept": "Ano, souhlasím",
+    "reject": "Ne, děkuji",
+    "aria": "Souhlas s používáním cookies"
+  },
+  "forms": {
+    "errors": {
+      "required": "Vyplňte prosím toto pole.",
+      "select": "Vyberte prosím jednu z možností.",
+      "consent": "Pro odeslání je potřeba souhlasit.",
+      "name": "Použijte pouze písmena, mezery, pomlčky nebo apostrof.",
+      "email": "Zadejte platnou e-mailovou adresu.",
+      "phone": "Zadejte platné telefonní číslo, např. +420 123 456 789.",
+      "message": "Zpráva musí mít alespoň 10 znaků.",
+      "tooLong": "Text je příliš dlouhý."
+    },
+    "sending": "Odesílám…",
+    "failure": "Formulář se nepodařilo odeslat. Zkontrolujte připojení a zkuste to prosím znovu.",
+    "success": {
+      "title": "Děkujeme, máme to!",
+      "text": "Vaši zprávu jsme v pořádku přijali a brzy se vám ozveme.",
+      "again": "Odeslat další zprávu"
     }
   }
 }
