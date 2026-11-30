@@ -7,7 +7,7 @@
       "aboutUs": "Über uns",
       "contact": "Kontakt",
       "login": "Anmelden",
-      "bookDemo": "Demo testen",
+      "bookDemo": "Demo vereinbaren",
       "stayProgress": "Aufenthaltsverlauf"
     },
     "menu": {
@@ -123,7 +123,7 @@
       "desc": "Mit unserer intuitiven mobilen App bieten wir Gästen ein Tool für einfache Kommunikation und den Zugriff auf Services. Wir stellen Hotels eine Weboberfläche zur Verfügung, die die Bearbeitung dieser Anfragen vereinfacht, interne Prozesse unterstützt, Kosten effektiv senkt, den Umsatz steigert und die Gästezufriedenheit erhöht.",
       "desc1": "Mit unserer intuitiven mobilen App bieten wir Gästen ein Tool für einfache Kommunikation und den Zugriff auf Services.",
       "desc2": "Wir stellen Hotels eine Weboberfläche zur Verfügung, die die Bearbeitung dieser Anfragen vereinfacht, interne Prozesse unterstützt, Kosten effektiv senkt, den Umsatz steigert und die Gästezufriedenheit erhöht.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "section2": {
       "title": "Steigern Sie den Umsatz Ihres Hotels und die Zufriedenheit Ihrer Gäste.",
@@ -342,7 +342,7 @@
     "section1": {
       "title": "Digitaler Hotelguide",
       "desc": "Schaffen Sie einen digitalen Bereich für Ihre Gäste, in dem sie alles finden, was sie brauchen. Alle wichtigen Hotelinformationen sind an einem Ort, jederzeit zugänglich und aktuell.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "section2": {
       "title": "Virtueller Hotelguide",
@@ -406,7 +406,7 @@
     "section1": {
       "title": "Einfacheres Bestellen, höherer Umsatz",
       "desc": "Ermöglichen Sie Ihren Gästen, direkt über ihr Smartphone zu bestellen und zu bezahlen. Verbinden Sie Gästewünsche mit der Küche und sichern Sie sich mit schnellem und reibungslosem Service ein rasantes Umsatzwachstum in Ihrem Restaurant und Ihrer Lobbybar.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "section2": {
       "title": "Revolutionieren Sie Ihren Service",
@@ -480,7 +480,7 @@
     "section1": {
       "title": "Web-App für Gäste",
       "desc": "Belasten Sie Ihre Gäste nicht mit dem Herunterladen von Apps. Öffnen Sie einfach einen Webbrowser – und Ihr Gast hat alles zur Hand: Hotelinformationen, Bestellungen, Reservierungen und Feedback.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "preview": {
       "title": "Erlebnis wie in einer nativen App",
@@ -564,7 +564,7 @@
     "section1": {
       "title": "Reagieren Sie sofort auf negative Gästeerfahrungen",
       "desc": "Negative Bewertungen schmerzen, besonders solche, die Sie hätten verhindern können. Mit Otel Apps können Sie die Unzufriedenheit Ihrer Gäste direkt während ihres Aufenthalts erfassen und ein schlechtes Erlebnis in ein positives verwandeln.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "section2": {
       "title": "Nutzen Sie Feedback zu Ihrem größten Vorteil",
@@ -632,7 +632,7 @@
     "section1": {
       "title": "Behalten Sie die Wünsche Ihrer Gäste im Griff",
       "desc": "Steigern Sie die Produktivität Ihres Teams bei der Gästebetreuung. Durch die zentrale Verwaltung aller Aufgaben und Anfragen erhalten Sie einen perfekten Überblick und stellen sicher, dass keine Anfrage unbeantwortet bleibt.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "section2": {
       "title": "Nie wieder vergessene Gästewünsche",
@@ -706,7 +706,7 @@
     "section1": {
       "title": "Treffen Sie Entscheidungen auf Basis realer Daten",
       "desc": "Erhalten Sie sofortige Einblicke in die Nutzung Ihrer Services durch Ihre Gäste. Mit diesen Einblicken sehen Sie genau, was gut funktioniert und wo Verbesserungspotenzial besteht. Mit klaren Daten können Sie intelligentere Entscheidungen treffen, die das Wachstum Ihres Hotels unterstützen.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "section2": {
       "title": "Daten in intelligente Entscheidungen verwandeln",
@@ -778,7 +778,7 @@
     "hero": {
       "title": "Verbessern Sie die Kommunikation und stärken Sie die Beziehungen zu Ihren Gästen",
       "desc": "Ihre Gäste steuern und kommunizieren bereits über ihr Smartphone mit ihrer gesamten Welt. Mit OTEL APPS öffnen Sie die Tür zu all Ihren Services direkt auf ihren Mobiltelefonen – und erhalten die einzigartige Chance, eine stärkere Beziehung zu ihnen aufzubauen.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "features": {
       "title": "Ihre Services stehen Ihren Gästen jederzeit und überall zur Verfügung.",
@@ -843,7 +843,7 @@
     "hero": {
       "title": "Gästeerlebnissystem für Stadthotels",
       "desc": "Die Gäste von heute erwarten einen unbeschwerten Aufenthalt. Unsere digitalen Lösungen sorgen dafür, dass jeder ihrer Wünsche schnell, reibungslos und genau so erfüllt wird, wie sie es von einem modernen Hotel des 21. Jahrhunderts erwarten.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "era": {
       "title": "Eine neue Ära für Stadthotels",
@@ -879,7 +879,7 @@
       "f9": "Online-Check-in & -Check-out",
       "f10": "Und viele weitere Funktionen..."
     },
-    "So funktioniert's": {
+    "howItWorks": {
       "title": "Reibungslose Implementierung und modernste Technologien",
       "subtitle": "Unsere flexible Plattform passt sich optimal an die spezifischen Bedürfnisse Ihres Hotels an. Wir bieten eine barrierefreie Technologielösung, die Ihren Gästen höchsten Komfort und Ihren Mitarbeitern maximale Effizienz garantiert.",
       "step1": {
@@ -920,7 +920,7 @@
     "hero": {
       "title": "Gästeerlebnissystem für Boutique-Hotels",
       "desc": "Otel Apps wurde entwickelt, um die Exklusivität Ihres Hotels zu bewahren und Ihnen gleichzeitig die hochwertige und individuelle Betreuung zu ermöglichen, die Ihre Gäste erwarten.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "features": {
       "title": "Unvergessliche Erlebnisse schaffen",
@@ -1006,7 +1006,7 @@
     "hero": {
       "title": "Mehr Komfort für kleinere Hotels",
       "desc": "Modernisieren Sie Ihren Hotelbetrieb mit Otel Apps. Automatisieren Sie Abläufe, erreichen Sie die richtigen Gäste und gewinnen Sie die Freiheit, Ihr Hotel so zu führen, wie Sie es möchten.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "advantages": {
       "title": "Leistung, Einfachheit und Flexibilität in einem System",
@@ -1116,7 +1116,7 @@
     "hero": {
       "title": "Begleiten Sie Gäste durch ihren gesamten Aufenthalt",
       "desc": "Vom Moment der Buchung über einen sorgenfreien Aufenthalt bis zur bequemen Abreise. Otel Apps digitalisiert und vereinfacht jeden Schritt der Gästereise, steigert Ihren Umsatz und spart Ihrem Personal Zeit.",
-      "button": "Demo testen",
+      "button": "Demo vereinbaren",
       "mock": {
         "heading": "Die Reise Ihres Gastes",
         "badge": "Aktiver Aufenthalt",
@@ -1212,7 +1212,7 @@
     "hero": {
       "title": "Planen Sie unvergessliche Erlebnisse in Prag für Ihre Gäste",
       "desc": "Mit der Funktion Trip Planner in unserer mobilen App haben Ihre Gäste ganz Prag in der Hand. Helfen Sie ihnen, die bekanntesten Orte zu entdecken, tolle Ausflüge zu planen und ihren Aufenthalt in vollen Zügen zu genießen.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "mockup": {
       "appName": "Trip Planner",
@@ -1254,7 +1254,7 @@
     "hero": {
       "title": "Bleiben Sie jederzeit mit Ihren Gästen verbunden",
       "desc": "Kommunizieren Sie einfach und schnell mit Ihren Gästen und entlasten Sie Ihr Personal dank einer smarten KI-Rezeption, die Routineanfragen sofort bearbeitet und Ihre Services rund um die Uhr empfiehlt, 7 Tage die Woche.",
-      "button": "Demo testen"
+      "button": "Demo vereinbaren"
     },
     "mockup": {
       "name": "Virtuelle Rezeption",
@@ -1359,7 +1359,7 @@
       "eyebrow": "Hotelverwaltung",
       "title": "OtelApps WebAdmin",
       "desc": "Ich gebe Hotels einen Ort, von dem aus sie die mobile Gäste-App steuern — Inhalte, Services und Feedback ohne Chaos in E-Mails und Tabellen.",
-      "demoButton": "Demo testen",
+      "demoButton": "Demo vereinbaren",
       "guestAppButton": "Mobile App für Gäste",
       "imageAlt": "OtelApps WebAdmin — Übersicht und Dashboard",
       "imageCaption": "Eine Übersicht der Module und des Inhaltsstatus auf einen Blick"

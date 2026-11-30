@@ -19,7 +19,7 @@
         </section>
 
         <!-- Right Section - Digital Key Mockup -->
-        <figure class="flex items-center justify-center p-4">
+        <figure class="flex items-center justify-center p-4 lg:justify-end lg:px-0">
           <div class="relative w-full max-w-sm aspect-[1/1.5] bg-gradient-to-br from-gray-50 to-gray-200 rounded-[3rem] shadow-2xl border-8 border-gray-900 overflow-hidden flex flex-col items-center justify-center">
             <!-- Notch -->
             <div class="absolute top-0 w-1/3 h-6 bg-gray-900 rounded-b-xl z-20"></div>

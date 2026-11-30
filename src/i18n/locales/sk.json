@@ -7,7 +7,7 @@
       "aboutUs": "O nás",
       "contact": "Kontakt",
       "login": "Prihlásiť sa",
-      "bookDemo": "Vyskúšať demo-verziu",
+      "bookDemo": "Dohodnúť ukážku",
       "stayProgress": "Priebeh pobytu"
     },
     "menu": {
@@ -123,7 +123,7 @@
       "desc": "Prostredníctvom našej intuitívnej mobilnej aplikácie dávame hosťom do rúk nástroj pre jednoduchú komunikáciu a prístup k službám. Hotelom poskytujeme webové rozhranie, ktoré zjednodušuje správu týchto požiadaviek, pomáha riadiť interné procesy, efektívne spravovať náklady, zvyšovať tržby a spokojnosť hostí.",
       "desc1": "Prostredníctvom našej intuitívnej mobilnej aplikácie dávame hosťom do rúk nástroj pre jednoduchú komunikáciu a prístup k službám.",
       "desc2": "Hotelom poskytujeme webové rozhranie, ktoré zjednodušuje správu týchto požiadaviek, pomáha riadiť interné procesy, efektívne spravovať náklady, zvyšovať tržby a spokojnosť hostí.",
-      "button": "Vyskúšať demo-verziu"
+      "button": "Dohodnúť ukážku"
     },
     "section2": {
       "title": "Zvýšte tržby svojho hotela a spokojnosť vašich hostí.",
@@ -335,7 +335,7 @@
     "section1": {
       "title": "Digitálny sprievodca hotelom",
       "desc": "Vytvorte pre svojich hostí digitálny priestor, kde nájdu všetko potrebné. Všetky dôležité informácie o hoteli tak budú mať na jednom mieste, vždy dostupné a aktuálne.",
-      "button": "Vyskúšať demo-verziu"
+      "button": "Dohodnúť ukážku"
     },
     "section2": {
       "title": "Virtuálny sprievodca hotelom",
@@ -403,7 +403,7 @@
     "section1": {
       "title": "Jednoduchšie objednávky, vyššie tržby",
       "desc": "Umožnite hosťom objednávať a platiť priamo z ich telefónu. Prepojte priania hosťa s kuchyňou a zaistite raketový rast tržieb v reštaurácii i lobby bare vďaka rýchlemu a bezchybnému servisu.",
-      "button": "Vyskúšať demo-verziu"
+      "button": "Dohodnúť ukážku"
     },
     "section2": {
       "title": "Revolúcia vášho servisu služieb",
@@ -477,7 +477,7 @@
     "section1": {
       "title": "Webová aplikácia pre hostí",
       "desc": "Nezaťažujte hostí sťahovaním aplikácií. Stačí otvoriť webový prehliadač a váš host má všetko na dosah – informácie o hoteli, objednávky, rezervácie aj spätnú väzbu.",
-      "button": "Vyskúšať demo-verziu"
+      "button": "Dohodnúť ukážku"
     },
     "preview": {
       "title": "Zážitok ako v natívnej aplikácii",
@@ -561,7 +561,7 @@
     "section1": {
       "title": "Riešte negatívne zážitky hostí hneď, keď nastanú",
       "desc": "Negatívne recenzie bolí a to najmä tie, ktorým ste mohli predísť. Otel Apps vám dáva šancu zachytiť nespokojnosť hosťa okamžite, ešte počas jeho pobytu, a premeniť tak zlú skúsenosť na pozitívne.",
-      "button": "Vyskúšať demo-verziu"
+      "button": "Dohodnúť ukážku"
     },
     "section2": {
       "title": "Premeňte spätnú väzbu na svoju najväčšiu výhodu",
@@ -629,7 +629,7 @@
     "section1": {
       "title": "Majte priania svojich hostí pod kontrolou",
       "desc": "Zvýšte produktivitu svojho tímu pri starostlivosti o hostí. Vďaka centralizácii všetkých úloh a požiadaviek na jednom mieste získate dokonalý prehľad a zaistíte, že žiadne prianie nezostane bez odozvy.",
-      "button": "Vyskúšať demo-verziu"
+      "button": "Dohodnúť ukážku"
     },
     "section2": {
       "title": "Už žiadne zabudnuté prianie hosťa",
@@ -703,7 +703,7 @@
     "section1": {
       "title": "Robte rozhodnutie na základe reálnych dát",
       "desc": "Získajte okamžitý prehľad o tom, ako hostia využívajú vaše služby. Vďaka štatistikám presne zistíte, čo funguje skvele a kde je priestor na zlepšenie. S jasnými dátami v ruke urobíte múdrejšie rozhodnutia, ktoré podporia rast vášho hotela.",
-      "button": "Vyskúšať demo-verziu"
+      "button": "Dohodnúť ukážku"
     },
     "section2": {
       "title": "Premeňte dáta na múdre rozhodnutia",
@@ -730,48 +730,48 @@
         "Majte plnú kontrolu nad tým, kto má prístup k citlivým dátam vďaka definovaným rolám.",
         "Prepojte dáta z Otel Apps so svojimi existujúcimi systémami (PMS, CRM, ERP) pre ucelený pohľad na prevádzku."
       ]
+    },
+    "section4": {
+      "title": "Ako to funguje?",
+      "subtitle": "Naša platforma mení zložitú analýzu dát na zrozumiteľný a jednoduchý proces. Získajte ľahký prístup ku kľúčovým informáciám, ktoré vám umožnia okamžite reagovať a robiť rozhodnutia, ktoré posunú váš hotel vpred.",
+      "items": [
+        "Prehľadný dashboard",
+        "Filtrovanie a analýza dát",
+        "Export a integrácia",
+        "Zabezpečený prístup"
+      ],
+      "desc": [
+        "Dáta z celého hotela sa automaticky zbierajú a vizualizujú v reálnom čase na intuitívnej nástenke.",
+        "Používajte filtre pre hĺbkovú analýzu konkrétnych oblastí. Odhaľte skryté súvislosti a získajte cenné vhľady do chodu hotela.",
+        "Ľahko exportujte reporty pre ďalšie spracovanie alebo využite naše API na prepojenie s vašimi ďalšími systémami.",
+        "Spravujte užívateľské oprávnenia tak, aby ku konkrétnym a citlivým dátam mali prístup len tí správni ľudia."
+      ]
+    },
+    "section5": {
+      "title": "Výhody pre váš hotelový manažment",
+      "items": [
+        "Lepšie rozhodovanie",
+        "Jasný prehľad o výsledkoch",
+        "Ponuka ušitá na mieru",
+        "Strategické plánovanie",
+        "Absolútna kontrola nad prístupom",
+        "Hladká integrácia bez komplikácií"
+      ],
+      "desc": [
+        "Prestaňte sa spoliehať na odhady a začnite budovať úspech svojho hotela na dátach, ktoré máte vďaka Otel Apps neustále k dispozícii.",
+        "Získajte ucelený pohľad na výkonnosť celého hotela. Sledujte, ako sa darí jednotlivým službám a odhaľte skrytý potenciál svojho hotela.",
+        "Zistite, čo vaši hostia skutočne milujú, a prispôsobte svoje služby ich prianiam.",
+        "Pozerajte sa ďalej než len na budúcu sezónu. Identifikujte dlhodobé trendy, ktoré sa stanú pevným základom pre vaše budúce investície a plány rastu.",
+        "Zaistite stopercentnú bezpečnosť svojich informácií. Majte pod kontrolou, kto môže nazerať do citlivých dát alebo finančných reportov, a chráňte svoje firemné know-how aj súkromie svojich hostí.",
+        "Bezproblémové prepojenie s vašimi existujúcimi hotelovými systémami."
+      ]
     }
-  },
-  "section4": {
-    "title": "Ako to funguje?",
-    "subtitle": "Naša platforma mení zložitú analýzu dát na zrozumiteľný a jednoduchý proces. Získajte ľahký prístup ku kľúčovým informáciám, ktoré vám umožnia okamžite reagovať a robiť rozhodnutia, ktoré posunú váš hotel vpred.",
-    "items": [
-      "Prehľadný dashboard",
-      "Mytrá filtrácia a analýza",
-      "Export a integrácia",
-      "Zabezpečený prístup"
-    ],
-    "desc": [
-      "Dáta z celého hotela sa automaticky zbierajú a vizualizujú v reálnom čase na intuitívnej nástenke.",
-      "Používajte filtre pre hĺbkovú analýzu konkrétnych oblastí. Odhaľte skryté súvislosti a získajte cenné vhľady do chodu hotela.",
-      "Ľahko exportujte reporty pre ďalšie spracovanie alebo využite naše API na prepojenie s vašimi ďalšími systémami.",
-      "Spravujte užívateľské oprávnenia tak, aby ku konkrétnym a citlivým dátam mali prístup len tí správni ľudia."
-    ]
-  },
-  "section5": {
-    "title": "Výhody pre váš hotelový manažment",
-    "items": [
-      "Lepšie Decision-Making",
-      "Jasný prehľad o výsledkoch",
-      "Ponuka ušitá na mieru",
-      "Strategické plánovanie",
-      "Absolútna kontrola nad prístupom",
-      "Hladká integrácia bez komplikácií"
-    ],
-    "desc": [
-      "Prestaňte sa spoliehať na odhady a začnite budovať úspech svojho hotela na dátach, ktoré máte vďaka Otel Apps neustále k dispozícii.",
-      "Získajte ucelený pohľad na výkonnosť celého hotela. Sledujte, ako sa darí jednotlivým službám a odhaľte skrytý potenciál svojho hotela.",
-      "Zistite, čo vaši hostia skutočne milujú, a prispôsobte svoje služby ich prianiam.",
-      "Pozerajte sa ďalej než len na budúcu sezónu. Identifikujte dlhodobé trendy, ktoré sa stanú pevným základom pre vaše budúce investície a plány rastu.",
-      "Zaistite stopercentnú bezpečnosť svojich informácií. Majte pod kontrolou, kto môže nazerať do citlivých dát alebo finančných reportov, a chráňte svoje firemné know-how aj súkromie svojich hostí.",
-      "Bezproblémové prepojenie s vašimi existujúcimi hotelovými systémami."
-    ]
   },
   "guestApp": {
     "hero": {
       "title": "Zlepšite komunikáciu a budujte vzťahy s vašimi hosťami",
       "desc": "Vaši hostia už dnes telefónom ovládajú a komunikujú s celým svojim svetom. S OTEL APPS im otvoríte dvere ku všetkým vašim službám priamo v ich mobile - a získate jedinečnú šancu, ako s nimi vybudovať silnejší vzťah.",
-      "button": "Vyskúšať demo-verziu"
+      "button": "Dohodnúť ukážku"
     },
     "features": {
       "title": "Vaše služby budú dostupné kedykoľvek a kdekoľvek pre vašich hostí.",
@@ -836,7 +836,7 @@
     "hero": {
       "title": "Guest Experience systém pre mestské hotely",
       "desc": "Dnešní hostia vyžadujú pobyt bez starostí. Naše digitálne riešenie sa postarajú o to, aby každé ich prianie bolo splnené rýchlo, hladko a presne tak, ako očakávajú od moderného hotela 21. storočia.",
-      "button": "Vyskúšať demo-verziu"
+      "button": "Dohodnúť ukážku"
     },
     "era": {
       "title": "Nová éra mestských hotelov",
@@ -913,7 +913,7 @@
     "hero": {
       "title": "Guest Experience systém pre boutique hotely",
       "desc": "Otel Apps je navrhnutý tak, aby zachoval exkluzivitu vášho hotela a zároveň vám umožnil poskytovať kvalitnú a vysoko personalizovanú starostlivosť, ktorú vaši hostia očakávajú.",
-      "button": "Vyskúšať demo-verziu"
+      "button": "Dohodnúť ukážku"
     },
     "features": {
       "title": "Tvorte nezabudnuteľné zážitky",
@@ -999,7 +999,7 @@
     "hero": {
       "title": "Vyššia úroveň zážitku pre menšie hotely",
       "desc": "Modernizujte svoju prevádzku s Otel Apps. Automatizujte rutinu, oslovte správnych hostí a získajte slobodu riadiť svoj hotel po svojom.",
-      "button": "Vyskúšať demo-verziu"
+      "button": "Dohodnúť ukážku"
     },
     "advantages": {
       "title": "Výkon, jednoduchosť a flexibilita v jednom systéme",
@@ -1109,7 +1109,7 @@
     "hero": {
       "title": "Sprevádzajte hostí celým ich pobytom",
       "desc": "Od okamihu rezervácie, cez bezstarostný pobyt, až po pohodlný odchod. Otel Apps digitalizuje a zjednodušuje každý krok na ceste hosťa, zvyšuje vaše tržby a šetrí čas vášmu personálu.",
-      "button": "Vyskúšať demo-verziu",
+      "button": "Dohodnúť ukážku",
       "mock": {
         "heading": "Cesta vášho hosťa",
         "badge": "Aktívny pobyt",
@@ -1205,7 +1205,7 @@
     "hero": {
       "title": "Naplánujte hosťom nezabudnuteľné zážitky v Prahe",
       "desc": "S funkciou Trip Planner v našej mobilnej aplikácii majú vaši hostia celú Prahu ako na dlani. Pomôžte im objaviť najznámejšie miesta, naplánovať skvelé výlety a užiť si pobyt na maximum.",
-      "button": "Vyskúšať demo-verziu"
+      "button": "Dohodnúť ukážku"
     },
     "mockup": {
       "appName": "Trip Planner",
@@ -1247,7 +1247,7 @@
     "hero": {
       "title": "Buďte neustále v spojení so svojimi hosťami",
       "desc": "Komunikujte jednoducho a rýchlo so svojimi hosťami a uľavte personálu vďaka chytrému AI virtuálnemu recepčnému, ktorý okamžite vybaví rutinné otázky a odporúča vaše služby 24 hodín denne, 7 dní v týždni.",
-      "button": "Vyskúšať demo-verziu"
+      "button": "Dohodnúť ukážku"
     },
     "mockup": {
       "name": "Virtuálna recepčná",
@@ -1352,7 +1352,7 @@
       "eyebrow": "Administrácia hotela",
       "title": "OtelApps WebAdmin",
       "desc": "Dávam hotelom jedno miesto, odkiaľ ovládajú mobilnú aplikáciu pre hostí — obsah, služby aj spätnú väzbu bez chaosu v e-mailoch a tabuľkách.",
-      "demoButton": "Vyskúšať demo-verziu",
+      "demoButton": "Dohodnúť ukážku",
       "guestAppButton": "Mobilná app pre hostí",
       "imageAlt": "OtelApps WebAdmin — prehľad a dashboard",
       "imageCaption": "Prehľad modulov a stavu obsahu v jednom pohľade"

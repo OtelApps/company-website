@@ -13,7 +13,7 @@
           </router-link>
 
           <!-- Desktop Navigation (grouped with logo) -->
-          <nav class="hidden md:flex items-center space-x-3 md:space-x-4 lg:space-x-8 ml-2 md:ml-4">
+          <nav class="hidden md:flex items-center space-x-2 lg:space-x-6 xl:space-x-8 ml-2 lg:ml-4">
             <button
               class="flex items-center space-x-1 cursor-pointer text-gray-700 hover:text-gray-900 text-xs md:text-sm lg:text-base dark:text-white"
               :class="{ 'font-bold': isProductActive }"
@@ -192,7 +192,7 @@
 
           <!-- Book a demo button -->
           <router-link
-            to="/BookDemo"
+            to="/Contact#contact-form"
             class="border border-gray-300 text-gray-700 px-2 md:px-3 lg:px-4 py-2 rounded-md not-dark:hover:bg-gray-50 transition-colors text-xs md:text-sm cursor-pointer dark:text-white whitespace-nowrap"
           >
             {{ $t('header.nav.bookDemo') }}
@@ -513,7 +513,7 @@
           </router-link>
 
           <router-link
-            to="/BookDemo"
+            to="/Contact#contact-form"
             @click="closeMobileMenu"
             class="block w-full bg-black dark:bg-white text-white dark:text-black text-center px-4 py-3 hover:bg-gray-900 transition-colors text-base cursor-pointer"
           >

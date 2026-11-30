@@ -11,11 +11,12 @@
             <p class="text-base sm:text-lg text-gray-700 leading-relaxed">
               {{ $t('webApp.section1.desc') }}
             </p>
-            <button
-              class="w-full sm:w-auto bg-white text-black border border-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold cursor-pointer"
+            <router-link
+              to="/Contact#contact-form"
+              class="inline-block text-center w-full sm:w-auto bg-white text-black border border-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold cursor-pointer"
             >
               {{ $t('webApp.section1.button') }}
-            </button>
+            </router-link>
           </div>
 
           <div class="flex items-center justify-center lg:justify-end min-w-0 overflow-hidden">
@@ -31,7 +32,7 @@
 
     <!-- App preview -->
     <section class="py-16 bg-[#f4f4f4]">
-      <div class="max-w-screen-2xl mx-auto page-gutter">
+      <div class="@container max-w-screen-2xl mx-auto page-gutter">
         <header class="text-center mb-12">
           <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
             {{ $t('webApp.preview.title') }}
@@ -41,18 +42,21 @@
           </p>
         </header>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 lg:gap-8">
+        <div class="grid grid-cols-1 justify-items-center gap-y-10 sm:grid-cols-[auto_auto] sm:justify-center sm:justify-items-start sm:gap-x-[6cqw] sm:gap-y-16">
           <figure
             v-for="screen in previewScreens"
             :key="screen.label"
-            class="flex flex-col items-center"
+            class="flex w-full min-w-0 flex-col items-center sm:w-auto"
           >
-            <img
-              :src="screen.src"
-              :alt="screen.label"
-              class="w-auto max-w-full max-h-[min(80vh,680px)] h-auto object-contain rounded-2xl shadow-lg"
-            />
-            <figcaption class="mt-4 text-sm sm:text-base font-semibold text-gray-900 text-center">
+            <svg
+              :viewBox="screen.viewBox"
+              role="img"
+              :aria-label="screen.label"
+              class="h-auto max-h-[min(70vh,32rem)] w-full sm:h-[min(36cqw,60vh,32rem)] sm:w-auto"
+            >
+              <image :href="screen.src" />
+            </svg>
+            <figcaption class="mt-4 flex w-0 min-w-full justify-center text-sm sm:text-base font-semibold text-gray-900 text-center">
               {{ screen.label }}
             </figcaption>
           </figure>
@@ -121,11 +125,12 @@ export default {
   },
   computed: {
     previewScreens() {
+      // Visible artwork bounds in each PNG, excluding its transparent margins.
       return [
-        { src: image1, label: this.$t('webApp.preview.screens.0') },
-        { src: image2, label: this.$t('webApp.preview.screens.1') },
-        { src: image3, label: this.$t('webApp.preview.screens.2') },
-        { src: image4, label: this.$t('webApp.preview.screens.3') },
+        { src: image1, label: this.$t('webApp.preview.screens.0'), viewBox: '46 56 438 914' },
+        { src: image2, label: this.$t('webApp.preview.screens.1'), viewBox: '25 44 974 659' },
+        { src: image3, label: this.$t('webApp.preview.screens.2'), viewBox: '121 49 769 762' },
+        { src: image4, label: this.$t('webApp.preview.screens.3'), viewBox: '25 44 974 659' },
       ]
     },
     webAppAdvantages() {

@@ -15,7 +15,6 @@ const { values, errors, status, honeypot, field, errorId, submit, startOver } = 
     jobTitle: { name: 'Pracovni titul', type: 'select' },
     propertyType: { name: 'Typ nemovitosti', type: 'select' },
     communications: { name: 'Sdeleni', type: 'consent', required: false },
-    terms: { name: 'Podminky', type: 'consent' },
   },
 })
 </script>
@@ -190,7 +189,6 @@ const { values, errors, status, honeypot, field, errorId, submit, startOver } = 
                   <FormError :id="errorId('propertyType')" :error="errors.propertyType" />
                 </div>
 
-                <!-- Checkboxes -->
                 <div class="space-y-4">
                   <div>
                     <div class="flex items-start">
@@ -208,29 +206,14 @@ const { values, errors, status, honeypot, field, errorId, submit, startOver } = 
                     </div>
                   </div>
 
-                  <div>
-                    <div class="flex items-start">
-                      <input
-                        v-model="values.terms"
-                        v-bind="field('terms')"
-                        name="Podminky"
-                        type="checkbox"
-                        id="terms"
-                        class="mt-1 h-4 w-4 text-orange-600 focus:ring-orange-500 border-gray-300 rounded"
-                        required
-                      />
-                      <label for="terms" class="ml-3 text-sm text-gray-700">
-                        {{ $t('pricing.form.agreement[0]') }}
-                        <a href="#" class="text-black underline font-semibold">{{ $t('pricing.form.agreement[1]') }}</a>
-                        {{ $t('pricing.form.agreement[2]') }}
-                        <router-link to="/Legal/GDPR" class="text-black underline font-semibold">
-                          {{ $t('pricing.form.agreement[3]') }}
-                        </router-link>
-                        <span class="text-red-500">*</span>
-                      </label>
-                    </div>
-                    <FormError :id="errorId('terms')" :error="errors.terms" />
-                  </div>
+                  <router-link
+                    to="/Legal/GDPR"
+                    target="_blank"
+                    rel="noopener"
+                    class="block w-fit text-sm font-semibold text-black underline"
+                  >
+                    {{ $t('legal.gdpr.title') }}
+                  </router-link>
                 </div>
 
                 <p

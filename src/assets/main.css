@@ -2,19 +2,19 @@
 @import 'tailwindcss';
 
 /*
- * Jednotné boční odsazení obsahu (hlavička, sekce stránek, patička).
- * Používá se spolu s `max-w-screen-2xl mx-auto` místo dřívějších px-4/px-7/px-8.
+ * Společná šířka a boční odsazení hlavičky, sekcí stránek a patičky.
  */
 @utility page-gutter {
   padding-inline: 1.5rem; /* 24px – mobil */
+
+  &.max-w-screen-2xl {
+    max-width: 104rem; /* 1664px */
+  }
 
   @media (width >= 40rem) {
     padding-inline: 2.5rem; /* 40px – sm */
   }
   @media (width >= 64rem) {
-    padding-inline: 4rem; /* 64px – lg */
-  }
-  @media (width >= 80rem) {
-    padding-inline: 6rem; /* 96px – xl a víc */
+    padding-inline: 4rem; /* 64px – lg a víc */
   }
 }

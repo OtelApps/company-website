@@ -11,15 +11,16 @@
           <p class="text-base sm:text-lg text-gray-700 leading-relaxed">
             {{ $t('virtualReceptionist.hero.desc') }}
           </p>
-          <button
-            class="w-12/12 sm:w-auto mx-auto sm:mx-0 bg-white text-black border border-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold cursor-pointer hover:bg-gray-50 transition-colors"
+          <router-link
+            to="/Contact#contact-form"
+            class="inline-block text-center w-12/12 sm:w-auto mx-auto sm:mx-0 bg-white text-black border border-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold cursor-pointer hover:bg-gray-50 transition-colors"
           >
             {{ $t('virtualReceptionist.hero.button') }}
-          </button>
+          </router-link>
         </section>
 
         <!-- Right Section - Chat Mockup -->
-        <figure class="flex items-center justify-center p-4">
+        <figure class="flex items-center justify-center p-4 lg:justify-end lg:px-0">
           <div class="w-full max-w-md bg-gray-50 rounded-2xl shadow-xl border border-gray-200 overflow-hidden flex flex-col relative" style="height: 420px;">
              <div class="bg-white border-b px-6 py-4 flex items-center justify-between shadow-sm z-10 relative">
                 <div class="flex items-center space-x-3">

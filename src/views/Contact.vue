@@ -15,7 +15,6 @@ const { values, errors, status, honeypot, field, errorId, submit, startOver } = 
     inquiryType: { name: 'Typ dotazu', type: 'select' },
     message: { name: 'Zprava', type: 'message' },
     communications: { name: 'Zasilani', type: 'consent', required: false },
-    terms: { name: 'Podminky', type: 'consent' },
   },
 })
 </script>
@@ -38,7 +37,12 @@ const { values, errors, status, honeypot, field, errorId, submit, startOver } = 
         </section>
 
         <!-- Right side - Dark Grey Background with Form -->
-        <section class="py-12 md:py-16 lg:pl-16 lg:w-1/2 flex items-center">
+        <section
+          id="contact-form"
+          tabindex="-1"
+          :aria-label="$t('header.nav.contact')"
+          class="py-12 md:py-16 lg:pl-16 lg:w-1/2 flex items-center"
+        >
           <div class="w-full max-w-2xl mx-auto">
             <div
               class="w-full bg-white rounded-3xl shadow-2xl p-8 md:p-10 lg:p-12 border-1 border-[#383E42]"
@@ -178,7 +182,6 @@ const { values, errors, status, honeypot, field, errorId, submit, startOver } = 
                   <FormError :id="errorId('message')" :error="errors.message" />
                 </div>
 
-                <!-- Checkboxes -->
                 <div class="space-y-4">
                   <div>
                     <div class="flex items-start">
@@ -196,29 +199,14 @@ const { values, errors, status, honeypot, field, errorId, submit, startOver } = 
                     </div>
                   </div>
 
-                  <div>
-                    <div class="flex items-start">
-                      <input
-                        v-model="values.terms"
-                        v-bind="field('terms')"
-                        name="Podminky"
-                        type="checkbox"
-                        id="terms"
-                        class="mt-1 h-4 w-4 text-[#f5a623] focus:ring-[#f5a623] border-black rounded"
-                        required
-                      />
-                      <label for="terms" class="ml-3 text-sm text-gray-700">
-                        {{ $t('contact.form.agreement[0]') }}
-                        <a href="#" class="text-black underline font-semibold">{{ $t('contact.form.agreement[1]') }}</a>
-                        {{ $t('contact.form.agreement[2]') }}
-                        <router-link to="/Legal/GDPR" class="text-black underline font-semibold">
-                          {{ $t('contact.form.agreement[3]') }}
-                        </router-link>
-                        <span class="text-red-500">*</span>
-                      </label>
-                    </div>
-                    <FormError :id="errorId('terms')" :error="errors.terms" />
-                  </div>
+                  <router-link
+                    to="/Legal/GDPR"
+                    target="_blank"
+                    rel="noopener"
+                    class="block w-fit text-sm font-semibold text-black underline"
+                  >
+                    {{ $t('legal.gdpr.title') }}
+                  </router-link>
                 </div>
 
                 <p

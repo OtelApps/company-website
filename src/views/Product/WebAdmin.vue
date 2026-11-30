@@ -2,7 +2,7 @@
   <main class="overflow-x-hidden">
     <!-- 1. Hero -->
     <section class="relative">
-      <div class="max-w-screen-2xl mx-auto page-gutter py-10 sm:py-14 lg:py-20">
+      <div class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div class="lg:col-span-5 space-y-6 lg:space-y-8">
             <p class="text-sm font-semibold uppercase tracking-wider text-[#f5a623]">{{ $t('webAdmin.hero.eyebrow') }}</p>
@@ -14,7 +14,7 @@
             </p>
             <div class="flex flex-wrap gap-3">
               <router-link
-                to="/BookDemo"
+                to="/Contact#contact-form"
                 class="inline-flex items-center justify-center bg-black text-white px-6 py-3.5 rounded-lg text-sm sm:text-base font-semibold hover:bg-gray-900 transition-colors"
               >
                 {{ $t('webAdmin.hero.demoButton') }}
@@ -193,7 +193,7 @@
               {{ $t('webAdmin.cta.desc') }}
             </p>
             <router-link
-              to="/BookDemo"
+              to="/Contact#contact-form"
               class="inline-flex justify-center items-center w-full bg-white text-gray-900 font-semibold py-3 rounded-lg hover:bg-gray-100 transition-colors"
             >
               {{ $t('webAdmin.cta.button') }}

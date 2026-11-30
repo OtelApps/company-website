@@ -11,11 +11,12 @@
             <p class="text-base sm:text-lg text-gray-700 leading-relaxed">
               {{ $t('mobileOrdering.section1.desc') }}
             </p>
-            <button
-              class="w-12/12 sm:w-auto mx-auto sm:mx-0 bg-white text-black border border-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold cursor-pointer"
+            <router-link
+              to="/Contact#contact-form"
+              class="inline-block text-center w-12/12 sm:w-auto mx-auto sm:mx-0 bg-white text-black border border-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold cursor-pointer"
             >
               {{ $t('mobileOrdering.section1.button') }}
-            </button>
+            </router-link>
           </div>
 
           <!-- Right Section - Image -->

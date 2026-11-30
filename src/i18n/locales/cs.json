@@ -7,7 +7,7 @@
       "aboutUs": "O nás",
       "contact": "Kontakt",
       "login": "Přihlásit se",
-      "bookDemo": "Vyzkoušet demo-verzi",
+      "bookDemo": "Domluvit ukázku",
       "stayProgress": "Průběh pobytu"
     },
     "menu": {
@@ -123,7 +123,7 @@
       "desc": "Prostřednictvím naší intuitivní mobilní aplikace dáváme hostům do rukou nástroj pro snadnou komunikaci a přístup ke službám. Hotelům poskytujeme webové rozhraní, které zjednodušuje správu těchto požadavků, pomáhá řídit interní procesy, efektivně spravovat náklady, navyšovat tržby a spokojenost hostů.",
       "desc1": "Prostřednictvím naší intuitivní mobilní aplikace dáváme hostům do rukou nástroj pro snadnou komunikaci a přístup ke službám.",
       "desc2": "Hotelům poskytujeme webové rozhraní, které zjednodušuje správu těchto požadavků, pomáhá řídit interní procesy, efektivně spravovat náklady, navyšovat tržby a spokojenost hostů.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "section2": {
       "title": "Zvyšte tržby svého hotelu a spokojenost vašich hostů.",
@@ -335,7 +335,7 @@
     "section1": {
       "title": "Digitální průvodce hotelem",
       "desc": "Vytvořte pro své hosty digitální prostor, kde najdou vše potřebné. Veškeré důležité informace o hotelu tak budou mít na jednom místě, vždy dostupné a aktuální.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "section2": {
       "title": "Virtuální průvodce hotelem",
@@ -399,7 +399,7 @@
     "section1": {
       "title": "Jednodušší objednávky, vyšší tržby",
       "desc": "Umožněte hostům objednávat a platit přímo z jejich telefonu. Propojte přání hosta s kuchyní a zajistěte raketový růst tržeb v restauraci i lobby baru díky rychlému a bezchybnému servisu.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "section2": {
       "title": "Revoluce vašeho servisu služeb",
@@ -473,7 +473,7 @@
     "section1": {
       "title": "Webová aplikace pro hosty",
       "desc": "Nezatěžujte hosty stahováním aplikací. Stačí otevřít webový prohlížeč k tomu, aby měl váš host vše na dosah ruky – informace o hotelu, objednávky, rezervace i zpětnou vazbu.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "preview": {
       "title": "Zážitek jako v nativní aplikaci",
@@ -557,7 +557,7 @@
     "section1": {
       "title": "Řešte negativní zážitky hostů hned, když nastanou",
       "desc": "Negativní recenze bolí a to zejména ty, kterým jste mohli předejít. Otel Apps vám dává šanci zachytit nespokojenost hosta okamžitě, ještě během jeho pobytu, a proměnit tak špatnou zkušenost v pozitivní.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "section2": {
       "title": "Proměňte zpětnou vazbu ve svou největší výhodu",
@@ -625,7 +625,7 @@
     "section1": {
       "title": "Mějte přání svých hostů pod kontrolou",
       "desc": "Zvyšte produktivitu svého týmu při péči o hosty. Díky centralizaci všech úkolů a požadavků na jednom místě získáte dokonalý přehled a zajistíte, že žádné přání nezůstane bez odezvy.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "section2": {
       "title": "Už žádné zapomenuté přání hosta",
@@ -699,7 +699,7 @@
     "section1": {
       "title": "Dělejte rozhodnutí na základě reálných dat",
       "desc": "Získejte okamžitý přehled o tom, jak hosté využívají vaše služby. Díky statistikám přesně zjistíte, co funguje skvěle a kde je prostor pro zlepšení. S jasnými daty v ruce učiníte moudřejší rozhodnutí, která podpoří růst vašeho hotelu.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "section2": {
       "title": "Proměňte data v chytrá rozhodnutí",
@@ -767,7 +767,7 @@
     "hero": {
       "title": "Zlepšete komunikaci a budujte vztahy s vašimi hosty",
       "desc": "Vaši hosté už dnes telefonem ovládají a komunikují s celým svým světem. S OTEL APPS jim otevřete dveře ke všem vašim službám přímo v jejich mobilu – a získáte jedinečnou šanci, jak s nimi vybudovat silnější vztah.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "features": {
       "title": "Vaše služby budou dostupné kdykoliv a kdekoliv pro vaše hosty.",
@@ -832,7 +832,7 @@
     "hero": {
       "title": "Guest Experience systém pro městské hotely",
       "desc": "Dnešní hosté vyžadují pobyt bez starostí. Naše digitální řešení se postarají o to, aby každé jejich přání bylo splněno rychle, hladce a přesně tak, jak očekávají od moderního hotelu 21. století.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "era": {
       "title": "Nová éra městských hotelů",
@@ -909,7 +909,7 @@
     "hero": {
       "title": "Guest Experience systém pro boutique hotely",
       "desc": "Otel Apps je navržen tak, aby zachoval exkluzivitu vašeho hotelu a zároveň vám umožnil poskytovat kvalitní a vysoce personalizovanou péči, kterou vaši hosté očekávají.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "features": {
       "title": "Tvořte nezapomenutelné zážitky",
@@ -995,7 +995,7 @@
     "hero": {
       "title": "Vyšší úroveň zážitku pro menší hotely",
       "desc": "Modernizujte svůj provoz s Otel Apps. Automatizujte rutinu, oslovte správné hosty a získejte svobodu řídit svůj hotel po svém.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "advantages": {
       "title": "Výkon, jednoduchost a flexibilita v jednom systému",
@@ -1105,7 +1105,7 @@
     "hero": {
       "title": "Provázejte hosty celým jejich pobytem",
       "desc": "Od okamžiku rezervace, přes bezstarostný pobyt, až po pohodlný odjezd. Otel Apps digitalizuje a zjednodušuje každý krok na hostově cestě, zvyšuje vaše tržby a šetří čas vašemu personálu.",
-      "button": "Vyzkoušet demo-verzi",
+      "button": "Domluvit ukázku",
       "mock": {
         "heading": "Cesta vašeho hosta",
         "badge": "Aktivní pobyt",
@@ -1201,7 +1201,7 @@
     "hero": {
       "title": "Naplánujte hostům nezapomenutelné zážitky v Praze",
       "desc": "S funkcí Trip Planner v naší mobilní aplikaci mají vaši hosté celou Prahu jako na dlani. Pomozte jim objevit nejznámější místa, naplánovat skvělé výlety a užít si pobyt na maximum.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "mockup": {
       "appName": "Trip Planner",
@@ -1243,7 +1243,7 @@
     "hero": {
       "title": "Buďte neustále ve spojení se svými hosty",
       "desc": "Komunikujte snadno a rychle se svými hosty a ulevte personálů díky chytré AI virtuální recepční, která okamžitě vyřídí rutinní dotazy a doporučuje vaše služby 24 hodin denně, 7 dní v týdnu.",
-      "button": "Vyzkoušet demo-verzi"
+      "button": "Domluvit ukázku"
     },
     "mockup": {
       "name": "Virtuální recepční",
@@ -1348,7 +1348,7 @@
       "eyebrow": "Administrace hotelu",
       "title": "OtelApps WebAdmin",
       "desc": "Dávám hotelům jedno místo, odkud ovládají mobilní aplikaci pro hosty — obsah, služby i zpětnou vazbu bez chaosu v e-mailech a tabulkách.",
-      "demoButton": "Vyzkoušet demo-verzi",
+      "demoButton": "Domluvit ukázku",
       "guestAppButton": "Mobilní app pro hosty",
       "imageAlt": "OtelApps WebAdmin — přehled a dashboard",
       "imageCaption": "Přehled modulů a stavu obsahu v jednom pohledu"
