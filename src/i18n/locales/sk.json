@@ -1405,7 +1405,7 @@
     "gdpr": {
       "title": "Zásady ochrany osobných údajov",
       "subtitle": "Ako v spoločnosti OtelApps narábame s vašimi osobnými údajmi, prečo ich spracúvame a aké práva v súvislosti s tým máte.",
-      "date": "14. augusta 2026",
+      "date": "30. novembra 2026",
       "intro": "Ochrana vašich osobných údajov je pre nás dôležitá. V týchto zásadách vysvetľujeme, aké údaje o vás zhromažďujeme, na čo ich používame, komu ich odovzdávame a ako si môžete uplatniť svoje práva podľa nariadenia Európskeho parlamentu a Rady (EÚ) 2016/679 (GDPR).",
       "sections": [
         {
@@ -1446,7 +1446,6 @@
             "Uzatvorenie a plnenie zmluvy – poskytovanie našich produktov a služieb, podpora a fakturácia [čl. 6 ods. 1 písm. b) GDPR].",
             "Zasielanie obchodných oznámení – váš súhlas, u našich existujúcich zákazníkov náš oprávnený záujem ponúkať obdobné služby [čl. 6 ods. 1 písm. a) a f) GDPR]. Odber môžete kedykoľvek odhlásiť.",
             "Prevádzka, zabezpečenie a zlepšovanie webových stránok – náš oprávnený záujem na bezpečnom a funkčnom webe [čl. 6 ods. 1 písm. f) GDPR].",
-            "Meranie návštevnosti a analytika – váš súhlas udelený prostredníctvom cookie lišty [čl. 6 ods. 1 písm. a) GDPR].",
             "Plnenie právnych povinností – najmä v oblasti účtovníctva, daní a archivácie [čl. 6 ods. 1 písm. c) GDPR].",
             "Určenie, výkon alebo obhajoba právnych nárokov – náš oprávnený záujem [čl. 6 ods. 1 písm. f) GDPR]."
           ]
@@ -1468,7 +1467,6 @@
             "Poskytovatelia hostingu, cloudovej infraštruktúry a prevádzky webových stránok.",
             "Poskytovateľ služby na spracovanie formulárov, ktorý nám doručuje správy odoslané z kontaktného formulára.",
             "Poskytovatelia e-mailových, komunikačných a kancelárskych nástrojov.",
-            "Poskytovatelia nástrojov na meranie návštevnosti, ak ste na to udelili súhlas.",
             "Účtovní, daňoví a právni poradcovia.",
             "Orgány verejnej moci, ak nám povinnosť údaje odovzdať ukladá právny predpis."
           ],
@@ -1528,7 +1526,7 @@
         {
           "title": "Cookies",
           "paragraphs": [
-            "Naše webové stránky používajú cookies a obdobné technológie. Podrobnosti o ich druhoch, účele a dobe uloženia vrátane možnosti kedykoľvek zmeniť svoj súhlas nájdete v Zásadách používania cookies."
+            "Ak si v ponuke webu vyberiete jazyk, do prehliadača sa uloží jazykový súbor cookie. Jeho účel, dobu uloženia a postup na jeho odstránenie opisujú Zásady používania cookies."
           ]
         },
         {
@@ -1549,69 +1547,37 @@
     },
     "cookies": {
       "title": "Zásady používania cookies",
-      "subtitle": "Aké cookies na webe OtelApps používame, prečo ich potrebujeme a ako môžete svoj súhlas kedykoľvek zmeniť.",
-      "date": "14. augusta 2026",
-      "intro": "Cookies nám pomáhajú zaistiť správne fungovanie webu a s vaším súhlasom aj lepšie rozumieť tomu, ako ho návštevníci používajú. Nižšie nájdete prehľad, aké cookies ukladáme, na čo slúžia a ako nad nimi máte kontrolu.",
+      "subtitle": "Ako si web zapamätá jazyk, ktorý si vyberiete.",
+      "date": "30. novembra 2026",
+      "intro": "Pri prvej návšteve vyberieme jazyk podľa nastavení vášho prehliadača. Ak nepodporujeme žiadny z vašich preferovaných jazykov, zobrazíme web v angličtine. Vlastný súbor cookie uložíme až vtedy, keď si sami vyberiete jazyk v ponuke.",
+      "table": {
+        "title": "Jazykový súbor cookie",
+        "headers": [
+          "Názov",
+          "Účel",
+          "Kategória",
+          "Doba uloženia"
+        ],
+        "rows": [
+          [
+            "locale",
+            "Zapamätá si jazyk, ktorý ste si na webe zvolili.",
+            "Nevyhnutné",
+            "Najviac 365 dní od posledného výberu jazyka"
+          ]
+        ]
+      },
       "sections": [
         {
-          "title": "Čo sú cookies",
+          "title": "Ako zmeniť alebo odstrániť výber jazyka",
           "paragraphs": [
-            "Cookies sú malé textové súbory, ktoré sa ukladajú do vášho zariadenia pri návšteve webových stránok. Umožňujú webu zapamätať si vaše nastavenia a rozpoznať vaše zariadenie pri ďalšej návšteve.",
-            "Popri cookies môžu byť využívané aj obdobné technológie, napríklad úložisko prehliadača (local storage). Pre zjednodušenie ich v týchto zásadách označujeme súhrnne ako cookies."
+            "Jazyk môžete kedykoľvek zmeniť v ponuke webu. Ďalšie návštevy dobu uloženia nepredlžujú. Ak súbor cookie locale odstránite v nastaveniach prehliadača alebo ak uplynie jeho platnosť, web pri ďalšej návšteve opäť použije jazykové nastavenia prehliadača."
           ]
         },
         {
-          "title": "Prečo cookies používame",
-          "paragraphs": ["Cookies na našom webe slúžia na tieto účely:"],
-          "items": [
-            "Aby web správne fungoval a pamätal si vaše voľby, napríklad zvolený jazyk.",
-            "Aby sme si zapamätali vaše rozhodnutie o súhlase s cookies a nepýtali sa vás pri každej návšteve.",
-            "Aby sme rozumeli tomu, ako je web používaný, a mohli ho ďalej zlepšovať.",
-            "Aby sme zaistili bezpečnosť webu a predchádzali jeho zneužitiu."
-          ]
-        },
-        {
-          "title": "Aké cookies používame",
+          "title": "Vzhľad a meranie návštevnosti",
           "paragraphs": [
-            "Nevyhnutné cookies sú potrebné pre základné fungovanie webu a nie je možné ich vypnúť. Ukladáme ich bez vášho súhlasu v súlade s § 89 ods. 3 zákona č. 127/2005 Zb., o elektronických komunikáciách.",
-            "Analytické cookies nám pomáhajú merať návštevnosť a správanie na webe. Marketingové cookies slúžia na cielenie reklamy a meranie jej účinnosti. Obe tieto kategórie ukladáme výhradne vtedy, ak nám na to dáte súhlas.",
-            "V súčasnosti náš web ukladá iba nevyhnutné cookies uvedené v nasledujúcej tabuľke. Ak nasadíme analytické alebo marketingové nástroje, doplníme ich do tabuľky a znovu sa vás opýtame na súhlas."
-          ]
-        },
-        {
-          "title": "Súhlas a ako ho zmeniť",
-          "paragraphs": [
-            "Pri prvej návšteve webu sa vám zobrazí lišta s otázkou, či súhlasíte s použitím cookies. Vašu voľbu – áno aj nie – uložíme do vášho prehliadača, aby sme sa vás nepýtali pri každej návšteve.",
-            "Ak súhlas odmietnete, ukladáme iba nevyhnutné cookies, bez ktorých by web nefungoval.",
-            "Svoje rozhodnutie môžete kedykoľvek zmeniť v sekcii Nastavenie cookies. Zmena sa prejaví okamžite.",
-            "Odvolanie súhlasu nemá vplyv na zákonnosť spracúvania, ku ktorému došlo pred jeho odvolaním."
-          ]
-        },
-        {
-          "title": "Cookies tretích strán",
-          "paragraphs": [
-            "Niektoré cookies môžu ukladať naši partneri, ktorých nástroje na webe využívame, napríklad poskytovatelia merania návštevnosti alebo vložených máp a videí. Títo partneri môžu vystupovať ako samostatní prevádzkovatelia a získať údaje o vašej návšteve.",
-            "Nástroje tretích strán aktivujeme až potom, čo na to udelíte súhlas. Podrobnosti o spracúvaní nájdete v zásadách ochrany osobných údajov príslušného partnera."
-          ]
-        },
-        {
-          "title": "Nastavenie cookies v prehliadači",
-          "paragraphs": [
-            "Cookies môžete spravovať aj priamo vo svojom prehliadači – zmazať ich, blokovať alebo si nechať zobraziť upozornenie pred ich uložením:"
-          ],
-          "items": [
-            "Google Chrome: Nastavenia → Ochrana súkromia a zabezpečenie → Súbory cookie",
-            "Mozilla Firefox: Nastavenia → Súkromie a bezpečnosť → Cookies a údaje stránok",
-            "Safari: Nastavenia → Súkromie → Spravovať údaje webových stránok",
-            "Microsoft Edge: Nastavenia → Súbory cookie a povolenia webu"
-          ],
-          "note": "Upozorňujeme, že zablokovanie všetkých cookies môže obmedziť funkčnosť nášho webu."
-        },
-        {
-          "title": "Ako dlho sú cookies uložené",
-          "paragraphs": [
-            "Krátkodobé (session) cookies sa automaticky zmažú po zatvorení prehliadača. Trvalé cookies zostávajú vo vašom zariadení po dobu uvedenú v tabuľke vyššie, najdlhšie však 12 mesiacov, ak ich nezmažete skôr.",
-            "Na súhlas s cookies sa vás znovu opýtame najneskôr po 12 mesiacoch od jeho udelenia."
+            "Web používa svetlý vzhľad a nastavenie vzhľadu neukladá. Písmo pre ikony a obrázky vlajok načítava z vlastnej domény. Nepoužívame analytické ani marketingové súbory cookie."
           ]
         },
         {
@@ -1621,54 +1587,8 @@
             "S akoukoľvek otázkou k cookies sa na nás obráťte na info{'@'}otelapps.com."
           ]
         }
-      ],
-      "table": {
-        "title": "Prehľad cookies a obdobných technológií",
-        "headers": ["Názov", "Účel", "Kategória", "Doba uloženia"],
-        "categoryNecessary": "Nevyhnutné",
-        "rows": [
-          [
-            "cookie_consent",
-            "Uchováva vaše rozhodnutie o súhlase s použitím cookies.",
-            "Nevyhnutné",
-            "12 mesiacov"
-          ],
-          [
-            "locale",
-            "Zapamätá si jazyk, ktorý ste si na webe zvolili.",
-            "Nevyhnutné",
-            "12 mesiacov"
-          ],
-          [
-            "theme",
-            "Uchováva nastavenie vzhľadu webu.",
-            "Nevyhnutné",
-            "12 mesiacov"
-          ]
-        ]
-      },
-      "settings": {
-        "title": "Nastavenie cookies",
-        "desc": "Tu môžete kedykoľvek udeliť alebo odvolať súhlas s používaním voliteľných cookies. Nevyhnutné cookies zostávajú aktívne vždy.",
-        "question": "Súhlasíte s použitím cookies?",
-        "accept": "Áno, súhlasím",
-        "reject": "Nie, nesúhlasím",
-        "statusLabel": "Vaša aktuálna voľba",
-        "accepted": "Súhlas udelený",
-        "rejected": "Súhlas odmietnutý",
-        "unset": "Zatiaľ ste sa nerozhodli",
-        "savedAt": "Uložené dňa",
-        "saved": "Vaša voľba bola uložená."
-      }
+      ]
     }
-  },
-  "cookieBanner": {
-    "title": "Súhlasíte s použitím cookies?",
-    "text": "Nevyhnutné cookies používame, aby web správne fungoval. S vaším súhlasom by sme radi využili aj cookies na meranie návštevnosti. Voľbu môžete kedykoľvek zmeniť.",
-    "more": "Viac informácií",
-    "accept": "Áno, súhlasím",
-    "reject": "Nie, ďakujem",
-    "aria": "Súhlas s používaním cookies"
   },
   "forms": {
     "errors": {

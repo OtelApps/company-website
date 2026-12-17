@@ -42,7 +42,12 @@ function normalizeBrowserLocale(lang) {
 export function detectLocale() {
   if (typeof window === 'undefined') return 'en'
 
-  const stored = localStorage.getItem('locale')
+  let stored
+  try {
+    stored = document.cookie.match(/(?:^|;\s*)locale=([^;]*)/)?.[1]
+  } catch (error) {
+    if (error.name !== 'SecurityError') throw error
+  }
   if (stored && SUPPORTED_LOCALES.includes(stored)) return stored
 
   const candidates = navigator.languages?.length
@@ -58,9 +63,14 @@ export function detectLocale() {
 }
 
 export function persistLocale(locale) {
-  if (typeof window === 'undefined') return
-  localStorage.setItem('locale', locale)
+  if (typeof document === 'undefined' || !SUPPORTED_LOCALES.includes(locale)) return
   document.documentElement.lang = locale
+  const secure = window.location.protocol === 'https:' ? '; Secure' : ''
+  try {
+    document.cookie = `locale=${locale}; Path=/; Max-Age=31536000; SameSite=Lax${secure}`
+  } catch (error) {
+    if (error.name !== 'SecurityError') throw error
+  }
 }
 
 export function getLocaleLabel(locale) {
@@ -75,11 +85,11 @@ export const localeOptions = SUPPORTED_LOCALES.map((code) => ({
   code,
   label: LOCALE_LABELS[code],
   short: LOCALE_SHORT[code],
-  flag: `https://flagcdn.com/w40/${LOCALE_FLAGS[code]}.png`,
+  flag: `/flags/${LOCALE_FLAGS[code]}.png`,
 }))
 
 const initialLocale = detectLocale()
-persistLocale(initialLocale)
+if (typeof document !== 'undefined') document.documentElement.lang = initialLocale
 
 const i18n = createI18n({
   legacy: true,

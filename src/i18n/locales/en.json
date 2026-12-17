@@ -1392,7 +1392,7 @@
     "gdpr": {
       "title": "Privacy policy",
       "subtitle": "How OtelApps handles your personal data, why we process it and what rights you have.",
-      "date": "14 August 2026",
+      "date": "30 November 2026",
       "intro": "Protecting your personal data matters to us. This policy explains what data we collect about you, what we use it for, who we share it with and how you can exercise your rights under Regulation (EU) 2016/679 of the European Parliament and of the Council (GDPR) and Czech Act No. 110/2019 Coll., on personal data processing.",
       "sections": [
         {
@@ -1433,7 +1433,6 @@
             "Entering into and performing a contract – providing our products and services, support and invoicing [Art. 6(1)(b) GDPR].",
             "Sending commercial communications – your consent, or our legitimate interest in offering similar services to existing customers [Art. 6(1)(a) and (f) GDPR]. You can unsubscribe at any time.",
             "Operating, securing and improving the website – our legitimate interest in a secure and functional website [Art. 6(1)(f) GDPR].",
-            "Traffic measurement and analytics – your consent given through the cookie banner [Art. 6(1)(a) GDPR].",
             "Complying with legal obligations – in particular accounting, tax and archiving duties [Art. 6(1)(c) GDPR].",
             "Establishing, exercising or defending legal claims – our legitimate interest [Art. 6(1)(f) GDPR]."
           ]
@@ -1455,7 +1454,6 @@
             "Providers of hosting, cloud infrastructure and website operation.",
             "The form processing service provider that delivers messages sent from our contact form.",
             "Providers of email, communication and office tools.",
-            "Providers of traffic measurement tools, where you have given your consent.",
             "Accounting, tax and legal advisors.",
             "Public authorities, where we are required by law to disclose the data."
           ],
@@ -1515,7 +1513,7 @@
         {
           "title": "Cookies",
           "paragraphs": [
-            "Our website uses cookies and similar technologies. Details about their types, purpose and storage period, including how to change your consent at any time, can be found in our Cookie policy."
+            "When you choose a language from the website menu, we save your choice in a language cookie. Our Cookie policy explains its purpose, how long it lasts and how to delete it."
           ]
         },
         {
@@ -1536,71 +1534,37 @@
     },
     "cookies": {
       "title": "Cookie policy",
-      "subtitle": "Which cookies the OtelApps website uses, why we need them and how you can change your consent at any time.",
-      "date": "14 August 2026",
-      "intro": "Cookies help us keep the website working correctly and, with your consent, better understand how visitors use it. Below you will find an overview of the cookies we store, what they are for and how you stay in control of them.",
+      "subtitle": "How the website remembers your language choice.",
+      "date": "30 November 2026",
+      "intro": "On your first visit, we use your browser’s language preferences. If we do not support any of your preferred languages, we show the site in English. We set a first-party cookie only when you choose a language from the menu.",
+      "table": {
+        "title": "Language cookie",
+        "headers": [
+          "Name",
+          "Purpose",
+          "Category",
+          "Storage period"
+        ],
+        "rows": [
+          [
+            "locale",
+            "Remembers the language you selected on the website.",
+            "Necessary",
+            "Up to 365 days from your last language selection"
+          ]
+        ]
+      },
       "sections": [
         {
-          "title": "What cookies are",
+          "title": "How to change or remove your language preference",
           "paragraphs": [
-            "Cookies are small text files stored on your device when you visit a website. They allow the website to remember your settings and recognise your device on your next visit.",
-            "Alongside cookies, similar technologies such as browser local storage may also be used. For simplicity, we refer to all of them as cookies throughout this policy."
+            "You can change your language at any time using the website menu. Visiting the site again does not extend the storage period. If you delete the locale cookie in your browser settings or let it expire, the site will use your browser’s language preferences on your next visit."
           ]
         },
         {
-          "title": "Why we use cookies",
+          "title": "Appearance and analytics",
           "paragraphs": [
-            "Cookies on our website serve the following purposes:"
-          ],
-          "items": [
-            "To make the website work correctly and remember your choices, such as your selected language.",
-            "To remember your cookie consent decision so we do not have to ask you on every visit.",
-            "To understand how the website is used so we can keep improving it.",
-            "To keep the website secure and prevent misuse."
-          ]
-        },
-        {
-          "title": "Which cookies we use",
-          "paragraphs": [
-            "Necessary cookies are required for the basic functioning of the website and cannot be switched off. We store them without your consent in line with Section 89(3) of Czech Act No. 127/2005 Coll., on electronic communications.",
-            "Analytics cookies help us measure traffic and behaviour on the website. Marketing cookies are used to target advertising and measure its effectiveness. We store both of these categories only if you give us your consent.",
-            "At present our website stores only the necessary cookies listed in the table below. If we deploy analytics or marketing tools, we will add them to the table and ask for your consent again."
-          ]
-        },
-        {
-          "title": "Consent and how to change it",
-          "paragraphs": [
-            "On your first visit, a banner asks whether you consent to the use of cookies. We store your choice – yes or no – in your browser so we do not have to ask you on every visit.",
-            "If you decline, we only store the necessary cookies without which the website would not work.",
-            "You can change your decision at any time in the Cookie settings section. The change takes effect immediately.",
-            "Withdrawing consent does not affect the lawfulness of processing carried out before the withdrawal."
-          ]
-        },
-        {
-          "title": "Third-party cookies",
-          "paragraphs": [
-            "Some cookies may be stored by partners whose tools we use on the website, such as traffic measurement providers or embedded maps and videos. These partners may act as separate controllers and may obtain data about your visit.",
-            "We only activate third-party tools once you have given your consent. Details of their processing can be found in the privacy policy of the relevant partner."
-          ]
-        },
-        {
-          "title": "Cookie settings in your browser",
-          "paragraphs": [
-            "You can also manage cookies directly in your browser – delete them, block them, or ask to be warned before they are stored:"
-          ],
-          "items": [
-            "Google Chrome: Settings → Privacy and security → Cookies",
-            "Mozilla Firefox: Settings → Privacy & Security → Cookies and Site Data",
-            "Safari: Settings → Privacy → Manage Website Data",
-            "Microsoft Edge: Settings → Cookies and site permissions"
-          ],
-          "note": "Please note that blocking all cookies may limit the functionality of our website."
-        },
-        {
-          "title": "How long cookies are stored",
-          "paragraphs": [
-            "Session cookies are deleted automatically when you close your browser. Persistent cookies remain on your device for the period stated in the table above, but no longer than 12 months unless you delete them sooner.",
-            "We will ask for your cookie consent again after 12 months at the latest."
+            "The site uses a fixed light theme and does not store a theme preference. The icon font and flag images load from our own domain. We do not use analytics or marketing cookies."
           ]
         },
         {
@@ -1610,54 +1574,8 @@
             "If you have any question about cookies, contact us at info{'@'}otelapps.com."
           ]
         }
-      ],
-      "table": {
-        "title": "Overview of cookies and similar technologies",
-        "headers": ["Name", "Purpose", "Category", "Storage period"],
-        "categoryNecessary": "Necessary",
-        "rows": [
-          [
-            "cookie_consent",
-            "Stores your decision about consent to the use of cookies.",
-            "Necessary",
-            "12 months"
-          ],
-          [
-            "locale",
-            "Remembers the language you selected on the website.",
-            "Necessary",
-            "12 months"
-          ],
-          [
-            "theme",
-            "Stores the website appearance setting.",
-            "Necessary",
-            "12 months"
-          ]
-        ]
-      },
-      "settings": {
-        "title": "Cookie settings",
-        "desc": "Here you can give or withdraw your consent to optional cookies at any time. Necessary cookies always remain active.",
-        "question": "Do you consent to the use of cookies?",
-        "accept": "Yes, I agree",
-        "reject": "No, I do not agree",
-        "statusLabel": "Your current choice",
-        "accepted": "Consent given",
-        "rejected": "Consent declined",
-        "unset": "You have not decided yet",
-        "savedAt": "Saved on",
-        "saved": "Your choice has been saved."
-      }
+      ]
     }
-  },
-  "cookieBanner": {
-    "title": "Do you consent to the use of cookies?",
-    "text": "We use necessary cookies to keep the website working. With your consent, we would also like to use cookies for traffic measurement. You can change your choice at any time.",
-    "more": "More information",
-    "accept": "Yes, I agree",
-    "reject": "No, thanks",
-    "aria": "Cookie consent"
   },
   "forms": {
     "errors": {

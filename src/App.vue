@@ -1,7 +1,6 @@
 <script setup>
 import Header from './components/Header.vue'
 import Footer from './components/Footer.vue'
-import CookieBanner from './components/CookieBanner.vue'
 </script>
 
 <template>
@@ -13,7 +12,5 @@ import CookieBanner from './components/CookieBanner.vue'
     </div>
 
     <Footer />
-
-    <CookieBanner />
   </div>
 </template>
