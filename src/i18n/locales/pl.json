@@ -129,36 +129,47 @@
       "title": "Zwiększ przychody swojego hotelu i zadowolenie gości.",
       "desc": "Zwiększ przychody dzięki prostemu i szybkiemu systemowi zamawiania za pośrednictwem naszej aplikacji mobilnej. Oferuj wszystkie swoje produkty i usługi wygodnie na telefonie komórkowym gości."
     },
-    "section3": {
-      "title": "Wszystkie Twoje usługi dostępne za jednym kliknięciem.",
-      "button1": {
-        "title": "Zamawianie produktów",
-        "items": ["Menu cyfrowe", "Zamówienia niestandardowe", "Obsługa pokoju"],
-        "desc": [
-          "Intuicyjne zamawianie z menu restauracji, baru lub kawiarni.",
-          "Goście mogą określić swoje wymagania w zamówieniu.",
-          "Goście mogą zamawiać jedzenie, napoje i inne produkty z Twojego menu za pomocą telefonu do swojego pokoju."
-        ]
-      },
-      "button2": {
-        "title": "Wymagania",
-        "items": ["Udogodnienia", "Awarie", "Czat na żywo z recepcją", "Sprzątanie"],
-        "desc": [
-          "Goście mogą poprosić o uzupełnienie papieru toaletowego, szczoteczek do zębów, suszarek do włosów, szlafroków, ręczników i innych rzeczy.",
-          "Goście mogą zgłaszać awarie w pokoju, takie jak wymiana żarówki, za pośrednictwem app.",
-          "Zapewnij gościom bardziej spersonalizowaną opiekę dzięki bezpośredniemu kanałowi komunikacji, aby zaspokoić ich potrzeby.",
-          "Goście mogą używać aplikacji do planowania lub anulowania zaplanowanego sprzątania pokoju."
-        ]
-      },
-      "button3": {
-        "title": "Rezerwacje",
-        "items": ["Restauracje", "SPA i wellness", "Wycieczki", "Aktywności"],
-        "desc": [
-          "Goście mogą łatwo zarezerwować stolik w Twojej restauracji.",
-          "Goście mogą łatwo zarezerwować masaż lub inny zabieg.",
-          "Ułatw gościom przeglądanie i rezerwowanie wycieczek z przewodnikiem oraz jednodniowych wycieczek.",
-          "Zapewnij gościom łatwy dostęp do dziennych i wieczornych atrakcji i programu Twojego hotelu."
-        ]
+    "guestDemo": {
+      "title": "Usługi hotelowe",
+      "accent": "oczami gościa",
+      "lead": "Wybierz scenariusz lub poznaj aplikację bezpośrednio na telefonie.",
+      "scenarioGroup": "Scenariusze demonstracyjne",
+      "disclaimer": "To hotel demonstracyjny. Zgłoszenia pozostają w wersji demonstracyjnej.",
+      "language": "Interfejs telefonu jest w języku czeskim.",
+      "phone": "OtelApps – aplikacja gościa, pokój 204",
+      "reset": "Zacznij od nowa",
+      "enlarge": "Powiększ telefon",
+      "shrink": "Zmniejsz telefon",
+      "cart": "Zmień ilość lub dodaj uwagi, a następnie sprawdź zamówienie.",
+      "review": "Sprawdź dane i potwierdź. Wszystko pozostaje w wersji demonstracyjnej.",
+      "result": "Gotowe. Wynik znajdziesz w sekcji Můj pobyt (Mój pobyt). Możesz wypróbować inną usługę.",
+      "plan": "Plan wycieczki zapisano w sekcji Můj pobyt (Mój pobyt).",
+      "scenarios": {
+        "chat": {
+          "label": "Zapytaj asystenta",
+          "short": "Asystent",
+          "tip": "Zapytaj „Kdy je snídaně?” (O której jest śniadanie?) lub wybierz jedno z podpowiadanych pytań."
+        },
+        "order": {
+          "label": "Zamów jedzenie do pokoju",
+          "short": "Jedzenie",
+          "tip": "Dodaj pozycję do koszyka przyciskiem +, a następnie sprawdź zamówienie."
+        },
+        "massage": {
+          "label": "Zarezerwuj masaż",
+          "short": "Masaż",
+          "tip": "Wybierz rodzaj i czas trwania masażu. Przed potwierdzeniem sprawdź termin i cenę."
+        },
+        "clean": {
+          "label": "Poproś o sprzątanie",
+          "short": "Sprzątanie",
+          "tip": "Wybierz rodzaj sprzątania. Możesz dodać uwagę dla personelu."
+        },
+        "trip": {
+          "label": "Zaplanuj wycieczkę",
+          "short": "Wycieczka",
+          "tip": "Wybierz miejsca i ustaw ich kolejność za pomocą strzałek. Zapisany plan znajdziesz w sekcji Můj pobyt (Mój pobyt)."
+        }
       }
     },
     "section4": {

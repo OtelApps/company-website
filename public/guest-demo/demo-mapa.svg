@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" preserveAspectRatio="none">
+<defs>
+ <pattern id="a" width="130" height="96" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+   <rect width="130" height="96" fill="#eceaed"/>
+   <path d="M5 8H71V37H5ZM82 8H123V37H82ZM4 53H46V88H4ZM55 53H118V88H55Z" fill="#e1dfe7"/>
+   <path d="M0 0H130V96H0ZM0 45H130M76 0V45M50 45V96" fill="none" stroke="#fff" stroke-width="6"/>
+ </pattern>
+ <pattern id="b" width="166" height="105" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+   <rect width="166" height="105" fill="#e5e3eb"/>
+   <path d="M0 0H166V105H0ZM0 67H166M46 0V105M110 0V67" fill="none" stroke="#faf9fc" stroke-width="8"/>
+   <path d="M13 25H38M58 16H100V50H58ZM125 19H151V53H125ZM68 80H146" fill="none" stroke="#efedf4" stroke-width="9"/>
+ </pattern>
+ <path id="roads" d="M-20 142L154 199L221 251L434 319L598 474M42 -20L139 202L212 357L235 470M-10 393L207 317L491 189L746 85M346 -20L394 123L492 190L557 277L761 378M-10 22L182 87L387 126L559 69L573 -18M415 485L489 326L602 279L722 232"/>
+</defs>
+<rect width="720" height="460" fill="url(#a)"/>
+<path d="M0 0H347L365 156L0 301Z M415 460L510 254L720 236V460" fill="url(#b)"/>
+<path fill="#bddfc4" d="M16 -20L5 81L64 105L85 72L55 -7M127 173L253 116L314 213L194 275L152 244Z M470 400Q519 382 531 331L632 301L682 360L630 470H511ZM510 -10L516 57L570 56L648 128L754 107V0Z"/>
+<path fill="#b9dcc3" d="M-4 272L58 244L86 316L0 350ZM249 458L235 393L319 364L379 468ZM410 59L463 112L490 71L468 42Z"/>
+<path fill="none" stroke="#fff" opacity=".8" stroke-width="4" d="M133 182Q201 247 306 212M194 275L209 199L274 154M508 462L601 391L633 311M615 449L601 391L520 350"/>
+<path d="M227 -40C232 78 310 120 361 171S427 292 367 374L313 500" fill="none" stroke="#f8fcff" stroke-width="90"/>
+<path d="M227 -40C232 78 310 120 361 171S427 292 367 374L313 500" fill="none" stroke="#99d2f7" stroke-width="72"/>
+<path d="M319 142Q391 210 371 253Q342 186 319 142" fill="#b3ddcd"/>
+<use href="#roads" fill="none" stroke="#d9d5de" stroke-width="17"/>
+<use href="#roads" fill="none" stroke="white" stroke-width="14"/>
+<path d="M-10 393L207 317L491 189L746 85M42 -20L139 202L212 357L235 470" fill="none" stroke="#faeacb" stroke-width="7"/>
+</svg>
