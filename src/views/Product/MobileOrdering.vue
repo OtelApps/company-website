@@ -21,7 +21,7 @@
 
           <!-- Right Section - Image -->
           <div class="flex items-center justify-center lg:justify-end min-w-0 overflow-hidden">
-            <img :src="image1" alt="Mobile Ordering obrázek" class="w-full h-auto object-contain">
+            <GuestScreenArtwork :src="image1" alt="Mobile Ordering obrázek" />
           </div>
         </div>
       </div>
@@ -60,6 +60,7 @@
 </template>
 
 <script>
+import GuestScreenArtwork from '@/components/GuestScreenArtwork.vue'
 import Advantages from '@/components/Advantages.vue'
 import Features from '@/components/Features.vue'
 import image1 from '@/assets/mockups/guest/services-ordering.png'
@@ -72,6 +73,7 @@ import Improvement from '@/components/Improvement.vue'
 export default {
   name: 'MobileOrdering',
   components: {
+    GuestScreenArtwork,
     Advantages,
     Features,
     HowItWorks,

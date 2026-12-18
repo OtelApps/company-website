@@ -1,6 +1,7 @@
 <script setup>
 import FormError from '@/components/FormError.vue'
 import FormSuccess from '@/components/FormSuccess.vue'
+import FormKeycards from '@/components/FormKeycards.vue'
 import { useWeb3Form } from '@/composables/useWeb3Form'
 
 const { values, errors, status, honeypot, field, errorId, submit, startOver } = useWeb3Form({
@@ -33,6 +34,7 @@ const { values, errors, status, honeypot, field, errorId, submit, startOver } = 
             <p class="text-lg md:text-xl text-gray-200 leading-relaxed">
               {{ $t('contact.desc') }}
             </p>
+            <FormKeycards />
           </div>
         </section>
 

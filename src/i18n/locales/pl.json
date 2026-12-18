@@ -482,7 +482,7 @@
       "screens": [
         "Ekran główny",
         "Przegląd usług i tipów",
-        "Oferta pokoi",
+        "Posiłki do pokoju",
         "Szczegóły pokoju"
       ]
     },
@@ -1402,7 +1402,7 @@
     "gdpr": {
       "title": "Polityka prywatności",
       "subtitle": "Jak OtelApps postępuje z Twoimi danymi osobowymi, dlaczego je przetwarzamy i jakie masz prawa.",
-      "date": "14 sierpnia 2026",
+      "date": "30 listopada 2026",
       "intro": "Ochrona Twoich danych osobowych jest dla nas ważna. W tej polityce wyjaśniamy, jakie dane o Tobie zbieramy, do czego ich używamy, komu je przekazujemy i jak możesz skorzystać ze swoich praw wynikających z rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO).",
       "sections": [
         {
@@ -1443,7 +1443,6 @@
             "Zawarcie i wykonanie umowy – dostarczanie naszych produktów i usług, wsparcie oraz fakturowanie [art. 6 ust. 1 lit. b) RODO].",
             "Wysyłka informacji handlowych – Twoja zgoda, a w przypadku naszych obecnych klientów prawnie uzasadniony interes polegający na oferowaniu podobnych usług [art. 6 ust. 1 lit. a) i f) RODO]. Subskrypcję możesz w każdej chwili anulować.",
             "Prowadzenie, zabezpieczenie i ulepszanie strony internetowej – nasz prawnie uzasadniony interes w bezpiecznej i sprawnie działającej stronie [art. 6 ust. 1 lit. f) RODO].",
-            "Pomiar ruchu i analityka – Twoja zgoda udzielona za pośrednictwem banera cookie [art. 6 ust. 1 lit. a) RODO].",
             "Wypełnianie obowiązków prawnych – w szczególności w zakresie księgowości, podatków i archiwizacji [art. 6 ust. 1 lit. c) RODO].",
             "Ustalenie, dochodzenie lub obrona roszczeń – nasz prawnie uzasadniony interes [art. 6 ust. 1 lit. f) RODO]."
           ]
@@ -1465,7 +1464,6 @@
             "Dostawcy hostingu, infrastruktury chmurowej i obsługi strony internetowej.",
             "Dostawca usługi obsługi formularzy, który dostarcza nam wiadomości wysłane z formularza kontaktowego.",
             "Dostawcy narzędzi pocztowych, komunikacyjnych i biurowych.",
-            "Dostawcy narzędzi do pomiaru ruchu, o ile wyrazisz na to zgodę.",
             "Doradcy księgowi, podatkowi i prawni.",
             "Organy władzy publicznej, jeżeli obowiązek przekazania danych wynika z przepisów prawa."
           ],
@@ -1525,7 +1523,7 @@
         {
           "title": "Pliki cookie",
           "paragraphs": [
-            "Nasza strona internetowa używa plików cookie i podobnych technologii. Szczegóły dotyczące ich rodzajów, celu i okresu przechowywania, w tym możliwości zmiany zgody w dowolnym momencie, znajdziesz w Polityce plików cookie."
+            "Gdy wybierzesz język w menu strony, zapisujemy tę informację w pliku cookie. Jego cel, okres przechowywania i sposób usunięcia opisujemy w Polityce plików cookie."
           ]
         },
         {
@@ -1546,71 +1544,37 @@
     },
     "cookies": {
       "title": "Polityka plików cookie",
-      "subtitle": "Jakich plików cookie używamy na stronie OtelApps, dlaczego są nam potrzebne i jak w każdej chwili zmienić swoją zgodę.",
-      "date": "14 sierpnia 2026",
-      "intro": "Pliki cookie pomagają nam zapewnić prawidłowe działanie strony, a za Twoją zgodą także lepiej rozumieć, w jaki sposób odwiedzający z niej korzystają. Poniżej znajdziesz przegląd tego, jakie pliki cookie zapisujemy, czemu służą i jak zachowujesz nad nimi kontrolę.",
+      "subtitle": "Jak strona zapamiętuje wybrany język.",
+      "date": "30 listopada 2026",
+      "intro": "Podczas pierwszej wizyty wybieramy język zgodnie z ustawieniami przeglądarki. Jeśli nie obsługujemy żadnego z preferowanych języków, wyświetlamy stronę po angielsku. Własny plik cookie zapisujemy dopiero wtedy, gdy wybierzesz język w menu.",
+      "table": {
+        "title": "Plik cookie języka",
+        "headers": [
+          "Nazwa",
+          "Cel",
+          "Kategoria",
+          "Okres przechowywania"
+        ],
+        "rows": [
+          [
+            "locale",
+            "Zapamiętuje język wybrany przez Ciebie na stronie.",
+            "Niezbędne",
+            "Do 365 dni od ostatniego wyboru języka"
+          ]
+        ]
+      },
       "sections": [
         {
-          "title": "Czym są pliki cookie",
+          "title": "Jak zmienić lub usunąć ustawienie języka",
           "paragraphs": [
-            "Pliki cookie to niewielkie pliki tekstowe zapisywane na Twoim urządzeniu podczas odwiedzania strony internetowej. Pozwalają stronie zapamiętać Twoje ustawienia i rozpoznać urządzenie przy kolejnej wizycie.",
-            "Poza plikami cookie mogą być wykorzystywane również podobne technologie, na przykład pamięć lokalna przeglądarki (local storage). Dla uproszczenia w tej polityce określamy je łącznie jako pliki cookie."
+            "Język możesz w każdej chwili zmienić w menu strony. Kolejne wizyty nie przedłużają okresu przechowywania. Jeśli usuniesz plik cookie locale w ustawieniach przeglądarki lub upłynie okres jego ważności, przy następnej wizycie ponownie użyjemy ustawień językowych przeglądarki."
           ]
         },
         {
-          "title": "Dlaczego używamy plików cookie",
+          "title": "Wygląd strony i pomiar ruchu",
           "paragraphs": [
-            "Pliki cookie na naszej stronie służą następującym celom:"
-          ],
-          "items": [
-            "Aby strona działała prawidłowo i zapamiętywała Twoje wybory, na przykład wybrany język.",
-            "Aby zapamiętać Twoją decyzję dotyczącą zgody na pliki cookie i nie pytać Cię przy każdej wizycie.",
-            "Aby zrozumieć, w jaki sposób strona jest używana, i móc ją dalej ulepszać.",
-            "Aby zapewnić bezpieczeństwo strony i zapobiegać nadużyciom."
-          ]
-        },
-        {
-          "title": "Jakich plików cookie używamy",
-          "paragraphs": [
-            "Niezbędne pliki cookie są konieczne do podstawowego działania strony i nie można ich wyłączyć. Zapisujemy je bez Twojej zgody, zgodnie z § 89 ust. 3 czeskiej ustawy nr 127/2005 Dz.U. o łączności elektronicznej.",
-            "Analityczne pliki cookie pomagają nam mierzyć ruch i zachowanie na stronie. Marketingowe pliki cookie służą do kierowania reklam i mierzenia ich skuteczności. Obie te kategorie zapisujemy wyłącznie wtedy, gdy wyrazisz na to zgodę.",
-            "Obecnie nasza strona zapisuje wyłącznie niezbędne pliki cookie wymienione w poniższej tabeli. Jeżeli wdrożymy narzędzia analityczne lub marketingowe, uzupełnimy tabelę i ponownie zapytamy Cię o zgodę."
-          ]
-        },
-        {
-          "title": "Zgoda i jak ją zmienić",
-          "paragraphs": [
-            "Przy pierwszej wizycie na stronie wyświetli się baner z pytaniem, czy zgadzasz się na używanie plików cookie. Twój wybór – tak lub nie – zapisujemy w Twojej przeglądarce, aby nie pytać Cię przy każdej wizycie.",
-            "Jeżeli odmówisz zgody, zapisujemy wyłącznie niezbędne pliki cookie, bez których strona nie działałaby poprawnie.",
-            "Swoją decyzję możesz zmienić w każdej chwili w sekcji Ustawienia plików cookie. Zmiana obowiązuje natychmiast.",
-            "Wycofanie zgody nie wpływa na zgodność z prawem przetwarzania, którego dokonano przed jej wycofaniem."
-          ]
-        },
-        {
-          "title": "Pliki cookie podmiotów trzecich",
-          "paragraphs": [
-            "Niektóre pliki cookie mogą być zapisywane przez naszych partnerów, z których narzędzi korzystamy na stronie, na przykład dostawców pomiaru ruchu albo osadzonych map i filmów. Partnerzy ci mogą występować jako niezależni administratorzy i uzyskiwać dane o Twojej wizycie.",
-            "Narzędzia podmiotów trzecich uruchamiamy dopiero po wyrażeniu przez Ciebie zgody. Szczegóły przetwarzania znajdziesz w polityce prywatności danego partnera."
-          ]
-        },
-        {
-          "title": "Ustawienia plików cookie w przeglądarce",
-          "paragraphs": [
-            "Plikami cookie możesz zarządzać także bezpośrednio w swojej przeglądarce – usunąć je, zablokować lub ustawić ostrzeżenie przed ich zapisaniem:"
-          ],
-          "items": [
-            "Google Chrome: Ustawienia → Prywatność i bezpieczeństwo → Pliki cookie",
-            "Mozilla Firefox: Ustawienia → Prywatność i bezpieczeństwo → Ciasteczka i dane stron",
-            "Safari: Ustawienia → Prywatność → Zarządzaj danymi witryn",
-            "Microsoft Edge: Ustawienia → Pliki cookie i uprawnienia witryny"
-          ],
-          "note": "Zwracamy uwagę, że zablokowanie wszystkich plików cookie może ograniczyć funkcjonalność naszej strony."
-        },
-        {
-          "title": "Jak długo przechowywane są pliki cookie",
-          "paragraphs": [
-            "Pliki sesyjne są usuwane automatycznie po zamknięciu przeglądarki. Pliki trwałe pozostają na Twoim urządzeniu przez okres wskazany w powyższej tabeli, jednak nie dłużej niż 12 miesięcy, o ile nie usuniesz ich wcześniej.",
-            "O zgodę na pliki cookie zapytamy ponownie najpóźniej po 12 miesiącach od jej udzielenia."
+            "Strona ma stały jasny motyw i nie zapisuje ustawień wyglądu. Czcionkę ikon i obrazy flag pobiera z naszej domeny. Nie używamy analitycznych ani marketingowych plików cookie."
           ]
         },
         {
@@ -1620,54 +1584,8 @@
             "Z wszelkimi pytaniami dotyczącymi plików cookie zwróć się do nas pod adresem info{'@'}otelapps.com."
           ]
         }
-      ],
-      "table": {
-        "title": "Przegląd plików cookie i podobnych technologii",
-        "headers": ["Nazwa", "Cel", "Kategoria", "Okres przechowywania"],
-        "categoryNecessary": "Niezbędne",
-        "rows": [
-          [
-            "cookie_consent",
-            "Przechowuje Twoją decyzję dotyczącą zgody na używanie plików cookie.",
-            "Niezbędne",
-            "12 miesięcy"
-          ],
-          [
-            "locale",
-            "Zapamiętuje język wybrany przez Ciebie na stronie.",
-            "Niezbędne",
-            "12 miesięcy"
-          ],
-          [
-            "theme",
-            "Przechowuje ustawienie wyglądu strony.",
-            "Niezbędne",
-            "12 miesięcy"
-          ]
-        ]
-      },
-      "settings": {
-        "title": "Ustawienia plików cookie",
-        "desc": "Tutaj możesz w każdej chwili wyrazić lub wycofać zgodę na używanie opcjonalnych plików cookie. Niezbędne pliki cookie pozostają zawsze aktywne.",
-        "question": "Czy zgadzasz się na używanie plików cookie?",
-        "accept": "Tak, zgadzam się",
-        "reject": "Nie, nie zgadzam się",
-        "statusLabel": "Twój aktualny wybór",
-        "accepted": "Zgoda udzielona",
-        "rejected": "Zgoda odrzucona",
-        "unset": "Decyzja nie została jeszcze podjęta",
-        "savedAt": "Zapisano dnia",
-        "saved": "Twój wybór został zapisany."
-      }
+      ]
     }
-  },
-  "cookieBanner": {
-    "title": "Czy zgadzasz się na używanie plików cookie?",
-    "text": "Niezbędne pliki cookie stosujemy, aby strona działała prawidłowo. Za Twoją zgodą chcielibyśmy używać także plików cookie do pomiaru ruchu. Swój wybór możesz zmienić w każdej chwili.",
-    "more": "Więcej informacji",
-    "accept": "Tak, zgadzam się",
-    "reject": "Nie, dziękuję",
-    "aria": "Zgoda na używanie plików cookie"
   },
   "forms": {
     "errors": {

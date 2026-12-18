@@ -21,7 +21,7 @@
 
           <!-- Right Section - Image -->
           <div class="flex items-center justify-end min-w-0 overflow-hidden">
-            <img :src="image1" alt="Instant Feedback Obrázek" class="w-full h-auto object-contain">
+            <img data-motion="device" :src="image1" alt="Instant Feedback Obrázek" class="w-full h-auto object-contain">
           </div>
         </div>
       </div>

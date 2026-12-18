@@ -1,4 +1,7 @@
-<script></script>
+<script setup>
+import GuestScreenArtwork from '@/components/GuestScreenArtwork.vue'
+import activities from '@/assets/mockups/guest/detail-key-activities.png'
+</script>
 
 <template>
   <main class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
@@ -26,6 +29,7 @@
 
       <!-- Left side - Image -->
       <img
+        data-motion="device"
         src="../assets/mockups/guest/dashboard.png"
         alt="Phone with app showcase"
         class="w-auto max-w-[min(100%,400px)] sm:max-w-[440px] max-h-[min(80vh,720px)] h-auto object-contain lg:object-right basis-1/2"
@@ -37,6 +41,7 @@
     >
       <!-- Right side - Image -->
       <img
+        data-motion="panel"
         src="../assets/mockups/guest/showcase-four.png"
         alt="Phone with app showcase"
         class="w-full min-w-0 h-auto object-contain basis-1/2"
@@ -93,8 +98,8 @@
       </div>
 
       <!-- Left side - Image -->
-      <img
-        src="../assets/mockups/guest/detail-key-activities.png"
+      <GuestScreenArtwork
+        :src="activities"
         alt="Phone with app showcase"
         class="w-full min-w-0 h-auto object-contain basis-1/2"
       />

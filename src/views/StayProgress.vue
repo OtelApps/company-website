@@ -21,12 +21,12 @@
 
         <!-- Right Section - Interactive Journey Mockup -->
         <figure class="flex items-center justify-center p-4 lg:justify-end lg:px-0">
-          <div class="w-full max-w-md bg-white rounded-3xl shadow-2xl border border-gray-200 overflow-hidden flex flex-col relative" style="height: 480px;">
+          <div data-motion="device" class="w-full max-w-md bg-white rounded-3xl shadow-2xl border border-gray-200 overflow-hidden flex flex-col relative" style="height: 480px;">
              <!-- Phone UI Header -->
              <div class="bg-white border-b px-6 py-4 flex items-center justify-between shadow-sm z-10 relative">
                 <span class="font-bold text-gray-900 text-sm">{{ $t('stayProgress.hero.mock.heading') }}</span>
                 <span class="text-xs bg-green-100 text-green-800 font-semibold px-2 py-0.5 rounded flex items-center">
-                  <span class="h-1.5 w-1.5 rounded-full bg-green-500 mr-1 animate-pulse"></span>
+                  <span class="h-1.5 w-1.5 rounded-full bg-green-500 mr-1 motion-safe:animate-pulse"></span>
                   {{ $t('stayProgress.hero.mock.badge') }}
                 </span>
              </div>
@@ -34,7 +34,7 @@
              <!-- Phone UI Body (Journey Steps Visualization) -->
              <div class="flex-1 p-6 bg-gray-50/50 flex flex-col justify-between overflow-y-auto space-y-6">
                 <!-- Step 1: Pre-arrival (Completed) -->
-                <div class="flex items-start space-x-4 opacity-75">
+                <div data-motion-layer class="flex items-start space-x-4 opacity-75">
                    <div class="w-8 h-8 rounded-full bg-green-500 flex items-center justify-center flex-shrink-0 text-white shadow">
                       <span class="material-symbols-outlined text-sm font-bold">check</span>
                    </div>
@@ -45,11 +45,11 @@
                 </div>
 
                 <!-- Step 2: During Stay (Active / Highlighted) -->
-                <div class="flex items-start space-x-4 border-l-2 border-dashed border-[#f5a623] pl-4 -ml-0.5 py-1">
+                <div data-motion-layer class="flex items-start space-x-4 border-l-2 border-dashed border-[#f5a623] pl-4 -ml-0.5 py-1">
                    <div class="w-9 h-9 rounded-full bg-[#f5a623] flex items-center justify-center flex-shrink-0 text-white shadow-lg relative -left-4.5">
                       <span class="material-symbols-outlined text-sm">vpn_key</span>
                       <span class="absolute -top-1 -right-1 flex h-3 w-3">
-                         <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-yellow-400 opacity-75"></span>
+                         <span class="motion-safe:animate-ping absolute inline-flex h-full w-full rounded-full bg-yellow-400 opacity-75"></span>
                          <span class="relative inline-flex rounded-full h-3 w-3 bg-[#f5a623]"></span>
                       </span>
                    </div>
@@ -75,7 +75,7 @@
                 </div>
 
                 <!-- Step 3: Before Departure (Upcoming) -->
-                <div class="flex items-start space-x-4 opacity-50">
+                <div data-motion-layer class="flex items-start space-x-4 opacity-50">
                    <div class="w-8 h-8 rounded-full bg-gray-300 flex items-center justify-center flex-shrink-0 text-gray-600">
                       <span class="material-symbols-outlined text-sm">logout</span>
                    </div>
@@ -133,7 +133,7 @@
 
           <!-- Graphic Representation (Welcome Screen Mockup) -->
           <div class="flex justify-center order-1 lg:order-2">
-            <div class="w-full max-w-sm bg-zinc-900 rounded-3xl p-6 border border-zinc-800 shadow-2xl text-left space-y-6">
+            <div data-motion="panel" class="w-full max-w-sm bg-zinc-900 rounded-3xl p-6 border border-zinc-800 shadow-2xl text-left space-y-6">
               <div class="flex items-center space-x-2 text-zinc-500">
                 <span class="material-symbols-outlined text-sm">mail</span>
                 <span class="text-xs">{{ $t('stayProgress.phase1.mock.label') }}</span>
@@ -161,7 +161,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <!-- Graphic representation (Key and Ordering screen) -->
           <div class="flex justify-center">
-            <div class="w-full max-w-sm bg-white rounded-3xl p-6 border border-gray-200 shadow-2xl text-left space-y-6">
+            <div data-motion="panel" class="w-full max-w-sm bg-white rounded-3xl p-6 border border-gray-200 shadow-2xl text-left space-y-6">
               <!-- Hotel Logo & Welcome -->
               <div class="flex justify-between items-center">
                 <div>
@@ -287,7 +287,7 @@
 
           <!-- Graphic Representation (Check-Out billing mockup) -->
           <div class="flex justify-center order-1 lg:order-2">
-            <div class="w-full max-w-sm bg-zinc-900 rounded-3xl p-6 border border-zinc-800 shadow-2xl text-left space-y-6">
+            <div data-motion="panel" class="w-full max-w-sm bg-zinc-900 rounded-3xl p-6 border border-zinc-800 shadow-2xl text-left space-y-6">
               <div class="flex justify-between items-center border-b border-zinc-800 pb-4">
                 <div>
                    <h3 class="font-bold text-white text-base">{{ $t('stayProgress.phase3.mock.title') }}</h3>

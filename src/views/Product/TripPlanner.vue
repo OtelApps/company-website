@@ -21,7 +21,7 @@
 
         <!-- Right Section - Trip Planner Phone Mockup -->
         <figure class="flex items-center justify-center p-4 lg:justify-end lg:px-0">
-          <div class="w-full max-w-md bg-white rounded-3xl shadow-2xl border border-gray-200 overflow-hidden flex flex-col relative" style="height: 480px;">
+          <div data-motion="device" class="w-full max-w-md bg-white rounded-3xl shadow-2xl border border-gray-200 overflow-hidden flex flex-col relative" style="height: 480px;">
              <!-- Phone UI Header / Search -->
              <div class="bg-white border-b px-5 py-4 flex flex-col space-y-3 shadow-sm z-10 relative">
                 <div class="flex items-center justify-between">
@@ -48,7 +48,7 @@
 
                 <!-- Map Pins (Points of Interest) -->
                 <!-- Pin 1: Castle -->
-                <div class="absolute top-[25%] left-[20%] flex flex-col items-center">
+                <div data-motion-layer="pin" class="absolute top-[25%] left-[20%] flex flex-col items-center">
                    <div class="w-8 h-8 bg-gray-900 rounded-full flex items-center justify-center shadow-lg border-2 border-white hover:scale-110 transition-transform cursor-pointer">
                       <span class="material-symbols-outlined text-white text-xs">castle</span>
                    </div>
@@ -56,11 +56,11 @@
                 </div>
 
                 <!-- Pin 2: Bridge (Active item) -->
-                <div class="absolute top-[45%] left-[55%] flex flex-col items-center">
+                <div data-motion-layer="pin" class="absolute top-[45%] left-[55%] flex flex-col items-center">
                    <div class="w-10 h-10 bg-[#f5a623] rounded-full flex items-center justify-center shadow-lg border-2 border-white hover:scale-110 transition-transform cursor-pointer relative">
                       <span class="material-symbols-outlined text-white text-sm">directions_walk</span>
                       <span class="absolute -top-1 -right-1 flex h-3 w-3">
-                         <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-yellow-400 opacity-75"></span>
+                         <span class="motion-safe:animate-ping absolute inline-flex h-full w-full rounded-full bg-yellow-400 opacity-75"></span>
                          <span class="relative inline-flex rounded-full h-3 w-3 bg-[#f5a623]"></span>
                       </span>
                    </div>
@@ -68,7 +68,7 @@
                 </div>
 
                 <!-- Pin 3: Square -->
-                <div class="absolute top-[60%] left-[80%] flex flex-col items-center">
+                <div data-motion-layer="pin" class="absolute top-[60%] left-[80%] flex flex-col items-center">
                    <div class="w-8 h-8 bg-gray-900 rounded-full flex items-center justify-center shadow-lg border-2 border-white hover:scale-110 transition-transform cursor-pointer">
                       <span class="material-symbols-outlined text-white text-xs">account_balance</span>
                    </div>
@@ -76,7 +76,7 @@
                 </div>
 
                 <!-- Active Monument Popup Card (Bottom Float) -->
-                <div class="mt-auto bg-white rounded-2xl p-3 shadow-xl border border-gray-100 flex items-center justify-between z-10 space-x-3">
+                <div data-motion-layer="left" class="mt-auto bg-white rounded-2xl p-3 shadow-xl border border-gray-100 flex items-center justify-between z-10 space-x-3">
                    <div class="flex items-center space-x-3">
                       <div class="w-12 h-12 bg-gray-100 rounded-xl flex items-center justify-center flex-shrink-0">
                          <span class="material-symbols-outlined text-[#f5a623] text-xl">map</span>
@@ -113,7 +113,7 @@
           </p>
         </header>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div data-motion="cards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           <!-- Interactive Map -->
           <article class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
             <div class="w-12 h-12 bg-[#f5a623] rounded-lg flex items-center justify-center mb-4">

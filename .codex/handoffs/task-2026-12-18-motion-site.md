@@ -1,0 +1,12 @@
+# Pohyb na stránkách OtelApps
+
+- Úkol a cíl — Na žádost uživatele rozšířit pohyb při scrollování z úvodní stránky na celý web. MotionDesign 2.0.0, GSAP a ScrollTrigger.
+- Relace — 01a2894d-3bfe-7523-b5ac-d06eb0f2f2e9. Navazuje na [původní homepage](task-2026-12-18-motion-home.md). Lokální homepage již obsahovala také rozpracované animace služeb, provozu a zpětné vazby.
+- Projekt — E:\repos\OtelApps-Company-Web\company-website, větev Redesign, HEAD 1eb95c5. Změny obou relací jsou lokální a necommitnuté. Pozor na dřívější rozdíl 39 řádků v package-lock.json. Náhled během předání http://127.0.0.1:5186/.
+- Stav — App.vue načítá pageMotion.js pro označené scény a při změně stránky nebo jazyka uklidí animace. Rozložení telefonů využívá GuestScreenArtwork a HotelScreens. Další motivy zahrnují graf, chat, body na mapě, klíč, panely, galerie a karty. Formuláře mají dekorativní FormKeycards, právní stránky ukazatel čtení. Samostatný homeMotion.js řídí homepage. BookDemo přesměrovává na Contact#contact-form.
+- Navigace — Při přechodu z patičky přepočet ScrollTrigger přerušoval plynulý návrat nahoru. router.js nyní při běžném přechodu nastaví top 0 okamžitě. Po opravě pět kliknutí z patičky skončilo na scrollY 0. Ověřen návrat historií na 4560 px a zaměření kontaktního formuláře včetně tabulátoru.
+- Ověření — Node 22.23.5 a Vite 7.3.7, build prošel. Vite upozorňuje na hlavní balíček 819,70 kB před gzip, logika podstránek 1,09 kB gzip a sdílený ScrollTrigger 45,32 kB gzip. git diff --check, node --check pro JS a Prettier pro nové soubory, App a router prošly.
+- Chromium — Na finálním sestavení 22 stránek a přesměrování při 320, 390, 768, 1024 a 1440 px. Ověřen pohyb při scrollování, načtení obrázků, šířka dokumentu a přesměrování. Na místním Vite navíc všech pět jazyků na WebApp, reverzní pohyb, změna velikosti a přepínání omezení pohybu na vybraných trasách. Opraveny zbytkové transformace při vypnutí pohybu. U přechodu z provozu ke zpětné vazbě na homepage na čtyřech desktopových šířkách dosedl telefon s odchylkou pod 1 px.
+- Důkazy — C:/Users/mkratky/.codex/visualizations/2026/12/18/01a2894d-3bfe-7523-b5ac-d06eb0f2f2e9/ obsahuje verified, snímky a místní kontrolu check-phone-motion.cjs pro spuštěný Vite. Testy v emulovaných rozměrech, bez fyzického telefonu a bez odesílání formulářů.
+- Další krok — Majitel může posoudit tempo a rozsah animací v místním náhledu. Publikování vyžaduje samostatné zadání.
+- Aktualizace — 18. 12. 2026, 14:57 SEČ.

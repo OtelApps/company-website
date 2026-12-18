@@ -1,17 +1,28 @@
 <script setup>
-import { ref } from 'vue'
+import { onBeforeUnmount, onMounted, ref } from 'vue'
 
 const activeButton = ref('f&b')
+const home = ref(null)
+let stopMotion
+
+onMounted(async () => {
+  const motion = await import('./homeMotion.js').catch((error) => {
+    console.warn('Home page animations unavailable', error)
+  })
+  if (motion && home.value) stopMotion = motion.startHomeMotion(home.value)
+})
+
+onBeforeUnmount(() => stopMotion?.())
 </script>
 
 <template>
-  <main class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
+  <main ref="home" class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
     <section>
       <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
         <!-- Left Section - Text Content -->
-        <div class="space-y-4 sm:space-y-8 min-w-0">
+        <div class="@container space-y-4 sm:space-y-6 lg:space-y-8 min-w-0">
           <h1
-            class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight dark:text-white"
+            class="max-w-full text-balance font-bold text-gray-900 leading-[1.08] tracking-[-0.04em] dark:text-white"
           >
             {{ $t('homepage.section1.title') }}
           </h1>
@@ -24,65 +35,83 @@ const activeButton = ref('f&b')
             {{ $t('homepage.section1.desc2') }}
           </p>
 
-          <p class="hidden sm:block text-base sm:text-lg text-gray-700 dark:text-white leading-relaxed">
+          <p class="hidden sm:block text-pretty text-base sm:text-lg text-gray-700 dark:text-white leading-relaxed">
             {{ $t('homepage.section1.desc') }}
           </p>
 
           <router-link
             to="/Contact#contact-form"
-            class="inline-block text-center w-12/12 sm:w-auto mx-auto sm:mx-0 bg-white text-black border border-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold cursor-pointer"
+            class="group inline-flex items-center justify-center gap-5 w-full sm:w-auto bg-gray-900 text-white px-7 py-4 rounded-lg text-base sm:text-lg font-semibold hover:bg-gray-800"
           >
             {{ $t('homepage.section1.button') }}
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              class="size-5 motion-safe:transition-transform motion-safe:group-hover:translate-x-1"
+            >
+              <path d="M3 12h17m-7-7 7 7-7 7" />
+            </svg>
           </router-link>
         </div>
 
-        <!-- Right Section - Image -->
-        <div class="flex justify-center lg:justify-end mt-8 lg:mt-0 min-w-0 overflow-hidden">
-          <img
-            src="../assets/mockups/guest/dashboard.png"
-            class="w-auto max-w-[min(100%,400px)] sm:max-w-[440px] max-h-[min(80vh,720px)] h-auto object-contain"
-            alt="Hotel app mockup"
-          />
+        <div class="phone-stage pointer-events-none relative aspect-square mx-auto">
+          <div class="phone-stack absolute inset-0 z-10">
+            <div class="side-screen left-[9%]" aria-hidden="true"></div>
+            <div class="side-screen right-[9%] bg-right" aria-hidden="true"></div>
+            <img
+              src="../assets/mockups/guest/dashboard.png"
+              class="guest-phone"
+              width="530"
+              height="1024"
+              alt="OtelApps"
+            />
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Centered Half Width Image Section with Text Overlay -->
     <section
-      class="relative w-screen left-1/2 -translate-x-1/2 flex justify-center mt-16 sm:mt-20 lg:mt-24 min-h-[681px] sm:min-h-[440px] lg:min-h-[560px]"
+      class="revenue relative grid lg:grid-cols-2 items-center gap-8 lg:gap-12 mt-4 sm:mt-8 lg:mt-24 pt-6 pb-12 sm:py-12 lg:py-20"
     >
-      <div class="relative w-full sm:w-4/5 md:w-3/4 lg:w-2/3 h-full">
+      <div class="relative text-white order-last lg:order-none">
+        <h2
+          class="text-balance text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight mb-5"
+        >
+          {{ $t('homepage.section2.title') }}
+        </h2>
+        <p class="text-base sm:text-lg leading-relaxed text-gray-200 max-w-xl">
+          {{ $t('homepage.section2.desc') }}
+        </p>
+      </div>
+      <div class="relative w-full max-w-2xl mx-auto aspect-[4/3]" aria-hidden="true">
+        <div class="phone-dock absolute w-[62%] -left-[14%] top-[8%] aspect-square">
+          <img src="../assets/mockups/guest/dashboard.png" class="guest-phone" alt="" />
+        </div>
         <img
           src="../assets/home/analytics.png"
-          class="w-full h-auto object-cover translate-y-[40%] sm:translate-y-0"
-          alt="Analytics dashboard"
+          class="revenue-chart absolute right-0 w-3/4 z-20"
+          width="1824"
+          height="1824"
+          alt=""
         />
-      </div>
-
-      <!-- Text Overlay with full-width semi-transparent background (fills the section) -->
-      <div class="absolute inset-0 bg-black/70 flex items-center justify-center">
-        <div class="text-white w-full px-4 sm:px-6 lg:px-8">
-          <h2
-            class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4 text-center mx-auto"
-          >
-            {{ $t('homepage.section2.title') }}
-          </h2>
-          <p class="text-sm sm:text-base md:text-lg lg:text-xl lg:max-w-2xl leading-relaxed mx-auto text-center">
-            {{ $t('homepage.section2.desc') }}
-          </p>
-        </div>
       </div>
     </section>
 
     <section>
       <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center py-16 sm:py-20 lg:py-24">
-        <!-- Left Section - Image -->
-        <div class="flex justify-center lg:justify-start order-2 lg:order-1">
-          <img
-            src="../assets/mockups/guest/services-ordering.png"
-            class="w-full h-auto object-contain"
-            alt="Mobile app interface"
-          />
+        <div class="service-pair flex aspect-[1024/853] order-2 lg:order-1" aria-hidden="true">
+          <div v-for="n in 2" :key="n" class="w-1/2 overflow-hidden">
+            <img
+              src="../assets/mockups/guest/services-ordering.png"
+              loading="lazy"
+              class="w-[200%] max-w-none"
+              :class="{ '-ml-[100%]': n === 2 }"
+              alt=""
+            />
+          </div>
         </div>
 
         <!-- Right Section - Text Content -->
@@ -97,40 +126,43 @@ const activeButton = ref('f&b')
           <div class="flex flex-col sm:flex-row sm:flex-wrap gap-4 sm:gap-6">
             <button
               @click="activeButton = 'f&b'"
+              :aria-pressed="activeButton === 'f&b'"
               :class="[
                 'flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold transition-colors cursor-pointer',
                 activeButton === 'f&b'
-                  ? 'bg-[#ffa500] text-white border-2 dark:border-[#ffa500]'
+                  ? 'bg-[#ffa500] text-gray-900 border border-[#ffa500]'
                   : 'border border-gray-900 text-gray-900 bg-white hover:bg-gray-50',
               ]"
             >
-            <span class="material-symbols-outlined">order_approve</span>
+              <span class="material-symbols-outlined" aria-hidden="true">order_approve</span>
               {{ $t('homepage.section3.button1.title') }}
             </button>
 
             <button
               @click="activeButton = 'requests'"
+              :aria-pressed="activeButton === 'requests'"
               :class="[
                 'flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold transition-colors cursor-pointer',
                 activeButton === 'requests'
-                  ? 'bg-[#ffa500] text-white border-2 dark:border-[#ffa500]'
+                  ? 'bg-[#ffa500] text-gray-900 border border-[#ffa500]'
                   : 'border border-gray-900 text-gray-900 bg-white hover:bg-gray-50',
               ]"
             >
-            <span class="material-symbols-outlined">rule</span>
+              <span class="material-symbols-outlined" aria-hidden="true">rule</span>
               {{ $t('homepage.section3.button2.title') }}
             </button>
 
             <button
               @click="activeButton = 'reservations'"
+              :aria-pressed="activeButton === 'reservations'"
               :class="[
                 'flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold transition-colors cursor-pointer',
                 activeButton === 'reservations'
-                  ? 'bg-[#ffa500] text-white border-2 dark:border-[#ffa500]'
+                  ? 'bg-[#ffa500] text-gray-900 border border-[#ffa500]'
                   : 'border border-gray-900 text-gray-900 bg-white hover:bg-gray-50',
               ]"
             >
-            <span class="material-symbols-outlined">event</span>
+              <span class="material-symbols-outlined" aria-hidden="true">event</span>
               {{ $t('homepage.section3.button3.title') }}
             </button>
           </div>
@@ -303,7 +335,7 @@ const activeButton = ref('f&b')
     <section class="py-16 sm:py-20 lg:py-24">
       <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
         <!-- Left: Text -->
-        <div>
+        <div class="staff-copy">
           <h2
             class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight dark:text-white"
           >
@@ -385,30 +417,41 @@ const activeButton = ref('f&b')
           </div>
         </div>
 
-        <!-- Right: Image -->
-        <div class="flex justify-center lg:justify-end mt-8 lg:mt-0">
-          <img
-            src="../assets/mockups/guest/showcase-four.png"
-            class="w-full h-auto object-contain"
-            alt="Staff operations"
-          />
+        <div class="staff-fan relative aspect-[1024/752] mt-8 lg:mt-0" aria-hidden="true">
+          <!-- Menu, requests, rooms and cleaning from the six-screen gallery. -->
+          <div
+            v-for="n in [5, 2, 4, 6]"
+            :key="n"
+            class="gallery-screen absolute"
+            :style="{ backgroundPositionX: (n - 1) * 20 + '%' }"
+          ></div>
+          <div class="staff-center absolute w-[35.5%] left-[32.25%] top-[3.5%] aspect-[530/1024]">
+            <img src="../assets/mockups/guest/dashboard.png" class="relative z-10 w-full" alt="" />
+          </div>
         </div>
       </div>
     </section>
     <!-- Feedback section: left image, right text -->
     <section class="py-16 sm:py-20 lg:py-24">
       <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-        <!-- Left: Image -->
-        <div class="flex justify-center lg:justify-start order-2 lg:order-1">
+        <div class="feedback-pair relative aspect-[1024/921] order-2 lg:order-1" aria-hidden="true">
+          <div class="feedback-menu w-1/2 overflow-hidden">
+            <img
+              src="../assets/mockups/guest/menu-home.png"
+              loading="lazy"
+              class="w-[200%] max-w-none"
+              alt=""
+            />
+          </div>
           <img
-            src="../assets/mockups/guest/menu-home.png"
-            class="w-full h-auto object-contain"
-            alt="Feedback analytics"
+            src="../assets/mockups/guest/dashboard.png"
+            class="feedback-phone absolute w-[47.5%] top-[-0.8%] left-[46%]"
+            alt=""
           />
         </div>
 
         <!-- Right: Text -->
-        <div class="order-1 lg:order-2">
+        <div class="feedback-copy order-1 lg:order-2">
           <h2
             class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight dark:text-white"
           >
@@ -461,12 +504,13 @@ const activeButton = ref('f&b')
         </div>
 
         <!-- Right: Image -->
-        <div class="flex justify-center lg:justify-end mt-8 lg:mt-0">
-          <img
-            src="../assets/mockups/guest/showcase-six.png"
-            class="w-full h-auto object-contain"
-            alt="Branded guest experience"
-          />
+        <div class="screen-gallery flex mt-8 lg:mt-0" aria-hidden="true">
+          <div
+            v-for="n in 6"
+            :key="n"
+            class="gallery-screen w-1/6"
+            :style="{ backgroundPositionX: (n - 1) * 20 + '%' }"
+          ></div>
         </div>
       </div>
     </section>
@@ -597,3 +641,98 @@ const activeButton = ref('f&b')
     </section>
   </main>
 </template>
+
+<style scoped>
+h1 {
+  font-size: clamp(1.5rem, 9.15cqw, 4.25rem);
+}
+
+h1:lang(de),
+h1:lang(sk) {
+  font-size: clamp(1.5rem, 7.4cqw, 3.75rem);
+}
+
+h1:lang(pl) {
+  font-size: clamp(1.5rem, 6.35cqw, 3.25rem);
+}
+
+.phone-stage {
+  width: min(100%, max(26rem, 68svh), 40rem);
+}
+
+.phone-stage::before {
+  content: '';
+  position: absolute;
+  inset: -12%;
+  background: radial-gradient(closest-side, #f2c48566, #f8dfc347 60%, transparent);
+}
+
+.guest-phone {
+  position: absolute;
+  width: 56%;
+  left: 22%;
+  top: -4%;
+  filter: drop-shadow(0 1.25rem 1.5rem rgb(39 23 6 / 20%));
+}
+
+/* The two outside phones occupy the first and last 356px of this 1024px sheet. */
+.side-screen {
+  position: absolute;
+  top: 3%;
+  width: 42%;
+  aspect-ratio: 356 / 731;
+  background-image: url('../assets/mockups/guest/detail-key-activities.png');
+  background-size: auto 100%;
+  filter: drop-shadow(0 0.75rem 1rem rgb(39 23 6 / 14%));
+}
+
+.revenue::before {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  inset: 0 calc(50% - 50vw);
+  background: radial-gradient(ellipse at 75% 45%, #403329, transparent 55%), #19181a;
+}
+
+.gallery-screen {
+  aspect-ratio: 1024 / 2508;
+  background-image: url('../assets/mockups/guest/showcase-six.png');
+  background-size: 600% auto;
+}
+
+.service-pair > div,
+.staff-fan > .gallery-screen,
+.staff-center img,
+.feedback-pair > * {
+  filter: drop-shadow(0 0.75rem 1rem rgb(39 23 6 / 12%));
+}
+
+.staff-fan .gallery-screen {
+  width: 29%;
+  transform-origin: 50% 80%;
+}
+
+.staff-fan > :nth-child(1) {
+  left: 15%;
+  top: 18%;
+  transform: rotate(-16deg);
+}
+
+.staff-fan > :nth-child(2) {
+  left: 26%;
+  top: 1%;
+  transform: rotate(-6deg);
+}
+
+.staff-fan > :nth-child(3) {
+  right: 26%;
+  top: 1%;
+  transform: rotate(6deg);
+}
+
+.staff-fan > :nth-child(4) {
+  right: 15%;
+  top: 9%;
+  transform: rotate(16deg);
+}
+</style>
