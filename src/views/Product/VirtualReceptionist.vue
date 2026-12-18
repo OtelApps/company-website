@@ -21,7 +21,7 @@
 
         <!-- Right Section - Chat Mockup -->
         <figure class="flex items-center justify-center p-4 lg:justify-end lg:px-0">
-          <div class="w-full max-w-md bg-gray-50 rounded-2xl shadow-xl border border-gray-200 overflow-hidden flex flex-col relative" style="height: 420px;">
+          <div data-motion="device" class="w-full max-w-md bg-gray-50 rounded-2xl shadow-xl border border-gray-200 overflow-hidden flex flex-col relative" style="height: 420px;">
              <div class="bg-white border-b px-6 py-4 flex items-center justify-between shadow-sm z-10 relative">
                 <div class="flex items-center space-x-3">
                   <div class="w-10 h-10 bg-[#f5a623] rounded-full flex items-center justify-center">
@@ -36,14 +36,14 @@
                    <span class="material-symbols-outlined text-gray-400">more_horiz</span>
                 </div>
              </div>
-             <div class="flex-1 p-6 flex flex-col space-y-4 overflow-y-auto bg-gray-50">
-                <div class="bg-white p-4 rounded-tr-xl rounded-br-xl rounded-bl-xl shadow-sm w-[85%] text-left border border-gray-100">
+             <div class="flex-1 p-6 flex flex-col space-y-4 overflow-y-auto overflow-x-clip bg-gray-50">
+                <div data-motion-layer="left" class="bg-white p-4 rounded-tr-xl rounded-br-xl rounded-bl-xl shadow-sm w-[85%] text-left border border-gray-100">
                    <p class="text-sm text-gray-700">{{ $t('virtualReceptionist.mockup.msg1') }}</p>
                 </div>
-                <div class="bg-gray-900 p-4 rounded-tl-xl rounded-br-xl rounded-bl-xl shadow-sm w-3/4 self-end text-left text-white mt-4">
+                <div data-motion-layer="right" class="bg-gray-900 p-4 rounded-tl-xl rounded-br-xl rounded-bl-xl shadow-sm w-3/4 self-end text-left text-white mt-4">
                    <p class="text-sm">{{ $t('virtualReceptionist.mockup.msg2') }}</p>
                 </div>
-                <div class="bg-white p-4 rounded-tr-xl rounded-br-xl rounded-bl-xl shadow-sm w-[85%] text-left border border-gray-100">
+                <div data-motion-layer="left" class="bg-white p-4 rounded-tr-xl rounded-br-xl rounded-bl-xl shadow-sm w-[85%] text-left border border-gray-100">
                    <p class="text-sm text-gray-700">{{ $t('virtualReceptionist.mockup.msg3') }}</p>
                 </div>
              </div>
@@ -128,8 +128,8 @@
           </h2>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all border border-gray-100">
+        <div data-motion="cards" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100">
             <span class="material-symbols-outlined text-4xl text-[#f5a623] mb-6 block">battery_charging_full</span>
             <h3 class="text-xl font-semibold text-gray-900 mb-4">{{ $t('virtualReceptionist.whyChoose.items.0.title') }}</h3>
             <p class="text-gray-600 text-sm sm:text-base">
@@ -137,7 +137,7 @@
             </p>
           </div>
 
-          <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all border border-gray-100 relative overflow-hidden">
+          <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 relative overflow-hidden">
             <div class="absolute -right-4 -top-4 w-24 h-24 bg-yellow-50 rounded-full z-0"></div>
             <span class="material-symbols-outlined text-4xl text-[#f5a623] mb-6 block relative z-10">trending_up</span>
             <h3 class="text-xl font-semibold text-gray-900 mb-4 relative z-10">{{ $t('virtualReceptionist.whyChoose.items.1.title') }}</h3>
@@ -146,7 +146,7 @@
             </p>
           </div>
 
-          <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all border border-gray-100">
+          <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100">
             <span class="material-symbols-outlined text-4xl text-[#f5a623] mb-6 block">star</span>
             <h3 class="text-xl font-semibold text-gray-900 mb-4">{{ $t('virtualReceptionist.whyChoose.items.2.title') }}</h3>
             <p class="text-gray-600 text-sm sm:text-base">

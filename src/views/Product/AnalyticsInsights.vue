@@ -20,12 +20,21 @@
           </div>
 
           <!-- Right Section - Image -->
-          <div class="flex items-center justify-center lg:justify-end min-w-0 overflow-hidden">
+          <div
+            data-motion="panel"
+            class="relative mx-auto aspect-[6/5] w-full max-w-[min(80svh,40rem)]"
+          >
             <img
               :src="image1"
               alt="Analytics & Insights Obrázek"
-              class="w-auto max-w-[min(100%,400px)] sm:max-w-[440px] max-h-[min(80vh,720px)] h-auto object-contain"
+              class="absolute w-[43%] left-0"
             >
+            <img
+              data-motion-layer="chart"
+              src="../../assets/home/analytics.png"
+              alt=""
+              class="absolute right-0 top-[6%] w-[72%] drop-shadow-xl"
+            />
           </div>
         </div>
       </div>

@@ -20,13 +20,7 @@
           </div>
 
           <!-- Right Section - Image -->
-          <div class="flex items-center justify-center lg:justify-end min-w-0 overflow-hidden">
-            <img
-              :src="image1"
-              alt="Boutigues obrázek"
-              class="w-auto max-w-[min(100%,400px)] sm:max-w-[440px] max-h-[min(80vh,720px)] h-auto object-contain"
-            />
-          </div>
+          <HotelScreens :left="3" :right="4" alt="Boutigues obrázek" />
         </div>
       </div>
     </section>
@@ -71,7 +65,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <!-- Left visual placeholder -->
           <div class="flex items-center justify-center min-w-0">
-            <img :src="image2" alt="Boutigues obrázek" class="w-full" />
+            <GuestScreenArtwork :src="image2" alt="Boutigues obrázek" />
           </div>
 
           <!-- Right content: title, subtitle, features -->
@@ -128,8 +122,9 @@
 </template>
 
 <script>
+import GuestScreenArtwork from '@/components/GuestScreenArtwork.vue'
 import HowItWorks from '@/components/HowItWorks.vue'
-import image1 from '@/assets/mockups/guest/dashboard.png'
+import HotelScreens from '@/components/HotelScreens.vue'
 import image2 from '@/assets/mockups/guest/home-services-rooms.png'
 import image3 from '@/assets/mockups/guest/showcase-six.png'
 import Benefits from '@/components/Benefits.vue'
@@ -137,12 +132,13 @@ import Benefits from '@/components/Benefits.vue'
 export default {
   name: 'Boutigues',
   components: {
+    GuestScreenArtwork,
+    HotelScreens,
     HowItWorks,
     Benefits,
   },
   data() {
     return {
-      image1: image1,
       image2: image2,
       image3: image3,
     }

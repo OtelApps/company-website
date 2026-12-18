@@ -32,7 +32,7 @@
         <!-- Pravá strana - obrázek -->
         <div class="flex justify-center lg:justify-end min-w-0 overflow-hidden">
           <div class="relative w-full">
-            <img :src="image" :alt="imageAlt" class="w-full h-auto max-h-[min(80vh,720px)] object-contain lg:object-right" />
+            <GuestScreenArtwork :src="image" :alt="imageAlt" class="w-full h-auto max-h-[min(80vh,720px)] object-contain lg:object-right lg:ml-auto" />
           </div>
         </div>
       </div>
@@ -41,8 +41,11 @@
 </template>
 
 <script>
+import GuestScreenArtwork from './GuestScreenArtwork.vue'
+
 export default {
   name: 'HowItWorks',
+  components: { GuestScreenArtwork },
   props: {
     title: {
       type: String,

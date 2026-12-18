@@ -1,6 +1,7 @@
 <script setup>
 import FormError from '@/components/FormError.vue'
 import FormSuccess from '@/components/FormSuccess.vue'
+import FormKeycards from '@/components/FormKeycards.vue'
 import { useWeb3Form } from '@/composables/useWeb3Form'
 
 const { values, errors, status, honeypot, field, errorId, submit, startOver } = useWeb3Form({
@@ -41,6 +42,7 @@ const { values, errors, status, honeypot, field, errorId, submit, startOver } = 
                 {{ $t('pricing.desc') }}
               </p>
             </div>
+            <FormKeycards />
           </div>
         </section>
 

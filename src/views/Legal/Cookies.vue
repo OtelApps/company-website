@@ -24,6 +24,12 @@ import { toRows, toSections, toStrings } from './legalMessages'
       <article
         class="bg-white rounded-3xl shadow-2xl border-1 border-[#383E42] p-6 sm:p-10 lg:p-14 mb-12"
       >
+        <span
+          aria-hidden="true"
+          data-motion="reading"
+          style="transform: scaleX(0)"
+          class="pointer-events-none fixed inset-x-0 bottom-0 z-10 h-[3px] origin-left bg-[#f5a623] motion-reduce:hidden print:hidden"
+        ></span>
         <p class="text-base text-gray-700 leading-relaxed">{{ $t('legal.cookies.intro') }}</p>
 
         <section class="mt-8">

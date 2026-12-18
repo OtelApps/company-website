@@ -21,7 +21,7 @@
 
         <!-- Right Section - Check-In Interface Mockup -->
         <figure class="flex items-center justify-center p-4 lg:justify-end lg:px-0">
-          <div class="w-full max-w-md bg-gray-50 rounded-2xl shadow-xl border border-gray-200 overflow-hidden flex flex-col relative" style="height: 440px;">
+          <div data-motion="device" class="w-full max-w-md bg-gray-50 rounded-2xl shadow-xl border border-gray-200 overflow-hidden flex flex-col relative" style="height: 440px;">
              <!-- Phone UI Header -->
              <div class="bg-white border-b px-6 py-4 flex items-center justify-between shadow-sm z-10 relative">
                 <span class="font-semibold text-gray-900 leading-tight">{{ $t('checkInCheckOut.mockup.title') }}</span>
@@ -36,9 +36,9 @@
                 </div>
 
                 <!-- Camera view simulation -->
-                <div class="border-4 border-dashed border-[#f5a623] rounded-xl aspect-[1.58/1] flex flex-col items-center justify-center relative bg-gray-100/60 overflow-hidden">
+                <div data-motion-layer class="border-4 border-dashed border-[#f5a623] rounded-xl aspect-[1.58/1] flex flex-col items-center justify-center relative bg-gray-100/60 overflow-hidden">
                    <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
-                   <span class="material-symbols-outlined text-4xl text-[#f5a623] animate-pulse">photo_camera</span>
+                  <span class="material-symbols-outlined text-4xl text-[#f5a623] motion-safe:animate-pulse">photo_camera</span>
                    <p class="text-xs text-gray-500 mt-2 font-medium">{{ $t('checkInCheckOut.mockup.hint') }}</p>
                 </div>
 
@@ -108,7 +108,7 @@
           </div>
 
           <!-- Feature Cards List -->
-          <div class="lg:col-span-7 space-y-6">
+          <div data-motion="cards" class="lg:col-span-7 space-y-6">
             <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow flex items-start space-x-4">
               <span class="material-symbols-outlined text-3xl text-[#f5a623] flex-shrink-0">credit_card_heart</span>
               <div>

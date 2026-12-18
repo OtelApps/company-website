@@ -21,6 +21,7 @@
 
           <div class="flex items-center justify-center lg:justify-end min-w-0 overflow-hidden">
             <img
+              data-motion="device"
               :src="image1"
               :alt="$t('webApp.preview.screens.0')"
               class="w-auto max-w-[min(100%,400px)] sm:max-w-[440px] max-h-[min(80vh,720px)] h-auto object-contain"
@@ -42,7 +43,7 @@
           </p>
         </header>
 
-        <div class="grid grid-cols-1 justify-items-center gap-y-10 sm:grid-cols-[auto_auto] sm:justify-center sm:justify-items-start sm:gap-x-[6cqw] sm:gap-y-16">
+        <div data-motion="gallery" class="grid grid-cols-1 justify-items-center gap-y-10 sm:grid-cols-[auto_auto] sm:justify-center sm:justify-items-start sm:gap-x-[6cqw] sm:gap-y-16">
           <figure
             v-for="screen in previewScreens"
             :key="screen.label"

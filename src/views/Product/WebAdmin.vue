@@ -28,7 +28,7 @@
             </div>
           </div>
           <div class="lg:col-span-7">
-            <div class="relative rounded-2xl bg-gradient-to-br from-gray-100 to-gray-50 p-2 sm:p-3 border border-gray-200/80 shadow-xl">
+            <div data-motion="panel" class="relative rounded-2xl bg-gradient-to-br from-gray-100 to-gray-50 p-2 sm:p-3 border border-gray-200/80 shadow-xl">
               <div
                 class="pointer-events-none absolute -bottom-6 -right-6 h-32 w-32 rounded-full bg-[#f5a623]/20 blur-2xl"
                 aria-hidden="true"
@@ -61,7 +61,7 @@
       <div class="max-w-screen-2xl mx-auto page-gutter">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <figure class="order-2 lg:order-1">
-            <div class="rounded-2xl border border-gray-200 bg-gray-50 p-2 sm:p-3 shadow-lg">
+            <div data-motion="panel" class="rounded-2xl border border-gray-200 bg-gray-50 p-2 sm:p-3 shadow-lg">
               <img
                 :src="imgContent"
                 :alt="$t('webAdmin.content.imageAlt')"
@@ -146,7 +146,7 @@
     <section class="py-12 sm:py-16 bg-[#f4f4f4] border-t border-gray-200/60">
       <div class="max-w-screen-2xl mx-auto page-gutter">
         <h2 class="text-xl sm:text-2xl font-bold text-gray-900 text-center mb-8 sm:mb-10">{{ $t('webAdmin.gallery.title') }}</h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        <div data-motion="gallery" class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
           <figure class="group rounded-2xl border border-gray-200 bg-white p-3 shadow-sm overflow-hidden">
             <img
               :src="imgDashboard"

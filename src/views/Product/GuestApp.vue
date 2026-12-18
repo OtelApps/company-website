@@ -1,3 +1,8 @@
+<script setup>
+import GuestScreenArtwork from '@/components/GuestScreenArtwork.vue'
+import guestScreens from '@/assets/mockups/guest/showcase-six.png'
+</script>
+
 <template>
   <main>
     <!-- Hero -->
@@ -32,7 +37,7 @@
           </p>
         </header>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div data-motion="cards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           <!-- Hotel Directory -->
           <article class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
             <div class="w-12 h-12 bg-[#f5a623] rounded-lg flex items-center justify-center mb-4">
@@ -293,7 +298,7 @@
 
           <!-- Right Section - Image -->
           <figure class="flex items-center justify-center">
-            <img src="../../assets/mockups/guest/showcase-six.png" alt="Guest app page image" class="w-full h-auto object-contain">
+            <GuestScreenArtwork :src="guestScreens" alt="Guest app page image" />
           </figure>
         </div>
       </div>

@@ -20,14 +20,14 @@
 
         <!-- Right Section - Digital Key Mockup -->
         <figure class="flex items-center justify-center p-4 lg:justify-end lg:px-0">
-          <div class="relative w-full max-w-sm aspect-[1/1.5] bg-gradient-to-br from-gray-50 to-gray-200 rounded-[3rem] shadow-2xl border-8 border-gray-900 overflow-hidden flex flex-col items-center justify-center">
+          <div data-motion="device" class="relative w-full max-w-sm aspect-[1/1.5] bg-gradient-to-br from-gray-50 to-gray-200 rounded-[3rem] shadow-2xl border-8 border-gray-900 overflow-hidden flex flex-col items-center justify-center">
             <!-- Notch -->
             <div class="absolute top-0 w-1/3 h-6 bg-gray-900 rounded-b-xl z-20"></div>
 
-            <div class="w-[80%] h-[50%] bg-gradient-to-tr from-blue-600 to-[#f5a623] rounded-2xl shadow-lg p-6 flex flex-col justify-between text-white transform transition-transform hover:scale-105 duration-300">
+            <div data-motion-layer="right" class="w-[80%] h-[50%] bg-gradient-to-tr from-blue-600 to-[#f5a623] rounded-2xl shadow-lg p-6 flex flex-col justify-between text-white motion-safe:transition-[scale] motion-safe:hover:scale-105 duration-300">
               <div class="flex justify-between items-start">
                 <span class="material-symbols-outlined text-3xl">meeting_room</span>
-                <span class="material-symbols-outlined text-3xl animate-pulse">contactless</span>
+                <span class="material-symbols-outlined text-3xl motion-safe:animate-pulse">contactless</span>
               </div>
               <div>
                 <p class="text-sm opacity-80 uppercase tracking-widest mb-1">{{ $t('virtualKey.mockup.room') }}</p>
@@ -37,7 +37,7 @@
             </div>
 
             <!-- App UI decoration -->
-            <div class="absolute bottom-10 w-[80%] bg-white p-4 rounded-xl shadow-sm text-center">
+            <div data-motion-layer class="absolute bottom-10 w-[80%] bg-white p-4 rounded-xl shadow-sm text-center">
                <p class="text-sm font-semibold text-gray-900">{{ $t('virtualKey.mockup.statusLabel') }} <span class="text-green-500">{{ $t('virtualKey.mockup.statusValue') }}</span></p>
             </div>
           </div>
@@ -89,7 +89,7 @@
       <div class="max-w-screen-2xl mx-auto page-gutter">
         <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-12 text-center">{{ $t('virtualKey.benefits.title') }}</h2>
 
-        <div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-6 max-w-5xl mx-auto">
+        <div data-motion="cards" class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-6 max-w-5xl mx-auto">
           <!-- Large Card -->
           <div class="md:col-span-2 md:row-span-2 bg-gradient-to-br from-green-600 to-green-800 rounded-3xl p-8 text-white flex flex-col justify-between hover:shadow-lg transition-shadow">
             <div>

@@ -64,10 +64,8 @@ const router = createRouter({
       }
     }
 
-    return {
-      top: 0,
-      behavior: 'smooth',
-    }
+    // ScrollTrigger measures the incoming page and interrupts native smooth scrolling.
+    return { top: 0 }
   },
 })
 
