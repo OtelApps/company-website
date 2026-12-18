@@ -8,3 +8,4 @@
 | Motion design homepage, 18. 12. 2026 | Dvě místní scroll animace na Redesign, ověřen build a prohlížeč. Bez nasazení. | [Rozsah a testy](task-2026-12-18-motion-home.md) |
 | Motion design celého webu, 18. 12. 2026 | Na Redesign lokálně ověřeno 22 stránek a přesměrování v pěti šířkách. | [Animace, navigace a ověření](task-2026-12-18-motion-site.md) |
 | Nové obrazovky aplikace a ukázka B3, 18. 12. 2026 | Commit d488cd6 v [návrhu PR #19](https://github.com/OtelApps/company-website/pull/19) do Redesign. Interaktivní sekce B3 je součástí návrhu homepage mimo repozitář. | [Podklady a ověření](task-2026-12-18-guest-images.md) |
+| Interaktivní ukázka B3 na homepage | Změna ověřena v lokálním buildu Production. Připravená pro návrh PR. | [Výsledek a ověření](task-2026-12-18-b3-production.md) |

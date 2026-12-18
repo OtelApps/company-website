@@ -129,36 +129,47 @@
       "title": "Steigern Sie den Umsatz Ihres Hotels und die Zufriedenheit Ihrer Gäste.",
       "desc": "Steigern Sie Ihren Umsatz mit einem einfachen und schnellen Bestellsystem über unsere mobile App. Bieten Sie Ihren Gästen all Ihre Produkte und Dienstleistungen bequem auf ihrem Mobiltelefon an."
     },
-    "section3": {
-      "title": "Alle Ihre Services mit nur einem Klick verfügbar.",
-      "button1": {
-        "title": "Produkte bestellen",
-        "items": ["Digitale Speisekarte", "Sonderbestellungen", "Zimmerservice"],
-        "desc": [
-          "Intuitive Bestellung aus Ihrer Restaurant-, Bar- oder Café-Speisekarte.",
-          "Gäste können ihre Wünsche bei der Bestellung angeben.",
-          "Gäste können Speisen, Getränke und andere Produkte aus Ihrer Speisekarte per Smartphone auf ihr Zimmer bestellen."
-        ]
-      },
-      "button2": {
-        "title": "Anforderungen",
-        "items": ["Annehmlichkeiten", "Defekte", "Live-Chat mit der Rezeption", "Reinigung"],
-        "desc": [
-          "Gäste können Toilettenpapier, Zahnbürsten, Haartrockner, Bademäntel, Handtücher und mehr nachbestellen.",
-          "Gäste können Defekte im Zimmer, wie z. B. den Austausch einer Glühbirne, über die App melden.",
-          "Bieten Sie Ihren Gästen einen persönlicheren Service mit einem direkten Kommunikationskanal, um ihre Bedürfnisse zu erfüllen.",
-          "Gäste können die App nutzen, um die Zimmerreinigung zu planen oder zu stornieren."
-        ]
-      },
-      "button3": {
-        "title": "Reservierungen",
-        "items": ["Restaurants", "Spa & Wellness", "Ausflüge", "Aktivitäten"],
-        "desc": [
-          "Gäste können einfach einen Tisch in Ihrem Restaurant reservieren.",
-          "Gäste können einfach eine Massage oder andere Behandlung buchen.",
-          "Erleichtern Sie Ihren Gästen die Buchung von geführten Touren und Tagesausflügen.",
-          "Bieten Sie Ihren Gästen einfachen Zugriff auf das Tages- und Abendprogramm Ihres Hotels."
-        ]
+    "guestDemo": {
+      "title": "Hotelservices",
+      "accent": "aus Gastsicht",
+      "lead": "Wählen Sie ein Szenario oder erkunden Sie die App direkt auf dem Smartphone.",
+      "scenarioGroup": "Demo-Szenarien",
+      "disclaimer": "Sie sind in einem Demohotel. Ihre Anfragen bleiben in der Demo.",
+      "language": "Die Bedienoberfläche des Smartphones ist auf Tschechisch.",
+      "phone": "OtelApps-Gäste-App, Zimmer 204",
+      "reset": "Neu starten",
+      "enlarge": "Smartphone vergrößern",
+      "shrink": "Smartphone verkleinern",
+      "cart": "Ändern Sie die Menge oder fügen Sie eine Notiz hinzu. Prüfen Sie dann Ihre Bestellung.",
+      "review": "Prüfen Sie die Angaben und bestätigen Sie. Alles bleibt in dieser Demo.",
+      "result": "Fertig. Das Ergebnis finden Sie unter Můj pobyt (Mein Aufenthalt). Sie können einen weiteren Service ausprobieren.",
+      "plan": "Ihr Ausflugsplan ist unter Můj pobyt (Mein Aufenthalt) gespeichert.",
+      "scenarios": {
+        "chat": {
+          "label": "Den Assistenten fragen",
+          "short": "Assistent",
+          "tip": "Fragen Sie „Kdy je snídaně?“ (Wann gibt es Frühstück?) oder wählen Sie eine der vorgeschlagenen Fragen."
+        },
+        "order": {
+          "label": "Essen aufs Zimmer bestellen",
+          "short": "Essen",
+          "tip": "Legen Sie mit + etwas in den Warenkorb und prüfen Sie dann Ihre Bestellung."
+        },
+        "massage": {
+          "label": "Eine Massage buchen",
+          "short": "Massage",
+          "tip": "Wählen Sie die Art und Dauer der Massage. Prüfen Sie Termin und Preis vor der Bestätigung."
+        },
+        "clean": {
+          "label": "Zimmerreinigung anfragen",
+          "short": "Reinigung",
+          "tip": "Wählen Sie eine Reinigungsoption. Sie können auch eine Notiz für das Hotelpersonal hinzufügen."
+        },
+        "trip": {
+          "label": "Einen Ausflug planen",
+          "short": "Ausflug",
+          "tip": "Wählen Sie Stationen und sortieren Sie sie mit den Pfeilen. Den gespeicherten Plan finden Sie unter Můj pobyt (Mein Aufenthalt)."
+        }
       }
     },
     "section4": {

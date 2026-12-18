@@ -129,36 +129,47 @@
       "title": "Increase your hotel's revenue and your guests' satisfaction.",
       "desc": "Increase your revenue with a simple and fast ordering system through our mobile app. Offer all your products and services conveniently on your guest's mobile phone."
     },
-    "section3": {
-      "title": "All your services available with just one click.",
-      "button1": {
-        "title": "Ordering products",
-        "items": ["Digital menu", "Custom orders", "Room Service"],
-        "desc": [
-          "Intuitive ordering from your restaurant, bar or café menu.",
-          "Guests can specify their own requirements in their order.",
-          "Guests can order food, drinks and other products from your menu using their phone to their room."
-        ]
-      },
-      "button2": {
-        "title": "Requirements",
-        "items": ["Amenities", "Breakdowns", "Live chat with reception", "Cleaning"],
-        "desc": [
-          "Guests can request refills of toilet paper, toothbrushes, hairdryers, bathrobes, towels and more.",
-          "Guests can report room breakdowns, such as changing a light bulb, via the app.",
-          "Give guests more personalized care with a direct communication channel to handle their needs.",
-          "Guests can use the app to schedule or cancel scheduled room cleaning."
-        ]
-      },
-      "button3": {
-        "title": "Reservations",
-        "items": ["Restaurants", "SPA & Wellness", "Excursions", "Activities"],
-        "desc": [
-          "Guests can easily reserve a table at your restaurant.",
-          "Guests can easily book a massage or other treatment.",
-          "Make it easy for guests to see and book guided tours and day trips.",
-          "Give guests easy access to your hotel's daytime and evening activities and program."
-        ]
+    "guestDemo": {
+      "title": "Hotel services",
+      "accent": "through a guest’s eyes",
+      "lead": "Pick a scenario or explore the app directly on the phone.",
+      "scenarioGroup": "Demo scenarios",
+      "disclaimer": "This is a demo hotel. Your requests stay in the demo.",
+      "language": "The phone interface is in Czech.",
+      "phone": "OtelApps guest app, room 204",
+      "reset": "Start over",
+      "enlarge": "Enlarge phone",
+      "shrink": "Shrink phone",
+      "cart": "Change the quantities or add a note, then review your order.",
+      "review": "Review the details and confirm. Everything stays in this demo.",
+      "result": "Done. You’ll find the result under Můj pobyt (My stay). Try another service whenever you like.",
+      "plan": "Your itinerary is saved under Můj pobyt (My stay).",
+      "scenarios": {
+        "chat": {
+          "label": "Ask the assistant",
+          "short": "Assistant",
+          "tip": "Try asking “Kdy je snídaně?” (What time is breakfast?) or pick a suggested question."
+        },
+        "order": {
+          "label": "Order food to your room",
+          "short": "Food",
+          "tip": "Use + to add an item to the basket, then review your order."
+        },
+        "massage": {
+          "label": "Book a massage",
+          "short": "Massage",
+          "tip": "Choose a massage and duration. Review the time and price before confirming."
+        },
+        "clean": {
+          "label": "Request housekeeping",
+          "short": "Cleaning",
+          "tip": "Choose a cleaning option. You can also add a note for the hotel staff."
+        },
+        "trip": {
+          "label": "Plan a trip",
+          "short": "Trip",
+          "tip": "Select stops and reorder them with the arrows. Find your saved itinerary under Můj pobyt (My stay)."
+        }
       }
     },
     "section4": {

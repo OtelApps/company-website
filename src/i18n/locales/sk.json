@@ -129,36 +129,47 @@
       "title": "Zvýšte tržby svojho hotela a spokojnosť vašich hostí.",
       "desc": "Zvýšte svoje tržby pomocou jednoduchého a rýchleho systému objednávok cez našu mobilnú aplikáciu. Ponúkajte všetky svoje produkty a služby pohodlne na mobilnom telefóne vášho hosťa."
     },
-    "section3": {
-      "title": "Všetky vaše služby dostupné iba na jedno kliknutie.",
-      "button1": {
-        "title": "Objednávanie produktov",
-        "items": ["Digitálne menu", "Objednávky na mieru", "Room Service"],
-        "desc": [
-          "Intuitívne objednávanie z menu vašej reštaurácie, baru či kaviarne.",
-          "Hosť môže v objednávke špecifikovať svoje vlastné požiadavky.",
-          "Hosť si môže objednať jedlo, nápoje a ďalšie produkty z vašej ponuky pomocou telefónu až na svoju izbu."
-        ]
-      },
-      "button2": {
-        "title": "Požiadavky",
-        "items": ["Vybavenie", "Poruchy", "Live chat s recepciou", "Upratovanie"],
-        "desc": [
-          "Hosť si môže požiadať o doplnenie toaletného papiera, zubné kefy, fén, župan, uteráky a ďalšie.",
-          "Hosť môže hlásiť poruchy na izbu, napríklad výmenu žiarovky prostredníctvom aplikácie.",
-          "Poskytnite hosťom osobnejšiu starostlivosť pomocou priameho komunikačného kanála na vybavenie jeho pokoja z vybavenia jeho potrieb.",
-          "Hosť si potrebovať."
-        ]
-      },
-      "button3": {
-        "title": "Rezervácia",
-        "items": ["Reštaurácia", "SPA & Wellness", "Výlety", "Aktivity"],
-        "desc": [
-          "Hosť si môže jednoducho rezervovať stôl vo vašej reštaurácii.",
-          "Hosť sa môže jednoducho objednať na masáž alebo iné procedúry.",
-          "Zjednodušte hosťom prehľad a možnosť rezervácie výletov so sprievodcom a denných výletov.",
-          "Ponúknite hosťom jednoduchý prístup k denným a večerným aktivitám vo vašom hoteli a účasti na hotelovom programe."
-        ]
+    "guestDemo": {
+      "title": "Hotelové služby",
+      "accent": "očami hosťa",
+      "lead": "Vyberte si, čo chcete vyskúšať, alebo preskúmajte aplikáciu priamo v telefóne.",
+      "scenarioGroup": "Ukážkové scenáre",
+      "disclaimer": "Všetko prebieha v ukážkovom hoteli. Požiadavky sa nikam neodosielajú.",
+      "language": "Rozhranie telefónu je v češtine.",
+      "phone": "OtelApps – aplikácia hosťa, izba 204",
+      "reset": "Začať odznova",
+      "enlarge": "Zväčšiť telefón",
+      "shrink": "Zmenšiť telefón",
+      "cart": "Upravte množstvo alebo pridajte poznámku a skontrolujte objednávku.",
+      "review": "Skontrolujte údaje a potvrďte ukážku. Všetko zostane v tomto náhľade.",
+      "result": "Hotovo. Výsledok nájdete v časti Můj pobyt (Môj pobyt). Môžete vyskúšať ďalšiu službu.",
+      "plan": "Plán výletu je uložený v časti Můj pobyt (Môj pobyt).",
+      "scenarios": {
+        "chat": {
+          "label": "Opýtať sa asistenta",
+          "short": "Asistent",
+          "tip": "Opýtajte sa napríklad „Kdy je snídaně?“ alebo vyberte niektorú z ponúkaných otázok."
+        },
+        "order": {
+          "label": "Objednať jedlo na izbu",
+          "short": "Jedlo",
+          "tip": "Tlačidlom + pridajte položku do košíka. Potom si môžete objednávku skontrolovať."
+        },
+        "massage": {
+          "label": "Rezervovať masáž",
+          "short": "Masáž",
+          "tip": "Vyberte druh a dĺžku masáže. Pred potvrdením si skontrolujte termín a cenu."
+        },
+        "clean": {
+          "label": "Požiadať o upratanie",
+          "short": "Upratanie",
+          "tip": "Vyberte spôsob upratania. Môžete pridať aj poznámku pre personál."
+        },
+        "trip": {
+          "label": "Naplánovať výlet",
+          "short": "Výlet",
+          "tip": "Vyberte zastávky a zoraďte ich šípkami. Uložený plán nájdete v časti Můj pobyt (Môj pobyt)."
+        }
       }
     },
     "section4": {
