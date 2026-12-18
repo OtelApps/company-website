@@ -24,7 +24,6 @@ export function startHomeMotion(home) {
     const stack = stage.querySelector('.phone-stack')
     const dock = home.querySelector('.phone-dock')
     const sides = stage.querySelectorAll('.side-screen')
-    const services = home.querySelector('.service-pair')
     const fan = home.querySelector('.staff-fan')
     const feedback = home.querySelector('.feedback-pair')
     const phone = feedback.querySelector('.feedback-phone')
@@ -92,15 +91,6 @@ export function startHomeMotion(home) {
       )
 
     const reveal = (trigger) => ({ trigger, start: 'top 90%', end: 'center 55%', scrub: 0.35 })
-
-    gsap.from(services.children, {
-      xPercent: (i) => (i ? -35 : 35),
-      yPercent: (i) => (i ? 13 : -6),
-      rotation: (i) => (i ? -6 : 10),
-      scale: 0.86,
-      ease: 'sine.inOut',
-      scrollTrigger: reveal(services),
-    })
 
     gsap.from(fan.querySelectorAll('.gallery-screen'), {
       xPercent: (i) => [70, 33, -33, -70][i],
