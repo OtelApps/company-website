@@ -1,5 +1,6 @@
 // The site owns the handlers. The sandboxed document only supplies markup and styles.
 export function mountGuestScreen(frame, onState) {
+  // Schedule callbacks in the parent because scripts are disabled in the sandboxed frame.
   const window = frame.contentWindow
   const document = frame.contentDocument
   const app = document.getElementById('app')
@@ -653,9 +654,9 @@ export function mountGuestScreen(frame, onState) {
           el.scrollLeft = pos
         } else if (!state.pause) pos = el.scrollLeft
         last = t
-        window.requestAnimationFrame(move)
+        globalThis.requestAnimationFrame(move)
       }
-      window.requestAnimationFrame(move)
+      globalThis.requestAnimationFrame(move)
     }
   }
   function filterServices(s) {
@@ -671,8 +672,8 @@ export function mountGuestScreen(frame, onState) {
     const t = $('.toast')
     t.hidden = false
     t.textContent = msg
-    window.clearTimeout(toastTimer)
-    toastTimer = window.setTimeout(() => {
+    globalThis.clearTimeout(toastTimer)
+    toastTimer = globalThis.setTimeout(() => {
       t.hidden = true
     }, 2700)
   }
@@ -703,7 +704,7 @@ export function mountGuestScreen(frame, onState) {
         $('button', g).setAttribute('aria-expanded', current)
         $('.subs', g).inert = !current
       }
-      window.setTimeout(
+      globalThis.setTimeout(
         () => {
           if (!group.isConnected || !open) return
           const box = group.getBoundingClientRect(),
@@ -1343,7 +1344,7 @@ export function mountGuestScreen(frame, onState) {
         btn.setAttribute('aria-busy', 'true')
         btn.innerHTML = '<span class="spin"></span>Ukládám ukázku…'
         const current = editCache
-        window.setTimeout(
+        globalThis.setTimeout(
           () => {
             if (!btn.isConnected || !dialog.open) return
             state.records.unshift(current)
