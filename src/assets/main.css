@@ -42,3 +42,15 @@
     padding-inline: 4rem; /* 64px – lg a víc */
   }
 }
+
+/* Full-width sections should fill a stop without exposing the neighbouring headings. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  main:not(.page-gutter) > section {
+    min-height: 100svh;
+    align-content: center;
+  }
+
+  main:not(.page-gutter) > section:first-child {
+    min-height: calc(100svh - 6rem - 1px);
+  }
+}

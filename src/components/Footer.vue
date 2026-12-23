@@ -219,7 +219,7 @@ const currentYear = new Date().getFullYear();
 
     <!-- Bottom bar -->
     <section
-      class="max-w-screen-2xl mx-auto page-gutter py-4 sm:py-6 flex flex-col sm:flex-row items-center justify-between gap-4"
+      class="max-w-screen-2xl mx-auto page-gutter pt-4 pb-[calc(2rem+env(safe-area-inset-bottom))] sm:py-6 flex flex-col sm:flex-row items-center justify-between gap-4"
     >
       <img src="../assets/logo_text.jpg" alt="OtelApps logo" class="h-10 md:h-15 lg:h-20 w-auto" />
 
@@ -246,7 +246,7 @@ const currentYear = new Date().getFullYear();
         </article>
       </div>
 
-      <p class="text-xs text-gray-600 dark:text-white">© {{ currentYear }} OtelApps. {{ $t('footer.rights') }}</p>
+      <p class="mr-12 text-xs text-gray-600 dark:text-white">© {{ currentYear }} OtelApps. {{ $t('footer.rights') }}</p>
     </section>
   </footer>
 </template>

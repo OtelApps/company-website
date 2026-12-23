@@ -21,7 +21,7 @@
 
           <!-- Right Section - Image -->
           <div class="flex items-center justify-center lg:justify-end min-w-0 overflow-hidden">
-            <GuestScreenArtwork :src="image1" alt="Hotel Directory Obrázek" />
+            <GuestScreenArtwork :screens="['stay', 'services', 'nearby']" />
           </div>
         </div>
       </div>
@@ -35,8 +35,7 @@
     />
 
     <Features
-      :image-src="image2"
-      :image-alt="'Hotel Directory Obrázek'"
+      :screens="['room', 'settings']"
       :title="$t('hotelDirectory.section3.title')"
       :description="$t('hotelDirectory.section3.desc')"
       :features="hotelDirectoryFeatures"
@@ -46,15 +45,13 @@
       :title="$t('hotelDirectory.section4.title')"
       :subtitle="$t('hotelDirectory.section4.subtitle')"
       :steps="hotelDirectoryWork"
-      :image="image3"
-      image-alt="Hotel Directory Obrázek"
+      :screens="['cleaning', 'wellness', 'dining']"
     />
 
-    <Benefits
+    <Advantages
       :title="$t('hotelDirectory.section5.title')"
-      :items="hotelDirectoryBenefits"
-      :rows="1"
-      :columns="5"
+      subtitle=""
+      :features="hotelDirectoryBenefits"
     />
   </main>
 </template>
@@ -63,11 +60,7 @@
 import GuestScreenArtwork from '@/components/GuestScreenArtwork.vue'
 import Advantages from '@/components/Advantages.vue'
 import Features from '@/components/Features.vue'
-import image1 from '@/assets/mockups/guest/home-services-rooms.png'
-import image2 from '@/assets/mockups/guest/detail-key-activities.png'
-import image3 from '@/assets/mockups/guest/showcase-four.png'
 import HowItWorks from '@/components/HowItWorks.vue'
-import Benefits from '@/components/Benefits.vue'
 
 export default {
   name: 'HotelDirectory',
@@ -76,14 +69,6 @@ export default {
     Advantages,
     Features,
     HowItWorks,
-    Benefits,
-  },
-  data() {
-    return {
-      image1: image1,
-      image2: image2,
-      image3: image3,
-    }
   },
   computed: {
     hotelDirectoryAdvantages() {

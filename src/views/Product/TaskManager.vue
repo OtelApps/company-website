@@ -23,7 +23,7 @@
 
           <!-- Right Section - Image -->
           <div class="flex items-center justify-center lg:justify-end min-w-0 overflow-hidden">
-            <GuestScreenArtwork :src="image1" alt="Task Manager Obrázek" />
+            <GuestScreenArtwork :screens="['cleaning', 'supplies', 'profile']" />
           </div>
         </div>
       </div>
@@ -37,8 +37,7 @@
     />
 
     <Features
-      :image-src="image2"
-      :image-alt="'Task Manager obrázek'"
+      :screens="['settings', 'stay']"
       :title="$t('taskManager.section3.title')"
       :description="$t('taskManager.section3.desc')"
       :features="taskManagerFeatures"
@@ -48,15 +47,13 @@
       :title="$t('taskManager.section4.title')"
       :subtitle="$t('taskManager.section4.subtitle')"
       :steps="taskManagerWork"
-      :image="image3"
-      image-alt="Task Manager obrázek"
+      :screens="['services', 'dining', 'massage']"
     />
 
-    <Benefits
+    <Advantages
       :title="$t('taskManager.section5.title')"
-      :items="taskManagerBenefits"
-      :rows="2"
-      :columns="3"
+      subtitle=""
+      :features="taskManagerBenefits"
     />
   </main>
 </template>
@@ -65,11 +62,7 @@
 import GuestScreenArtwork from '@/components/GuestScreenArtwork.vue'
 import Advantages from '@/components/Advantages.vue'
 import Features from '@/components/Features.vue'
-import image1 from '@/assets/mockups/guest/showcase-six.png'
-import image2 from '@/assets/mockups/guest/dashboard.png'
-import image3 from '@/assets/mockups/guest/showcase-four.png'
 import HowItWorks from '@/components/HowItWorks.vue'
-import Benefits from '@/components/Benefits.vue'
 import Improvement from '@/components/Improvement.vue'
 
 export default {
@@ -79,15 +72,7 @@ export default {
     Advantages,
     Features,
     HowItWorks,
-    Benefits,
     Improvement,
-  },
-  data() {
-    return {
-      image1: image1,
-      image2: image2,
-      image3: image3,
-    }
   },
   computed: {
     taskManagerAdvantages() {
