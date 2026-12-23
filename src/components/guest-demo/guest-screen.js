@@ -618,10 +618,10 @@ export function mountGuestScreen(frame, onState) {
         dir = i ? -1 : 1,
         held = false,
         last = 0,
-        wait = window.performance.now() + 3500
+        wait = globalThis.performance.now() + 3500
       el.scrollLeft = pos
       const stop = () => {
-        wait = window.performance.now() + 5000
+        wait = globalThis.performance.now() + 5000
         pos = el.scrollLeft
       }
       el.onpointerdown = () => {
