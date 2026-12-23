@@ -480,6 +480,20 @@
       ]
     }
   },
+  "guestScreens": {
+    "home": "Domovská obrazovka",
+    "services": "Hotelové služby",
+    "nearby": "Okolí hotelu",
+    "stay": "Můj pobyt",
+    "room": "Detail pokoje",
+    "profile": "Profil hosta",
+    "cleaning": "Úklid pokoje",
+    "supplies": "Potřeby do pokoje",
+    "dining": "Jídlo na pokoj",
+    "wellness": "Wellness a spa",
+    "massage": "Rezervace masáže",
+    "settings": "Nastavení aplikace"
+  },
   "webApp": {
     "section1": {
       "title": "Webová aplikace pro hosty",
@@ -488,13 +502,7 @@
     },
     "preview": {
       "title": "Zážitek jako v nativní aplikaci",
-      "subtitle": "Moderní mobilní rozhraní, které hosté znají z aplikací – bez nutnosti cokoli instalovat. Vše běží přímo v prohlížeči na telefonu, tabletu i počítači.",
-      "screens": [
-        "Domovská obrazovka",
-        "Přehled služeb a tipů",
-        "Jídlo na pokoj",
-        "Detail pokoje"
-      ]
+      "subtitle": "Moderní mobilní rozhraní, které hosté znají z aplikací – bez nutnosti cokoli instalovat. Vše běží přímo v prohlížeči na telefonu, tabletu i počítači."
     },
     "section2": {
       "title": "Proč webová aplikace?",
@@ -781,26 +789,38 @@
       "button": "Domluvit ukázku"
     },
     "features": {
-      "title": "Vaše služby budou dostupné kdykoliv a kdekoliv pro vaše hosty.",
-      "desc": "Objevte klíčové funkce a hlavní výhody, díky kterým je Otel Apps nepostradatelným partnerem pro hotely, bez kterého se moderní hotelový provoz neobejde.",
+      "title": "Hotelové služby v jedné aplikaci",
+      "desc": "Vyberte funkci a podívejte se na příklad z hotelu.",
+      "stay": "Pobyt a okolí",
+      "orders": "Objednávky a rezervace",
+      "operations": "Provoz hotelu",
       "hotelDirectoryTitle": "Informace o hotelu",
-      "hotelDirectoryDesc": "Poskytněte hostům kompletní přehled o vašem hotelu, vybavení a dostupných službách.",
-      "spaBookingTitle": "Wellness a procedury",
-      "spaBookingDesc": "Jednoduchý způsob, jak si objednat relaxaci. Hosté si své procedury zarezervují snadno a bez čekání.",
+      "hotelDirectoryDesc": "Otevírací doba, vybavení a služby hotelu.",
+      "hotelDirectoryExample": "Host si cestou na snídani ověří, do kolika se podává a kde najde restauraci.",
+      "digitalStayTitle": "Digitální recepce",
+      "digitalStayDesc": "Check-in, check-out, klíč i chat v mobilu.",
+      "digitalStayExample": "Host se v chatu zeptá virtuální recepční, jestli může pokoj opustit o hodinu později.",
+      "tripPlannerTitle": "Plánování výletů",
+      "tripPlannerDesc": "Tipy v okolí, mapa a vlastní plán dne.",
+      "tripPlannerExample": "Host si vybere park a muzeum, seřadí zastávky a uloží si plán na zítřek.",
       "mobileOrderingTitle": "Mobilní objednávky",
-      "mobileOrderingDesc": "Dejte hostům možnost objednat si jídlo, nápoje a další produkty odkudkoliv, přímo z jejich chytrého telefonu.",
-      "taskManagerTitle": "Task management",
-      "taskManagerDesc": "Efektivně řiďte a sledujte požadavky hostů. Zajistěte bleskový servis a mějte dokonalý přehled o každém úkolu.",
-      "restaurantReservationsTitle": "Rezervace stolů",
-      "restaurantReservationsDesc": "Umožněte hostům zarezervovat si stůl v hotelové restauraci či baru snadno, rychle a bez nutnosti kamkoliv volat.",
-      "cabanaBookingsTitle": "Trip planner",
-      "cabanaBookingsDesc": "Poskytněte hostům nástroj k plánování jejich pobytu s tipy na výlety a místa v hotelovém okolí.",
-      "instantFeedbackTitle": "Okamžitá zpětná vazba",
-      "instantFeedbackDesc": "Mějte neustálý přehled o spokojenosti svých hostů. Díky okamžitým podnětům můžete ihned reagovat a neustále zvyšovat úroveň svých služeb.",
-      "analyticsInsightsTitle": "Analytika a statistiky",
-      "analyticsInsightsDesc": "Dělejte správná rozhodnutí podložená reálnými daty. Díky pokročilé analytice detailně porozumíte chování a preferencím svých hostů.",
-      "andManyMoreTitle": "A mnohem více",
-      "andManyMoreDesc": "Rezervace služeb, Nástroje pro zvýšení tržeb, Live chat + AI virtuální recepční, Online check-in + check-out, Virtuální pokojová karta, a další..."
+      "mobileOrderingDesc": "Jídlo a nápoje na pokoj i ke stolu.",
+      "mobileOrderingExample": "Host si k večeři přidá dvě limonády a do poznámky napíše, že si přeje doručení bez zazvonění.",
+      "restaurantReservationsTitle": "Rezervace stolu",
+      "restaurantReservationsDesc": "Čas a počet míst v restauraci nebo baru.",
+      "restaurantReservationsExample": "Rodina si během výletu zamluví na večer stůl pro čtyři.",
+      "spaBookingTitle": "Wellness a procedury",
+      "spaBookingDesc": "Přehled procedur a rezervace termínu.",
+      "spaBookingExample": "Host si vybere klasickou masáž na 50 minut a zarezervuje si ji po obědě.",
+      "taskManagerTitle": "Požadavky hostů",
+      "taskManagerDesc": "Rozdělení úkolů a sledování jejich stavu.",
+      "taskManagerExample": "Host požádá o dva ručníky. Pokojská je donese a označí úkol jako hotový.",
+      "instantFeedbackTitle": "Zpětná vazba",
+      "instantFeedbackDesc": "Podněty od hostů už během pobytu.",
+      "instantFeedbackExample": "Host upozorní na hluk z chodby. Recepce může situaci řešit ještě ten večer.",
+      "analyticsInsightsTitle": "Statistiky služeb",
+      "analyticsInsightsDesc": "Přehled poptávky a tržeb podle služeb.",
+      "analyticsInsightsExample": "Vedoucí porovná zájem o masáže a saunu a podle toho upraví nabídku wellness."
     },
     "accessMethods": {
       "title": "Moderní a srozumitelný přístup pro každého hosta",
@@ -1041,34 +1061,42 @@
       "desc": "Komplexní sada nástrojů pro efektivní správu vašeho hotelu. Získejte systém, který se postará o každodenní operativu, a věnujte svůj drahocenný čas tomu, co udělá váš hotel skutečně výjimečným, osobní péčí o vaše hosty.",
       "f1": {
         "title": "Cloudový přístup:",
+        "summary": "Správa hotelu odkudkoli.",
         "desc": "Řiďte svůj hotel odkudkoli a kdykoli. S cloudovým řešením máte veškerá data a kontrolu nad provozem neustále ve svých rukou."
       },
       "f2": {
         "title": "Přímé rezervace:",
+        "summary": "Více přímých rezervací a prodej doplňků.",
         "desc": "Získejte více objednávek napřímo a zvyšte své zisky díky integrovanému prodeji doplňkových služeb hned při rezervaci."
       },
       "f3": {
         "title": "Inteligentní správa rezervací:",
+        "summary": "Rezervace a obsazenost na jednom místě.",
         "desc": "Přehledná časová osa, snadné přiřazování pokojů a okamžitý náhled na celkovou obsazenost. Vše intuitivně na jednom místě."
       },
       "f4": {
         "title": "Samoobslužná řešení:",
+        "summary": "Mobilní check-in a samoobslužné kiosky.",
         "desc": "Nabídněte hostům komfort v podobě mobilního check-inu a samoobslužných kiosků. Rychlé odbavení bez front a zbytečného čekání."
       },
       "f5": {
         "title": "Chytré řízení cen a prodejů:",
+        "summary": "Ceny reagující na poptávku.",
         "desc": "Flexibilní správa cen a automatická reakce na poptávku."
       },
       "f6": {
         "title": "Integrované a bezpečné platby:",
+        "summary": "Jednoduché a bezpečné platby.",
         "desc": "Jednoduché a bezpečné transakce."
       },
       "f7": {
         "title": "Efektivní správa úklidů:",
+        "summary": "Přehled pokojů a plánování úklidu.",
         "desc": "Okamžitý přehled o stavu pokojů v reálném čase a automatické plánování prioritních úklidů."
       },
       "f8": {
         "title": "Reporty & analytika:",
+        "summary": "Rozhodování na základě dat.",
         "desc": "Dělejte rozhodnutí podložená skutečnými daty."
       }
     },
@@ -1090,6 +1118,7 @@
     }
   },
   "common": {
+    "backToTop": "Zpět nahoru",
     "exploreMore": {
       "title": "Objevte další možnosti s Otel Apps",
       "cards": {

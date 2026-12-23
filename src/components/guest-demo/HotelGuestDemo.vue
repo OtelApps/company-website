@@ -1,7 +1,9 @@
 <script setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 import i18n from '@/i18n'
+import { sectionRange } from '@/views/sectionScroll'
 import phoneTemplate from './guest-screen.html?raw'
+import { mountGuestScreen } from './guest-screen'
 import extendedFont from './demo-dm-ext.woff2?inline'
 import latinFont from './demo-dm.woff2?inline'
 import iconFont from './demo-icons.woff2?inline'
@@ -22,9 +24,10 @@ const phoneDocument = phoneTemplate
   .replace('__DEMO_FONT__', latinFont)
   .replace('__DEMO_ICON_FONT__', iconFont)
 
-const phone = ref(null)
 const stage = ref(null)
-const ready = ref(false)
+const columns = ref(null)
+let layoutObserver
+const startScene = ref(null)
 const active = ref('')
 const panel = ref('')
 const enlarged = ref(false)
@@ -36,12 +39,24 @@ const hint = computed(() => {
   return 'homepage.guestDemo.disclaimer'
 })
 
+function availablePhoneHeight() {
+  const header = document.querySelector('header').offsetHeight
+  const style = getComputedStyle(columns.value)
+  const content =
+    columns.value.getBoundingClientRect().height -
+    parseFloat(style.paddingTop) -
+    parseFloat(style.paddingBottom)
+  const controls = content - stage.value.getBoundingClientRect().height
+  // Match the 12px clearance at each end of a section scroll stop.
+  return Math.max(210, Math.floor(window.innerHeight - header - controls - 24))
+}
+
 function resizePhone() {
   const width = document.documentElement.clientWidth
   const height = window.innerHeight
   const compact = matchMedia('(max-width: 729px)').matches
   const normal = compact
-    ? Math.min(width * 0.84, 350, Math.max(250, ((height - 242) * 412) / 866))
+    ? Math.min(width * 0.84, 350, (availablePhoneHeight() * 412) / 866)
     : Math.min(
         width * 0.368,
         405,
@@ -51,18 +66,16 @@ function resizePhone() {
   size.value = (enlarged.value ? larger : normal) / 412
 }
 
-function receiveState(event) {
-  if (event.origin !== 'null' || event.source !== phone.value?.contentWindow) return
-  const { type, scene, panel: currentPanel } = event.data ?? {}
-  if (type === 'otelapps-demo:ready') ready.value = true
-  if (type === 'otelapps-demo:state') {
+function initPhone(frame) {
+  if (frame.contentDocument?.URL !== 'about:srcdoc') return
+  startScene.value = mountGuestScreen(frame, (scene, currentPanel) => {
     active.value = choices.some(([id]) => id === scene) ? scene : ''
     panel.value = guidedPanels.includes(currentPanel) ? currentPanel : ''
-  }
+  })
 }
 
 function choose(scene) {
-  phone.value.contentWindow.postMessage({ type: 'otelapps-demo:choose', scene }, '*')
+  startScene.value(scene)
   showPhone()
 }
 
@@ -71,6 +84,11 @@ function showPhone(resizing = false) {
   const headerBottom = document.querySelector('header')?.getBoundingClientRect().bottom ?? 0
   const visibleTop = Math.max(0, headerBottom)
   if (resizing || box.bottom > innerHeight || box.top < visibleTop) {
+    if (!enlarged.value && matchMedia('(max-width: 729px)').matches) {
+      const { down } = sectionRange(columns.value.parentElement)
+      window.scrollTo({ top: down, behavior: 'instant' })
+      return
+    }
     stage.value.scrollIntoView({
       block: box.height > innerHeight - visibleTop - 20 ? 'start' : 'center',
       behavior: 'instant',
@@ -79,7 +97,7 @@ function showPhone(resizing = false) {
 }
 
 function reset() {
-  ready.value = false
+  startScene.value = null
   panel.value = ''
   active.value = ''
   version.value++
@@ -94,12 +112,13 @@ async function toggleSize() {
 
 onMounted(() => {
   resizePhone()
+  layoutObserver = new ResizeObserver(resizePhone)
+  layoutObserver.observe(columns.value)
   window.addEventListener('resize', resizePhone)
-  window.addEventListener('message', receiveState)
 })
 onBeforeUnmount(() => {
+  layoutObserver.disconnect()
   window.removeEventListener('resize', resizePhone)
-  window.removeEventListener('message', receiveState)
 })
 </script>
 
@@ -110,8 +129,7 @@ onBeforeUnmount(() => {
     aria-labelledby="experience-title"
     :style="{ '--scene': size }"
   >
-    <div class="ambient" aria-hidden="true"></div>
-    <div class="columns">
+    <div ref="columns" class="columns">
       <div class="intro">
         <h2 id="experience-title">
           {{ $t('homepage.guestDemo.title') }}
@@ -125,7 +143,7 @@ onBeforeUnmount(() => {
             v-for="[id, icon] in choices"
             :key="id"
             type="button"
-            :disabled="!ready"
+            :disabled="!startScene"
             class="choice"
             :data-scene="id"
             :aria-pressed="active === id"
@@ -145,27 +163,21 @@ onBeforeUnmount(() => {
         </p>
       </div>
       <div class="stage">
-        <div class="halo" aria-hidden="true">
-          <div class="orbital"></div>
-          <div class="gem a"></div>
-          <div class="gem b"></div>
-          <div class="gem c"></div>
-        </div>
         <div ref="stage" class="phone-space">
           <div class="phone">
             <b aria-hidden="true"></b>
             <iframe
               :key="version"
-              ref="phone"
               :title="$t('homepage.guestDemo.phone')"
               :srcdoc="phoneDocument"
               loading="lazy"
-              sandbox="allow-scripts allow-forms"
+              sandbox="allow-same-origin allow-forms"
+              @load="initPhone($event.target)"
             />
           </div>
         </div>
         <div class="tools">
-          <button class="reset" type="button" :disabled="!ready" @click="reset">
+          <button class="reset" type="button" :disabled="!startScene" @click="reset">
             <i aria-hidden="true">&#62744;</i> {{ $t('homepage.guestDemo.reset') }}
           </button>
           <button class="expand" type="button" @click="toggleSize">
@@ -180,9 +192,9 @@ onBeforeUnmount(() => {
 
 <style scoped>
 .demo {
-  --ink: #1b1832;
-  --violet: #673cc6;
-  --muted: #59576c;
+  --ink: #383e42;
+  --accent: #994e00;
+  --muted: #565c60;
   --w: 1150px;
   position: relative;
   isolation: isolate;
@@ -192,6 +204,9 @@ onBeforeUnmount(() => {
   line-height: 1.3;
   font-family: 'DM Sans', system-ui, sans-serif;
   color: var(--ink);
+  background:
+    radial-gradient(ellipse 37% 66% at 73% 50%, #ffe1a8, transparent),
+    linear-gradient(105deg, #fff 25%, #fff8ed 72%, #f8f6f2);
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
 }
@@ -217,7 +232,7 @@ button {
 }
 button:focus-visible,
 iframe:focus-visible {
-  outline: 3px solid #8055e4;
+  outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
 button:disabled {
@@ -248,11 +263,8 @@ h2 {
   line-height: 1.04;
 }
 h2 span {
-  color: var(--violet);
+  color: var(--accent);
   display: block;
-  background: linear-gradient(102deg, #5431ae, #8052d7 70%, #9460cf);
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
 }
 .lead {
   color: var(--muted);
@@ -270,8 +282,6 @@ h2 span {
   gap: 9px;
 }
 .choice {
-  --tone: #6b3dc6;
-  --tile: #eee7ff;
   display: flex;
   text-align: left;
   width: 100%;
@@ -279,11 +289,9 @@ h2 span {
   border-radius: 18px;
   padding: 11px 19px 11px 12px;
   min-height: 66px;
-  background: #ffffffde;
-  border: 1px solid #e7e5ef;
-  box-shadow:
-    0 3px 8px #34216004,
-    0 1px 2px #34216006;
+  background: #fff;
+  border: 1px solid #e7e1d8;
+  box-shadow: 0 4px 12px #542e060d;
   transition:
     border-color 0.25s,
     transform 0.25s,
@@ -295,8 +303,8 @@ h2 span {
   width: 43px;
   display: grid;
   place-items: center;
-  background: var(--tile);
-  color: var(--tone);
+  background: #ffedce;
+  color: #633b0d;
   border-radius: 13px;
   flex: none;
   font-size: 23px;
@@ -311,50 +319,46 @@ h2 span {
   display: none;
 }
 .choice .arrow {
-  color: #7e798f;
+  color: var(--muted);
   font-size: 20px;
   transition: transform 0.25s;
 }
-.choice[data-scene='order'] {
-  --tile: #fff0dd;
-  --tone: #bc600e;
+.choice[data-scene='chat'] .glyph,
+.choice[data-scene='clean'] .glyph {
+  background: #ffe2aa;
+  color: var(--ink);
 }
-.choice[data-scene='massage'] {
-  --tile: #fce7f1;
-  --tone: #b24177;
-}
-.choice[data-scene='clean'] {
-  --tile: #e0f5ef;
-  --tone: #147e69;
-}
-.choice[data-scene='trip'] {
-  --tile: #e5efff;
-  --tone: #3266b7;
+.choice[data-scene='trip'] .glyph {
+  background: #edeef0;
+  color: var(--ink);
 }
 .choice[aria-pressed='true'] {
-  background: #f7f3ff;
-  border-color: #9e7af1;
-  color: #4f2baa;
-  box-shadow: 0 6px 17px #5e38c412;
+  background: #fff5df;
+  border-color: #ffa500;
+  box-shadow: 0 6px 17px #a4550012;
+}
+.choice[aria-pressed='true'] .glyph {
+  background: #ffa500;
+  color: var(--ink);
 }
 .choice[aria-pressed='true'] .arrow {
   transform: translateX(3px);
-  color: var(--violet);
+  color: var(--accent);
 }
 @media (hover: hover) {
   .choice:hover {
-    border-color: #b9a3e9;
-    box-shadow: 0 6px 17px #5e38c40d;
+    border-color: #e79921;
+    box-shadow: 0 6px 17px #a4550012;
     transform: translateX(4px);
   }
   .choice:hover .arrow {
     transform: translateX(4px);
-    color: var(--violet);
+    color: var(--accent);
   }
 }
 .hint {
   font-size: 14px;
-  color: #656175;
+  color: var(--muted);
   line-height: 1.45;
   max-width: 445px;
   margin-top: 19px;
@@ -366,7 +370,7 @@ h2 span {
 .hint i {
   font-size: 18px;
   margin-top: 1px;
-  color: var(--violet);
+  color: var(--accent);
 }
 .demo-language {
   color: var(--muted);
@@ -379,83 +383,6 @@ h2 span {
   position: relative;
   min-width: 0;
   isolation: isolate;
-}
-.ambient {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  z-index: -2;
-  background:
-    radial-gradient(ellipse 36% 65% at 78% 50%, #ddd4ff9c, transparent 100%),
-    radial-gradient(ellipse 45% 40% at 97% 100%, #fff0e3aa, transparent 92%),
-    linear-gradient(105deg, #fff 29%, #fcfbff 68%, #f9f7ff);
-}
-.halo {
-  width: clamp(630px, 62vw, 970px);
-  aspect-ratio: 1;
-  position: absolute;
-  z-index: -1;
-  pointer-events: none;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  border-radius: 50%;
-  background:
-    radial-gradient(closest-side at 39% 57%, #bbaaffaa, #cbbeff3d 73%, transparent),
-    radial-gradient(closest-side at 70% 65%, #ffbe9d8c, transparent),
-    radial-gradient(closest-side at 60% 35%, #c3ddffaf, transparent);
-}
-.halo::before,
-.halo::after,
-.orbital {
-  content: '';
-  position: absolute;
-  border-radius: 50%;
-  inset: 10%;
-  border: 1px solid #fff9;
-  box-shadow: 0 1px 2px #6742a906;
-}
-.halo::after {
-  inset: 18%;
-  background: linear-gradient(133deg, #ffffff38, #ffffff02);
-}
-.orbital {
-  inset: 2%;
-  border-color: #9474db1c;
-}
-.gem {
-  position: absolute;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  box-shadow:
-    inset 0 0 0 1px #ffffff9c,
-    inset -4px -7px 12px #5235d130,
-    0 10px 25px #61329920;
-  background:
-    radial-gradient(circle at 28% 24%, white 2%, #fff8 11%, transparent 32%),
-    linear-gradient(147deg, #e0d4ff 15%, #a78ceb 53%, #dab6fb 78%, #f7ecff);
-}
-.gem.a {
-  width: 6.4%;
-  top: 23%;
-  right: 14%;
-}
-.gem.b {
-  width: 4.3%;
-  bottom: 24%;
-  left: 13%;
-  background:
-    radial-gradient(circle at 28% 24%, white 2%, #fff8 11%, transparent 32%),
-    linear-gradient(140deg, #fff0d1 5%, #f9ae62 59%, #fddeae);
-  box-shadow:
-    inset 0 0 0 1px #fff9,
-    0 10px 24px #e7904a36;
-}
-.gem.c {
-  width: 1.9%;
-  bottom: 13%;
-  right: 23%;
-  background: linear-gradient(145deg, #ffffff, #cbb6ff);
 }
 .phone-space {
   width: calc(412px * var(--scene));
@@ -484,8 +411,8 @@ h2 span {
   box-shadow:
     inset 0 0 1px 1.5px #1c1c25,
     0 0 0 0.8px #211f2d,
-    0 42px 70px -31px #32205270,
-    0 11px 24px -12px #14102770;
+    0 42px 70px -31px #45270652,
+    0 11px 24px -12px #271b0f66;
 }
 .phone::before {
   content: '';
@@ -532,7 +459,7 @@ iframe {
   width: 390px;
   height: 844px;
   border: 0;
-  background: #f5f0ff;
+  background: #fff8ed;
   border-radius: 54px;
   overflow: hidden;
 }
@@ -608,9 +535,6 @@ iframe {
     font-size: 13px;
     margin-top: 13px;
   }
-  .halo {
-    width: 65vw;
-  }
 }
 @media (max-width: 729px) {
   .columns {
@@ -628,7 +552,7 @@ iframe {
     width: 100%;
   }
   h2 {
-    font-size: clamp(30px, 7vw, 43px);
+    font-size: clamp(25px, 6.5vw, 36px);
     line-height: 1.08;
     padding: 0 10px;
   }
@@ -636,7 +560,7 @@ iframe {
     display: inline;
   }
   .lead {
-    margin: 10px auto 0;
+    margin: 6px auto 0;
     padding: 0 18px;
     font-size: 15px;
     line-height: 1.4;
@@ -646,7 +570,7 @@ iframe {
     justify-content: space-evenly;
     align-items: stretch;
     gap: 2px;
-    margin: 11px auto 0;
+    margin: 7px auto 0;
     padding: 0 5px;
   }
   .choice {
@@ -677,7 +601,7 @@ iframe {
   .hint:not(.active) {
     font-size: 12px;
     padding-inline: 12px;
-    margin: 8px auto 0;
+    margin: 5px auto 0;
     min-height: 0;
     justify-content: center;
   }
@@ -710,25 +634,40 @@ iframe {
   .stage {
     padding: 2px 0;
   }
-  .halo {
-    width: min(128vw, 740px);
-  }
-  .ambient {
+  .demo {
     background:
-      radial-gradient(ellipse 88% 57% at 53% 68%, #ded3ff 0%, transparent 97%),
-      linear-gradient(140deg, #fff 30%, #ffefe7 100%);
+      radial-gradient(ellipse 82% 52% at 50% 68%, #ffe1a8, transparent),
+      linear-gradient(#fff 25%, #fff8ed 70%, #f8f6f2);
   }
 }
 @media (max-width: 450px) {
-  h2 span {
-    display: block;
-  }
   .lead {
     font-size: 14px;
-    max-width: 350px;
   }
   .columns {
     padding-top: 36px;
+  }
+}
+@media (max-width: 729px) and (max-height: 740px) {
+  h2 {
+    font-size: 22px;
+  }
+  .lead,
+  .hint.active {
+    font-size: 13px;
+  }
+  .choice .glyph {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+  }
+  .columns {
+    gap: 5px;
+  }
+}
+@media (max-width: 729px) and (max-height: 640px) {
+  .lead {
+    display: none;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -737,12 +676,6 @@ iframe {
   }
   .intro {
     animation: arrive 0.5s ease-out both;
-  }
-  .gem.a {
-    animation: float 8s ease-in-out infinite alternate;
-  }
-  .gem.b {
-    animation: float 6s ease-in-out infinite alternate-reverse;
   }
 }
 @keyframes arrive {
@@ -755,12 +688,6 @@ iframe {
     translate: 0 0;
   }
 }
-@keyframes float {
-  to {
-    translate: 0 -11px;
-  }
-}
-
 .tools {
   display: flex;
   justify-content: center;
@@ -776,10 +703,10 @@ iframe {
   gap: 7px;
   font-size: 14px;
   font-weight: 650;
-  color: #4f4867;
+  color: var(--ink);
 }
 .tools button:hover {
-  color: var(--violet);
+  color: var(--accent);
 }
 .tools i {
   font-size: 18px;
@@ -797,6 +724,12 @@ iframe {
   }
   .tools button {
     font-size: 13px;
+  }
+}
+@media (max-width: 430px) {
+  .tools {
+    justify-self: stretch;
+    padding-inline: 8px 68px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

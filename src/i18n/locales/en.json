@@ -480,6 +480,20 @@
       ]
     }
   },
+  "guestScreens": {
+    "home": "Home screen",
+    "services": "Hotel services",
+    "nearby": "Nearby places",
+    "stay": "My stay",
+    "room": "Room details",
+    "profile": "Guest profile",
+    "cleaning": "Housekeeping",
+    "supplies": "Room supplies",
+    "dining": "In-room dining",
+    "wellness": "Wellness and spa",
+    "massage": "Massage booking",
+    "settings": "App settings"
+  },
   "webApp": {
     "section1": {
       "title": "Web app for guests",
@@ -488,13 +502,7 @@
     },
     "preview": {
       "title": "An experience like a native app",
-      "subtitle": "A modern mobile interface guests know from apps – with nothing to install. Everything runs right in the browser on phone, tablet and desktop.",
-      "screens": [
-        "Home screen",
-        "Services and tips",
-        "In-room dining",
-        "Room detail"
-      ]
+      "subtitle": "A modern mobile interface guests know from apps – with nothing to install. Everything runs right in the browser on phone, tablet and desktop."
     },
     "section2": {
       "title": "Why a web app?",
@@ -772,26 +780,38 @@
       "button": "Book a demo"
     },
     "features": {
-      "title": "Your services will be available to your guests anytime, anywhere.",
-      "desc": "Discover the key features and main advantages that make Otel Apps an indispensable partner for hotels, without which modern hotel operations are indispensable.",
+      "title": "Hotel services in one app",
+      "desc": "Choose a feature to see how it works in a hotel.",
+      "stay": "Stay and surroundings",
+      "orders": "Orders and bookings",
+      "operations": "Hotel operations",
       "hotelDirectoryTitle": "Hotel information",
-      "hotelDirectoryDesc": "Give guests a complete overview of your hotel, its facilities and available services.",
-      "spaBookingTitle": "Wellness and treatments",
-      "spaBookingDesc": "The easy way to order relaxation. Guests can book their treatments easily and without waiting.",
+      "hotelDirectoryDesc": "Opening hours, facilities and services in one place.",
+      "hotelDirectoryExample": "On the way to breakfast, a guest checks when service ends and where to find the restaurant.",
+      "digitalStayTitle": "Digital front desk",
+      "digitalStayDesc": "Online check-in and checkout, room key and chat.",
+      "digitalStayExample": "A guest asks the virtual concierge in the chat if they can check out an hour later.",
+      "tripPlannerTitle": "Trip planner",
+      "tripPlannerDesc": "Local tips, a map and a personal itinerary.",
+      "tripPlannerExample": "A guest picks a park and a museum, orders the stops and saves the plan for tomorrow.",
       "mobileOrderingTitle": "Mobile ordering",
-      "mobileOrderingDesc": "Give guests the ability to order food, drinks and other products from anywhere, directly from their smartphone.",
-      "taskManagerTitle": "Task management",
-      "taskManagerDesc": "Effectively manage and track guest requests. Ensure lightning-fast service and have a perfect overview of each task.",
+      "mobileOrderingDesc": "Food and drinks delivered to the room or table.",
+      "mobileOrderingExample": "A guest adds two lemonades to dinner and asks for delivery without ringing the doorbell.",
       "restaurantReservationsTitle": "Table reservations",
-      "restaurantReservationsDesc": "Allow guests to book a table in the hotel restaurant or bar easily, quickly and without having to call anywhere.",
-      "cabanaBookingsTitle": "Trip planner",
-      "cabanaBookingsDesc": "Give guests a tool to plan their stay with tips for trips and places in the hotel's vicinity.",
-      "instantFeedbackTitle": "Instant feedback",
-      "instantFeedbackDesc": "Keep a constant overview of the satisfaction of your guests guests. With instant insights, you can react immediately and continuously improve your service level.",
-      "analyticsInsightsTitle": "Analytics and Insights",
-      "analyticsInsightsDesc": "Make the right decisions based on real data. With advanced analytics, you will understand your guests' behavior and preferences in detail.",
-      "andManyMoreTitle": "And much more",
-      "andManyMoreDesc": "Service reservations, Revenue tools, Live chat + AI virtual receptionist, Online check-in + check-out, Virtual room card, and more..."
+      "restaurantReservationsDesc": "A time and party size for the restaurant or bar.",
+      "restaurantReservationsExample": "A family out sightseeing books a table for four for that evening.",
+      "spaBookingTitle": "Wellness and spa",
+      "spaBookingDesc": "Treatment options and appointment booking.",
+      "spaBookingExample": "A guest selects a 50-minute classic massage and books a slot after lunch.",
+      "taskManagerTitle": "Guest requests",
+      "taskManagerDesc": "Assign tasks and track their progress.",
+      "taskManagerExample": "A guest requests two towels. Housekeeping delivers them and marks the task as complete.",
+      "instantFeedbackTitle": "Guest feedback",
+      "instantFeedbackDesc": "Hear from guests during their stay.",
+      "instantFeedbackExample": "A guest reports noise in the hallway. The front desk can act that same evening.",
+      "analyticsInsightsTitle": "Service analytics",
+      "analyticsInsightsDesc": "Track demand and revenue by service.",
+      "analyticsInsightsExample": "The manager compares demand for massages and sauna visits to adjust the spa offer."
     },
     "accessMethods": {
       "title": "Modern and understandable access for every guest",
@@ -1032,34 +1052,42 @@
       "desc": "A comprehensive set of tools for efficient management of your hotel. Get a system that takes care of the daily operations and dedicate your valuable time to what makes your hotel truly exceptional, personal care for your guests.",
       "f1": {
         "title": "Cloud access:",
+        "summary": "Manage your hotel from anywhere.",
         "desc": "Manage your hotel from anywhere, anytime. With a cloud solution, you have all the data and control over the operation at all times in your hands."
       },
       "f2": {
         "title": "Direct bookings:",
+        "summary": "More direct bookings and add-on sales.",
         "desc": "Get more orders directly and increase your profits with integrated upselling of additional services right at the time of booking."
       },
       "f3": {
         "title": "Smart Reservation Management:",
+        "summary": "Bookings and occupancy in one place.",
         "desc": "Clear timeline, easy room assignment and instant overview of total occupancy. All intuitively in one place."
       },
       "f4": {
         "title": "Self-service solutions:",
+        "summary": "Mobile check-in and self-service kiosks.",
         "desc": "Offer guests convenience with mobile check-in and self-service kiosks. Fast check-in without queues and unnecessary waiting."
       },
       "f5": {
         "title": "Smart price and sales management:",
+        "summary": "Prices that respond to demand.",
         "desc": "Flexible price management and automatic response to demand."
       },
       "f6": {
         "title": "Integrated and secure payments:",
+        "summary": "Simple and secure payments.",
         "desc": "Simple and secure transactions."
       },
       "f7": {
         "title": "Effective cleaning management:",
+        "summary": "Room status and cleaning schedules.",
         "desc": "Instant real-time room status and automatic priority cleaning scheduling."
       },
       "f8": {
         "title": "Reports & analytics:",
+        "summary": "Decisions informed by data.",
         "desc": "Make decisions based on real data."
       }
     },
@@ -1081,6 +1109,7 @@
     }
   },
   "common": {
+    "backToTop": "Back to top",
     "exploreMore": {
       "title": "Discover more options with Otel Apps",
       "cards": {

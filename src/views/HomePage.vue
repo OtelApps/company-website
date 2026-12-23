@@ -1,5 +1,6 @@
 <script setup>
 import { defineAsyncComponent, onBeforeUnmount, onMounted, ref } from 'vue'
+import GuestPhone from '@/components/GuestPhone.vue'
 
 const HotelGuestDemo = defineAsyncComponent(() =>
   import('@/components/guest-demo/HotelGuestDemo.vue'),
@@ -61,15 +62,9 @@ onBeforeUnmount(() => stopMotion?.())
 
         <div class="phone-stage pointer-events-none relative aspect-square mx-auto">
           <div class="phone-stack absolute inset-0 z-10">
-            <div class="side-screen left-[9%]" aria-hidden="true"></div>
-            <div class="side-screen right-[9%] bg-right" aria-hidden="true"></div>
-            <img
-              src="../assets/mockups/guest/dashboard.png"
-              class="guest-phone"
-              width="530"
-              height="1024"
-              alt="OtelApps"
-            />
+            <GuestPhone screen="services" class="side-screen left-[8%]" />
+            <GuestPhone screen="nearby" class="side-screen right-[8%]" />
+            <GuestPhone screen="home" class="guest-phone" />
           </div>
         </div>
       </div>
@@ -90,7 +85,7 @@ onBeforeUnmount(() => stopMotion?.())
       </div>
       <div class="relative w-full max-w-2xl mx-auto aspect-[4/3]" aria-hidden="true">
         <div class="phone-dock absolute w-[62%] -left-[14%] top-[8%] aspect-square">
-          <img src="../assets/mockups/guest/dashboard.png" class="guest-phone" alt="" />
+          <GuestPhone screen="dining" class="guest-phone" />
         </div>
         <img
           src="../assets/home/analytics.png"
@@ -191,16 +186,9 @@ onBeforeUnmount(() => stopMotion?.())
         </div>
 
         <div class="staff-fan relative aspect-[1024/752] mt-8 lg:mt-0" aria-hidden="true">
-          <!-- Menu, requests, rooms and cleaning from the six-screen gallery. -->
-          <div
-            v-for="n in [5, 2, 4, 6]"
-            :key="n"
-            class="gallery-screen absolute"
-            :style="{ backgroundPositionX: (n - 1) * 20 + '%' }"
-          ></div>
-          <div class="staff-center absolute w-[35.5%] left-[32.25%] top-[3.5%] aspect-[530/1024]">
-            <img src="../assets/mockups/guest/dashboard.png" class="relative z-10 w-full" alt="" />
-          </div>
+          <GuestPhone screen="supplies" class="gallery-screen left-[14%]" />
+          <GuestPhone screen="massage" class="gallery-screen right-[14%]" />
+          <GuestPhone screen="cleaning" class="staff-center absolute left-[34%] top-[4%] w-[32%]" />
         </div>
       </div>
     </section>
@@ -208,19 +196,8 @@ onBeforeUnmount(() => stopMotion?.())
     <section class="py-16 sm:py-20 lg:py-24">
       <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
         <div class="feedback-pair relative aspect-[1024/921] order-2 lg:order-1" aria-hidden="true">
-          <div class="feedback-menu w-1/2 overflow-hidden">
-            <img
-              src="../assets/mockups/guest/menu-home.png"
-              loading="lazy"
-              class="w-[200%] max-w-none"
-              alt=""
-            />
-          </div>
-          <img
-            src="../assets/mockups/guest/dashboard.png"
-            class="feedback-phone absolute w-[47.5%] top-[-0.8%] left-[46%]"
-            alt=""
-          />
+          <GuestPhone screen="profile" class="feedback-menu absolute w-[40%] top-[5%] left-[7%]" />
+          <GuestPhone screen="stay" class="feedback-phone absolute w-[40%] top-[5%] right-[7%]" />
         </div>
 
         <!-- Right: Text -->
@@ -277,13 +254,13 @@ onBeforeUnmount(() => stopMotion?.())
         </div>
 
         <!-- Right: Image -->
-        <div class="screen-gallery flex mt-8 lg:mt-0" aria-hidden="true">
-          <div
-            v-for="n in 6"
-            :key="n"
-            class="gallery-screen w-1/6"
-            :style="{ backgroundPositionX: (n - 1) * 20 + '%' }"
-          ></div>
+        <div class="screen-gallery flex gap-[5%] px-[3%] mt-8 lg:mt-0" aria-hidden="true">
+          <GuestPhone
+            v-for="screen in ['room', 'wellness', 'settings']"
+            :key="screen"
+            :screen="screen"
+            class="flex-1"
+          />
         </div>
       </div>
     </section>
@@ -416,6 +393,21 @@ onBeforeUnmount(() => stopMotion?.())
 </template>
 
 <style scoped>
+@media (prefers-reduced-motion: no-preference) {
+  main > section:not(:first-child) {
+    min-height: 100svh;
+    align-content: center;
+  }
+}
+
+@media (min-width: 64rem) and (prefers-reduced-motion: no-preference) {
+  main > section:first-child {
+    /* Reserve the header, main padding and gap before the dark section. */
+    min-height: calc(100svh - 6rem - 1px - 4rem - 6rem);
+    align-content: center;
+  }
+}
+
 h1 {
   font-size: clamp(1.5rem, 9.15cqw, 4.25rem);
 }
@@ -442,21 +434,15 @@ h1:lang(pl) {
 
 .guest-phone {
   position: absolute;
-  width: 56%;
-  left: 22%;
-  top: -4%;
-  filter: drop-shadow(0 1.25rem 1.5rem rgb(39 23 6 / 20%));
+  width: 46%;
+  left: 27%;
+  top: 3.75%;
 }
 
-/* The two outside phones occupy the first and last 356px of this 1024px sheet. */
 .side-screen {
   position: absolute;
-  top: 3%;
-  width: 42%;
-  aspect-ratio: 356 / 731;
-  background-image: url('../assets/mockups/guest/detail-key-activities.png');
-  background-size: auto 100%;
-  filter: drop-shadow(0 0.75rem 1rem rgb(39 23 6 / 14%));
+  top: 11%;
+  width: 38.5%;
 }
 
 .revenue::before {
@@ -468,43 +454,14 @@ h1:lang(pl) {
 }
 
 .gallery-screen {
-  aspect-ratio: 1024 / 2508;
-  background-image: url('../assets/mockups/guest/showcase-six.png');
-  background-size: 600% auto;
-}
-
-.staff-fan > .gallery-screen,
-.staff-center img,
-.feedback-pair > * {
-  filter: drop-shadow(0 0.75rem 1rem rgb(39 23 6 / 12%));
-}
-
-.staff-fan .gallery-screen {
-  width: 29%;
+  position: absolute;
+  width: 28%;
+  top: 14%;
   transform-origin: 50% 80%;
+  transform: rotate(-12deg);
 }
 
-.staff-fan > :nth-child(1) {
-  left: 15%;
-  top: 18%;
-  transform: rotate(-16deg);
-}
-
-.staff-fan > :nth-child(2) {
-  left: 26%;
-  top: 1%;
-  transform: rotate(-6deg);
-}
-
-.staff-fan > :nth-child(3) {
-  right: 26%;
-  top: 1%;
-  transform: rotate(6deg);
-}
-
-.staff-fan > :nth-child(4) {
-  right: 15%;
-  top: 9%;
-  transform: rotate(16deg);
+.gallery-screen + .gallery-screen {
+  transform: rotate(12deg);
 }
 </style>

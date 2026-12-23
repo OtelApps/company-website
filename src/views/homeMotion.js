@@ -1,5 +1,6 @@
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { sectionRange } from './sectionScroll'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -29,16 +30,15 @@ export function startHomeMotion(home) {
     const phone = feedback.querySelector('.feedback-phone')
     const gallery = home.querySelector('.screen-gallery')
     const observer = new ResizeObserver(() => ScrollTrigger.refresh())
+    const finishAt = (element) => () => sectionRange(element.closest('section')).bottom
 
-    gsap.set(dock, { visibility: 'hidden' })
     gsap
       .timeline({
         scrollTrigger: {
           trigger: stage,
           start: 'clamp(center 54%)',
-          endTrigger: dock,
-          end: () => 'top ' + Math.min(window.innerHeight * 0.23, 360),
-          scrub: 0.3,
+          end: () => sectionRange(dock.closest('section')).up,
+          scrub: true,
           invalidateOnRefresh: true,
         },
       })
@@ -89,12 +89,19 @@ export function startHomeMotion(home) {
         },
         0.48,
       )
+      .from(dock, { autoAlpha: 0, duration: 0.12 }, 1)
+      .to(stack, { autoAlpha: 0, duration: 0.12 }, 1)
 
-    const reveal = (trigger) => ({ trigger, start: 'top 90%', end: 'center 55%', scrub: 0.35 })
+    const reveal = (trigger) => ({
+      trigger,
+      start: 'top 95%',
+      end: finishAt(trigger),
+      scrub: true,
+    })
 
     gsap.from(fan.querySelectorAll('.gallery-screen'), {
-      xPercent: (i) => [70, 33, -33, -70][i],
-      yPercent: (i) => [-12, 0, 0, -6][i],
+      xPercent: (i) => (i ? -70 : 70),
+      yPercent: -10,
       rotation: 0,
       scale: 0.85,
       stagger: { each: 0.09, from: 'center' },
@@ -127,16 +134,14 @@ export function startHomeMotion(home) {
           scale: Math.min(0.62, (bottom - top - 32) / origin.height),
         }
       }
-      gsap.set(phone, { visibility: 'hidden' })
       // The gap shifts as the translated copy wraps. Cross it at the smallest scale.
       gsap
         .timeline({
           scrollTrigger: {
             trigger: center,
             start: 'center 43%',
-            endTrigger: phone,
-            end: 'center 52%',
-            scrub: 0.3,
+            end: finishAt(phone),
+            scrub: true,
             invalidateOnRefresh: true,
           },
         })
@@ -167,6 +172,8 @@ export function startHomeMotion(home) {
           },
           0.5,
         )
+        .from(phone, { autoAlpha: 0, duration: 0.12 }, 1)
+        .to(moving, { autoAlpha: 0, duration: 0.12 }, 1)
     } else {
       gsap.from(phone, {
         xPercent: -34,
@@ -178,7 +185,7 @@ export function startHomeMotion(home) {
     }
 
     gsap.from(gallery.children, {
-      xPercent: (i) => (2.5 - i) * 86,
+      xPercent: (i) => (1 - i) * 86,
       yPercent: (i) => (i % 2 ? -7 : 7),
       scale: 0.8,
       stagger: { each: 0.05, from: 'center' },

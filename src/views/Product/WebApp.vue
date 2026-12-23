@@ -19,12 +19,11 @@
             </router-link>
           </div>
 
-          <div class="flex items-center justify-center lg:justify-end min-w-0 overflow-hidden">
-            <img
+          <div class="flex items-center justify-center min-w-0">
+            <GuestPhone
               data-motion="device"
-              :src="image1"
-              :alt="$t('webApp.preview.screens.0')"
-              class="w-auto max-w-[min(100%,400px)] sm:max-w-[440px] max-h-[min(80vh,720px)] h-auto object-contain"
+              screen="stay"
+              class="w-[min(75%,36vh,21rem)]"
             />
           </div>
         </div>
@@ -43,22 +42,15 @@
           </p>
         </header>
 
-        <div data-motion="gallery" class="grid grid-cols-1 justify-items-center gap-y-10 sm:grid-cols-[auto_auto] sm:justify-center sm:justify-items-start sm:gap-x-[6cqw] sm:gap-y-16">
+        <div data-motion="gallery" class="grid grid-cols-2 lg:grid-cols-4 gap-x-[5%] gap-y-10 max-w-6xl mx-auto">
           <figure
-            v-for="screen in previewScreens"
-            :key="screen.label"
-            class="flex w-full min-w-0 flex-col items-center sm:w-auto"
+            v-for="screen in ['home', 'services', 'dining', 'room']"
+            :key="screen"
+            class="flex min-w-0 flex-col items-center"
           >
-            <svg
-              :viewBox="screen.viewBox"
-              role="img"
-              :aria-label="screen.label"
-              class="h-auto max-h-[min(70vh,32rem)] w-full sm:h-[min(36cqw,60vh,32rem)] sm:w-auto"
-            >
-              <image :href="screen.src" />
-            </svg>
-            <figcaption class="mt-4 flex w-0 min-w-full justify-center text-sm sm:text-base font-semibold text-gray-900 text-center">
-              {{ screen.label }}
+            <GuestPhone :screen="screen" class="w-full max-w-60" aria-hidden="true" />
+            <figcaption class="mt-5 text-sm sm:text-base font-semibold text-gray-900 text-center">
+              {{ $t(`guestScreens.${screen}`) }}
             </figcaption>
           </figure>
         </div>
@@ -73,8 +65,7 @@
     />
 
     <Features
-      :image-src="image2"
-      :image-alt="$t('webApp.section3.title')"
+      :screens="['cleaning', 'supplies', 'nearby']"
       :title="$t('webApp.section3.title')"
       :description="$t('webApp.section3.desc')"
       :features="webAppFeatures"
@@ -84,8 +75,7 @@
       :title="$t('webApp.section4.title')"
       :subtitle="$t('webApp.section4.subtitle')"
       :steps="webAppWork"
-      :image="image3"
-      :image-alt="$t('webApp.section4.title')"
+      :screens="['settings', 'wellness', 'massage']"
       background-color="bg-[#f4f4f4]"
     />
 
@@ -103,37 +93,18 @@ import Advantages from '@/components/Advantages.vue'
 import Features from '@/components/Features.vue'
 import HowItWorks from '@/components/HowItWorks.vue'
 import Benefits from '@/components/Benefits.vue'
-import image1 from '@/assets/mockups/guest/dashboard.png'
-import image2 from '@/assets/mockups/guest/home-services-rooms.png'
-import image3 from '@/assets/mockups/guest/services-ordering.png'
-import image4 from '@/assets/mockups/guest/detail-key-activities.png'
+import GuestPhone from '@/components/GuestPhone.vue'
 
 export default {
   name: 'WebApp',
   components: {
+    GuestPhone,
     Advantages,
     Features,
     HowItWorks,
     Benefits,
   },
-  data() {
-    return {
-      image1,
-      image2,
-      image3,
-      image4,
-    }
-  },
   computed: {
-    previewScreens() {
-      // Visible artwork bounds in each PNG, excluding its transparent margins.
-      return [
-        { src: image1, label: this.$t('webApp.preview.screens.0'), viewBox: '46 56 438 914' },
-        { src: image2, label: this.$t('webApp.preview.screens.1'), viewBox: '25 44 974 659' },
-        { src: image3, label: this.$t('webApp.preview.screens.2'), viewBox: '121 49 769 762' },
-        { src: image4, label: this.$t('webApp.preview.screens.3'), viewBox: '25 44 974 659' },
-      ]
-    },
     webAppAdvantages() {
       return [
         {

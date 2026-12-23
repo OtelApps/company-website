@@ -1,5 +1,6 @@
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { startSectionScroll } from './sectionScroll'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -60,7 +61,7 @@ function spreadScreens(group) {
   gsap.set(screens, {
     zIndex: (i) => screens.length - Math.round(Math.abs(i - center)),
   })
-  gsap.from(screens, {
+  gsap[group.dataset.motionDirection === 'collapse' ? 'to' : 'from'](screens, {
     xPercent: (i) => (center - i) * 55,
     yPercent: (i) => Math.abs(i - center) * 3,
     rotation: (i) => (i - center) * (screens.length > 3 ? 4 : 9),
@@ -109,9 +110,13 @@ export function startPageMotion(root) {
     {
       animate: 'screen and (prefers-reduced-motion: no-preference)',
       compact: '(max-width: 767px)',
+      desktop: '(min-width: 64rem)',
     },
     ({ conditions }) => {
       if (!conditions.animate) return
+      const stopScroll = startSectionScroll(root.querySelector('main'), root.nextElementSibling)
+      if (!root.querySelector('[data-motion]')) return stopScroll
+
       for (const screen of root.querySelectorAll('[data-motion="device"], [data-motion="panel"]')) {
         assembleScreen(screen, conditions.compact)
       }
@@ -133,7 +138,10 @@ export function startPageMotion(root) {
       }
       const observer = new ResizeObserver(() => ScrollTrigger.refresh())
       observer.observe(root)
-      return () => observer.disconnect()
+      return () => {
+        stopScroll()
+        observer.disconnect()
+      }
     },
   )
   return () => motion.revert()
