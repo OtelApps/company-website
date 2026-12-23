@@ -18,7 +18,7 @@
           </div>
 
           <!-- Right Section - Placeholder -->
-          <HotelScreens :left="2" :right="6" alt="Small Hotels obrázek" />
+          <HotelScreens data-motion-direction="collapse" left="cleaning" center="stay" right="supplies" />
         </div>
       </div>
     </section>
@@ -31,45 +31,23 @@
     />
 
     <!-- Key Functions Section -->
-    <section class="py-16">
+    <section class="bg-[#f7f7f5] py-10 sm:py-12">
       <div class="max-w-screen-2xl mx-auto page-gutter">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <!-- Left visual placeholder -->
-          <div class="flex items-center justify-center min-w-0">
-            <GuestScreenArtwork :src="image2" alt="Small Hotels obrázek" />
-          </div>
-
-          <!-- Right content: title, subtitle, features -->
-          <div class="min-w-0">
-            <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-              {{ $t('smallHotels.keyFunctions.title') }}
-            </h2>
-            <p class="text-base sm:text-lg text-gray-600 mb-8 max-w-2xl">
-              {{ $t('smallHotels.keyFunctions.desc') }}
-            </p>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-5">
-              <div
-                v-for="(item, index) in keyFunctions"
-                :key="index"
-                class="flex items-start space-x-4"
-              >
-                <div class="w-12 h-12 flex items-start justify-start">
-                  <span class="material-symbols-outlined text-[#f5a623]"
-                    style="font-size: 35px; font-variation-settings: 'opsz' 40;"
-                  >
-                    {{ item.icon }}
-                  </span>
-                </div>
-                <div>
-                  <p class="text-base sm:text-lg text-gray-700">
-                    <span class="font-semibold text-gray-900">{{ item.title }}</span>
-                    <span class="ml-1">{{ item.description }}</span>
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
+        <header class="mx-auto mb-8 max-w-3xl text-center lg:mb-10">
+          <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl xl:text-5xl">
+            {{ $t('smallHotels.keyFunctions.title') }}
+          </h2>
+        </header>
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4 lg:auto-rows-fr">
+          <FeatureCard
+            v-for="(item, index) in keyFunctions"
+            :key="index"
+            :id="`small-hotel-feature-${index}`"
+            :icon="item.icon"
+            :title="item.title.replace(/:\s*$/, '')"
+            :description="$t(`smallHotels.keyFunctions.f${index + 1}.summary`)"
+            :detail="item.description"
+          />
         </div>
       </div>
     </section>
@@ -78,35 +56,26 @@
       :title="$t('smallHotels.howItWorks.title')"
       :subtitle="$t('smallHotels.howItWorks.subtitle')"
       :steps="smallHotelsWork"
-      :image="image3"
-      image-alt="Small Hotels obrázek"
+      :screens="['profile', 'services', 'room']"
     />
   </main>
 </template>
 
 <script>
-import GuestScreenArtwork from '@/components/GuestScreenArtwork.vue'
+import FeatureCard from '@/components/FeatureCard.vue'
 import Advantages from '@/components/Advantages.vue'
 import HowItWorks from '@/components/HowItWorks.vue'
 import HotelScreens from '@/components/HotelScreens.vue'
-import image2 from '@/assets/mockups/guest/home-services-rooms.png'
-import image3 from '@/assets/mockups/guest/showcase-six.png'
 import Benefits from '@/components/Benefits.vue'
 
 export default {
   name: 'SmallHotels',
   components: {
-    GuestScreenArtwork,
+    FeatureCard,
     HotelScreens,
     Advantages,
     HowItWorks,
     Benefits,
-  },
-  data() {
-    return {
-      image2: image2,
-      image3: image3,
-    }
   },
   computed: {
     smallHotelsAdvantages() {

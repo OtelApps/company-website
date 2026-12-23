@@ -4,7 +4,7 @@
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <!-- Left side - Image -->
         <div class="flex justify-center lg:justify-start min-w-0 overflow-hidden">
-          <GuestScreenArtwork :src="imageSrc" :alt="imageAlt" class="w-full h-auto max-h-[min(80vh,720px)] object-contain lg:object-left" />
+          <GuestScreenArtwork :screens="screens" />
         </div>
 
         <!-- Right side - Features -->
@@ -53,13 +53,9 @@ export default {
   name: 'Features',
   components: { GuestScreenArtwork },
   props: {
-    imageSrc: {
-      type: String,
+    screens: {
+      type: Array,
       required: true,
-    },
-    imageAlt: {
-      type: String,
-      default: 'Feature illustration',
     },
     title: {
       type: String,

@@ -481,6 +481,20 @@
       ]
     }
   },
+  "guestScreens": {
+    "home": "Ekran główny",
+    "services": "Usługi hotelowe",
+    "nearby": "Okolica hotelu",
+    "stay": "Mój pobyt",
+    "room": "Szczegóły pokoju",
+    "profile": "Profil gościa",
+    "cleaning": "Sprzątanie pokoju",
+    "supplies": "Artykuły do pokoju",
+    "dining": "Posiłki do pokoju",
+    "wellness": "Wellness i spa",
+    "massage": "Rezerwacja masażu",
+    "settings": "Ustawienia aplikacji"
+  },
   "webApp": {
     "section1": {
       "title": "Aplikacja internetowa dla gości",
@@ -489,13 +503,7 @@
     },
     "preview": {
       "title": "Doświadczenie jak w aplikacji natywnej",
-      "subtitle": "Nowoczesny interfejs mobilny, który goście znają z aplikacji – bez instalacji. Wszystko działa w przeglądarce na telefonie, tablecie i komputerze.",
-      "screens": [
-        "Ekran główny",
-        "Przegląd usług i tipów",
-        "Posiłki do pokoju",
-        "Szczegóły pokoju"
-      ]
+      "subtitle": "Nowoczesny interfejs mobilny, który goście znają z aplikacji – bez instalacji. Wszystko działa w przeglądarce na telefonie, tablecie i komputerze."
     },
     "section2": {
       "title": "Dlaczego aplikacja webowa?",
@@ -782,26 +790,38 @@
       "button": "Umów demo"
     },
     "features": {
-      "title": "Twoje usługi będą dostępne dla gości zawsze i wszędzie.",
-      "desc": "Odkryj kluczowe funkcje i główne zalety, które sprawiają, że Otel Apps jest niezastąpionym partnerem dla hoteli, bez którego nowoczesne funkcjonowanie hoteli jest nieodzowne.",
+      "title": "Usługi hotelowe w jednej aplikacji",
+      "desc": "Wybierz funkcję, aby zobaczyć przykład z życia hotelu.",
+      "stay": "Pobyt i okolica",
+      "orders": "Zamówienia i rezerwacje",
+      "operations": "Obsługa hotelu",
       "hotelDirectoryTitle": "Informacje o hotelu",
-      "hotelDirectoryDesc": "Zapewnij gościom pełny przegląd swojego hotelu, jego udogodnień i dostępnych usług.",
-      "spaBookingTitle": "Wellness i zabiegi",
-      "spaBookingDesc": "Łatwy sposób na zamówienie relaksu. Goście mogą łatwo i bez czekania rezerwować zabiegi.",
-      "mobileOrderingTitle": "Zamawianie mobilne",
-      "mobileOrderingDesc": "Daj gościom możliwość zamawiania jedzenia, napojów i innych produktów z dowolnego miejsca, bezpośrednio ze smartfona.",
-      "taskManagerTitle": "Zarządzanie zadaniami",
-      "taskManagerDesc": "Efektywnie zarządzaj i śledź prośby gości. Zapewnij błyskawiczną obsługę i miej doskonały podgląd każdego zadania.",
-      "restaurantReservationsTitle": "Rezerwacje stolików",
-      "restaurantReservationsDesc": "Umożliw gościom łatwą, szybką rezerwację stolika w hotelowej restauracji lub barze bez konieczności dzwonienia gdziekolwiek.",
-      "cabanaBookingsTitle": "Planer podróży",
-      "cabanaBookingsDesc": "Daj gościom narzędzie do planowania pobytu z poradami dotyczącymi wycieczek i miejsc w okolicy hotelu.",
-      "instantFeedbackTitle": "Natychmiast feedback",
-      "instantFeedbackDesc": "Zachowaj stały podgląd zadowolenia swoich gości. Dzięki natychmiastowym analizom możesz reagować natychmiast i stale podnosić poziom obsługi.",
-      "analyticsInsightsTitle": "Analityka i spostrzeżenia",
-      "analyticsInsightsDesc": "Podejmuj właściwe decyzje w oparciu o rzeczywiste dane. Dzięki zaawansowanej analityce dokładnie zrozumiesz zachowania i preferencje swoich gości.",
-      "andManyMoreTitle": "I wiele więcej",
-      "andManyMoreDesc": "Rezerwacje usług, narzędzia do generowania przychodów, czat na żywo + wirtualny recepcjonista AI, zameldowanie i wymeldowanie online, wirtualna karta do pokoju i wiele więcej..."
+      "hotelDirectoryDesc": "Godziny otwarcia, udogodnienia i usługi w jednym miejscu.",
+      "hotelDirectoryExample": "W drodze na śniadanie gość sprawdza, do której godziny jest serwowane i gdzie jest restauracja.",
+      "digitalStayTitle": "Cyfrowa recepcja",
+      "digitalStayDesc": "Meldowanie i wymeldowanie online, klucz do pokoju i czat.",
+      "digitalStayExample": "Gość pyta na czacie wirtualną recepcję, czy może wymeldować się godzinę później.",
+      "tripPlannerTitle": "Planowanie wycieczek",
+      "tripPlannerDesc": "Atrakcje w okolicy, mapa i własny plan dnia.",
+      "tripPlannerExample": "Gość wybiera park i muzeum, ustala kolejność przystanków i zapisuje plan na jutro.",
+      "mobileOrderingTitle": "Zamówienia mobilne",
+      "mobileOrderingDesc": "Jedzenie i napoje do pokoju lub stolika.",
+      "mobileOrderingExample": "Gość dodaje do kolacji dwie lemoniady i prosi o dostawę bez dzwonienia do drzwi.",
+      "restaurantReservationsTitle": "Rezerwacja stolika",
+      "restaurantReservationsDesc": "Wybór godziny i liczby miejsc w restauracji lub barze.",
+      "restaurantReservationsExample": "Podczas wycieczki rodzina rezerwuje na wieczór stolik dla czterech osób.",
+      "spaBookingTitle": "Wellness i spa",
+      "spaBookingDesc": "Lista zabiegów i rezerwacja terminu.",
+      "spaBookingExample": "Gość wybiera 50-minutowy masaż klasyczny i rezerwuje termin po obiedzie.",
+      "taskManagerTitle": "Prośby gości",
+      "taskManagerDesc": "Przydzielanie zadań i śledzenie ich realizacji.",
+      "taskManagerExample": "Gość prosi o dwa ręczniki. Personel dostarcza je do pokoju i oznacza zadanie jako wykonane.",
+      "instantFeedbackTitle": "Opinie gości",
+      "instantFeedbackDesc": "Uwagi od gości jeszcze w trakcie pobytu.",
+      "instantFeedbackExample": "Gość zgłasza hałas na korytarzu. Recepcja może zareagować jeszcze tego samego wieczoru.",
+      "analyticsInsightsTitle": "Statystyki usług",
+      "analyticsInsightsDesc": "Popyt i przychody w podziale na usługi.",
+      "analyticsInsightsExample": "Kierownik porównuje zainteresowanie masażami i sauną, a następnie dostosowuje ofertę spa."
     },
     "accessMethods": {
       "title": "Nowoczesny i zrozumiały dostęp dla każdego gościa",
@@ -1042,34 +1062,42 @@
       "desc": "Kompleksowy zestaw narzędzi do efektywnego zarządzania hotelem. Zdobądź system, który zajmie się codzienną obsługą i poświęć swój cenny czas na to, co czyni Twój hotel naprawdę wyjątkowym – osobistą opiekę nad gośćmi.",
       "f1": {
         "title": "Dostęp do chmury:",
+        "summary": "Zarządzanie hotelem z dowolnego miejsca.",
         "desc": "Zarządzaj swoim hotelem z dowolnego miejsca i o każdej porze. Dzięki rozwiązaniu chmurowemu masz wszystkie dane i kontrolę nad działaniem przez cały czas."
       },
       "f2": {
         "title": "Rezerwacje bezpośrednie:",
+        "summary": "Więcej rezerwacji bezpośrednich i usług dodatkowych.",
         "desc": "Zyskaj więcej zamówień bezpośrednio i zwiększ zyski dzięki zintegrowanej sprzedaży dodatkowych usług już w momencie rezerwacji."
       },
       "f3": {
         "title": "Inteligentne zarządzanie rezerwacjami:",
+        "summary": "Rezerwacje i obłożenie w jednym miejscu.",
         "desc": "Przejrzysta oś czasu, łatwe przydzielanie pokoi i natychmiastowy podgląd całkowitego obłożenia. Wszystko intuicyjnie w jednym miejscu."
       },
       "f4": {
         "title": "Rozwiązania samoobsługowe:",
+        "summary": "Mobilne zameldowanie i kioski samoobsługowe.",
         "desc": "Zapewnij gościom wygodę dzięki mobilnej meldunkowej i kioskom samoobsługowym. Szybka meldunkowa bez kolejek i zbędnego czekania."
       },
       "f5": {
         "title": "Inteligentne zarządzanie cenami i sprzedażą:",
+        "summary": "Ceny reagujące na popyt.",
         "desc": "Elastyczne zarządzanie cenami i automatyczna reakcja na popyt."
       },
       "f6": {
         "title": "Zintegrowane i bezpieczne płatności:",
+        "summary": "Proste i bezpieczne płatności.",
         "desc": "Proste i bezpieczne transakcje."
       },
       "f7": {
         "title": "Efektywne zarządzanie sprzątaniem:",
+        "summary": "Status pokoi i planowanie sprzątania.",
         "desc": "Natychmiastowy status pokoju w czasie rzeczywistym i automatyczne planowanie priorytetowego sprzątania."
       },
       "f8": {
         "title": "Raporty i analizy:",
+        "summary": "Decyzje oparte na danych.",
         "desc": "Podejmuj decyzje w oparciu o rzeczywiste dane."
       }
     },
@@ -1091,6 +1119,7 @@
     }
   },
   "common": {
+    "backToTop": "Wróć na górę",
     "exploreMore": {
       "title": "Odkryj więcej możliwości z Otel Apps",
       "cards": {

@@ -21,7 +21,7 @@
 
           <!-- Right Section - Image -->
           <div class="flex items-center justify-end min-w-0 overflow-hidden">
-            <img data-motion="device" :src="image1" alt="Instant Feedback Obrázek" class="w-full h-auto object-contain">
+            <GuestScreenArtwork :screens="['room', 'home', 'cleaning']" />
           </div>
         </div>
       </div>
@@ -35,8 +35,7 @@
     />
 
     <Features
-      :image-src="image2"
-      :image-alt="'Instant Feedback obrázek'"
+      :screens="['settings', 'profile']"
       :title="$t('instantFeedback.section3.title')"
       :description="$t('instantFeedback.section3.desc')"
       :features="instantFeedbackFeatures"
@@ -46,8 +45,7 @@
       :title="$t('instantFeedback.section4.title')"
       :subtitle="$t('instantFeedback.section4.subtitle')"
       :steps="instantFeedbackWork"
-      :image="image3"
-      image-alt="Instant Feedback obrázek"
+      :screens="['supplies', 'stay']"
     />
 
     <Benefits
@@ -62,9 +60,7 @@
 <script>
 import Advantages from '@/components/Advantages.vue'
 import Features from '@/components/Features.vue'
-import image1 from '@/assets/mockups/guest/showcase-four.png'
-import image2 from '@/assets/mockups/guest/showcase-six.png'
-import image3 from '@/assets/mockups/guest/dashboard.png'
+import GuestScreenArtwork from '@/components/GuestScreenArtwork.vue'
 import HowItWorks from '@/components/HowItWorks.vue'
 import Benefits from '@/components/Benefits.vue'
 import Improvement from '@/components/Improvement.vue'
@@ -72,17 +68,11 @@ import Improvement from '@/components/Improvement.vue'
 export default {
   name: 'InstantFeedback',
   components: {
+    GuestScreenArtwork,
     Advantages,
     Features,
     HowItWorks,
     Benefits
-  },
-  data() {
-    return {
-      image1: image1,
-      image2: image2,
-      image3: image3,
-    }
   },
   computed: {
     instantFeedbackAdvantages() {

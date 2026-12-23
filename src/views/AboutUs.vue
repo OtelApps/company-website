@@ -1,6 +1,6 @@
 <script setup>
 import GuestScreenArtwork from '@/components/GuestScreenArtwork.vue'
-import activities from '@/assets/mockups/guest/detail-key-activities.png'
+import GuestPhone from '@/components/GuestPhone.vue'
 </script>
 
 <template>
@@ -28,11 +28,10 @@ import activities from '@/assets/mockups/guest/detail-key-activities.png'
       </div>
 
       <!-- Left side - Image -->
-      <img
+      <GuestPhone
         data-motion="device"
-        src="../assets/mockups/guest/dashboard.png"
-        alt="Phone with app showcase"
-        class="w-auto max-w-[min(100%,400px)] sm:max-w-[440px] max-h-[min(80vh,720px)] h-auto object-contain lg:object-right basis-1/2"
+        screen="nearby"
+        class="w-[min(75%,36vh,21rem)] shrink-0"
       />
     </section>
 
@@ -40,11 +39,9 @@ import activities from '@/assets/mockups/guest/detail-key-activities.png'
       class="flex flex-col lg:flex-row justify-around items-center gap-8 sm:gap-10 lg:gap-8 mb-24 mt-8 sm:mt-16 lg:mt-24"
     >
       <!-- Right side - Image -->
-      <img
-        data-motion="panel"
-        src="../assets/mockups/guest/showcase-four.png"
-        alt="Phone with app showcase"
-        class="w-full min-w-0 h-auto object-contain basis-1/2"
+      <GuestScreenArtwork
+        :screens="['cleaning', 'home', 'wellness']"
+        class="lg:basis-1/2"
       />
 
       <!-- Left side - Text -->
@@ -99,9 +96,8 @@ import activities from '@/assets/mockups/guest/detail-key-activities.png'
 
       <!-- Left side - Image -->
       <GuestScreenArtwork
-        :src="activities"
-        alt="Phone with app showcase"
-        class="w-full min-w-0 h-auto object-contain basis-1/2"
+        :screens="['profile', 'massage']"
+        class="lg:basis-1/2"
       />
     </section>
 

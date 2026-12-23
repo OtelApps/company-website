@@ -1,141 +1,91 @@
 <script setup>
 import GuestScreenArtwork from '@/components/GuestScreenArtwork.vue'
-import guestScreens from '@/assets/mockups/guest/showcase-six.png'
+import HotelScreens from '@/components/HotelScreens.vue'
+import FeatureCard from '@/components/FeatureCard.vue'
+
+const featureGroups = [
+  {
+    title: 'stay',
+    items: [
+      ['hotelDirectory', 'apartment'],
+      ['digitalStay', 'vpn_key'],
+      ['tripPlanner', 'map'],
+    ],
+  },
+  {
+    title: 'orders',
+    items: [
+      ['mobileOrdering', 'room_service'],
+      ['restaurantReservations', 'table_restaurant'],
+      ['spaBooking', 'spa'],
+    ],
+  },
+  {
+    title: 'operations',
+    items: [
+      ['taskManager', 'task'],
+      ['instantFeedback', 'rate_review'],
+      ['analyticsInsights', 'analytics'],
+    ],
+  },
+]
+
 </script>
 
 <template>
   <main>
     <!-- Hero -->
     <section class="max-w-screen-2xl mx-auto page-gutter py-8 sm:py-12 lg:py-16">
-      <div class="max-w-4xl">
-        <section class="space-y-6">
-          <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+      <div class="grid items-center gap-8 lg:grid-cols-[1fr_min(40%,65svh,36rem)] lg:gap-12">
+        <div class="min-w-0 max-w-4xl space-y-6">
+          <h1 class="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-bold text-gray-900 leading-tight">
             {{ $t('guestApp.hero.title') }}
           </h1>
-          <p class=" text-base sm:text-lg text-gray-700 leading-relaxed">
+          <p class="text-base sm:text-lg text-gray-700 leading-relaxed">
             {{ $t('guestApp.hero.desc') }}
           </p>
           <router-link
             to="/Contact#contact-form"
             class="inline-block text-center w-full sm:w-auto mx-auto sm:mx-0 bg-white text-black border border-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold cursor-pointer"
           >
-          {{ $t('guestApp.hero.button') }}
+            {{ $t('guestApp.hero.button') }}
           </router-link>
-        </section>
+        </div>
+        <HotelScreens data-motion="panel" left="wellness" center="home" right="stay" />
       </div>
     </section>
 
     <!-- Features -->
-    <section class="py-16 bg-[#f4f4f4]">
-      <div class="max-w-screen-2xl mx-auto page-gutter">
-        <header class="text-center mb-12">
-          <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+    <section class="guest-features bg-[#f7f7f5] py-10 sm:py-12" aria-labelledby="guest-features-title">
+      <div class="mx-auto max-w-screen-2xl page-gutter">
+        <header class="mx-auto mb-8 max-w-3xl text-center lg:mb-10">
+          <h2
+            id="guest-features-title"
+            class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl xl:text-5xl"
+          >
             {{ $t('guestApp.features.title') }}
           </h2>
-          <p class="text-base sm:text-lg text-gray-700 max-w-3xl mx-auto">
-            {{ $t('guestApp.features.desc') }}
-          </p>
+          <p class="mt-3 text-base text-gray-600 sm:text-lg">{{ $t('guestApp.features.desc') }}</p>
         </header>
 
-        <div data-motion="cards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Hotel Directory -->
-          <article class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-            <div class="w-12 h-12 bg-[#f5a623] rounded-lg flex items-center justify-center mb-4">
-              <span class="material-symbols-outlined text-white">info</span>
+        <div class="mx-auto grid max-w-2xl gap-7 lg:max-w-none lg:grid-cols-3 lg:gap-5 xl:gap-6">
+          <div v-for="group in featureGroups" :key="group.title" class="flex min-w-0 flex-col">
+            <h3 class="mb-3 flex items-center gap-3 text-lg font-bold text-gray-900">
+              <span class="h-5 w-1 rounded-full bg-[#f5a623]" aria-hidden="true"></span>
+              {{ $t(`guestApp.features.${group.title}`) }}
+            </h3>
+            <div class="grid flex-1 gap-3 lg:auto-rows-fr">
+              <FeatureCard
+                v-for="[key, icon] in group.items"
+                :key="key"
+                :id="`feature-${key}`"
+                :icon="icon"
+                :title="$t(`guestApp.features.${key}Title`)"
+                :description="$t(`guestApp.features.${key}Desc`)"
+                :detail="$t(`guestApp.features.${key}Example`)"
+              />
             </div>
-            <h3 class="text-base sm:text-lg font-semibold text-gray-900 mb-2">{{ $t('guestApp.features.hotelDirectoryTitle') }}</h3>
-            <p class="text-sm sm:text-base text-gray-600">
-              {{ $t('guestApp.features.hotelDirectoryDesc') }}
-            </p>
-          </article>
-
-          <!-- Spa Booking -->
-          <article class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-            <div class="w-12 h-12 bg-[#f5a623] rounded-lg flex items-center justify-center mb-4">
-              <span class="material-symbols-outlined text-white">menstrual_health</span>
-            </div>
-            <h3 class="text-base sm:text-lg font-semibold text-gray-900 mb-2">{{ $t('guestApp.features.spaBookingTitle') }}</h3>
-            <p class="text-sm sm:text-base text-gray-600">
-              {{ $t('guestApp.features.spaBookingDesc') }}
-            </p>
-          </article>
-
-          <!-- Mobile Ordering -->
-          <article class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-            <div class="w-12 h-12 bg-[#f5a623] rounded-lg flex items-center justify-center mb-4">
-              <span class="material-symbols-outlined text-white">mobile_2</span>
-            </div>
-            <h3 class="text-base sm:text-lg font-semibold text-gray-900 mb-2">{{ $t('guestApp.features.mobileOrderingTitle') }}</h3>
-            <p class="text-sm sm:text-base text-gray-6000">
-              {{ $t('guestApp.features.mobileOrderingDesc') }}
-            </p>
-          </article>
-
-          <!-- Task Manager -->
-          <article class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-            <div class="w-12 h-12 bg-[#f5a623] rounded-lg flex items-center justify-center mb-4">
-              <span class="material-symbols-outlined text-white">task</span>
-            </div>
-            <h3 class="text-base sm:text-lg font-semibold text-gray-900 mb-2">{{ $t('guestApp.features.taskManagerTitle') }}</h3>
-            <p class="text-sm sm:text-base text-gray-600">
-              {{ $t('guestApp.features.taskManagerDesc') }}
-            </p>
-          </article>
-
-          <!-- Restaurant Reservations -->
-          <article class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-            <div class="w-12 h-12 bg-[#f5a623] rounded-lg flex items-center justify-center mb-4">
-              <span class="material-symbols-outlined text-white">table_restaurant</span>
-            </div>
-            <h3 class="text-base sm:text-lg font-semibold text-gray-900 mb-2">{{ $t('guestApp.features.restaurantReservationsTitle') }}</h3>
-            <p class="text-sm sm:text-base text-gray-600">
-              {{ $t('guestApp.features.restaurantReservationsDesc') }}
-            </p>
-          </article>
-
-          <!-- Cabana Bookings -->
-          <article class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-            <div class="w-12 h-12 bg-[#f5a623] rounded-lg flex items-center justify-center mb-4">
-              <span class="material-symbols-outlined text-white">trip</span>
-            </div>
-            <h3 class="text-base sm:text-lg font-semibold text-gray-900 mb-2">{{ $t('guestApp.features.cabanaBookingsTitle') }}</h3>
-            <p class="text-sm sm:text-base text-gray-600">
-              {{ $t('guestApp.features.cabanaBookingsDesc') }}
-            </p>
-          </article>
-
-          <!-- Instant Feedback -->
-          <article class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-            <div class="w-12 h-12 bg-[#f5a623] rounded-lg flex items-center justify-center mb-4">
-              <span class="material-symbols-outlined text-white">feedback</span>
-            </div>
-            <h3 class="text-base sm:text-lg font-semibold text-gray-900 mb-2">{{ $t('guestApp.features.instantFeedbackTitle') }}</h3>
-            <p class="text-sm sm:text-base text-gray-600">
-              {{ $t('guestApp.features.instantFeedbackDesc') }}
-            </p>
-          </article>
-
-          <!-- Analytics & Insights -->
-          <article class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-            <div class="w-12 h-12 bg-[#f5a623] rounded-lg flex items-center justify-center mb-4">
-              <span class="material-symbols-outlined text-white">analytics</span>
-            </div>
-            <h3 class="text-base sm:text-lg font-semibold text-gray-900 mb-2">{{ $t('guestApp.features.analyticsInsightsTitle') }}</h3>
-            <p class="text-sm sm:text-base text-gray-600">
-              {{ $t('guestApp.features.analyticsInsightsDesc') }}
-            </p>
-          </article>
-
-          <!-- And Many More -->
-          <article class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-            <div class="w-12 h-12 bg-[#f5a623] rounded-lg flex items-center justify-center mb-4">
-              <span class="material-symbols-outlined text-white">more_horiz</span>
-            </div>
-            <h3 class="text-base sm:text-lg font-semibold text-gray-900 mb-2">{{ $t('guestApp.features.andManyMoreTitle') }}</h3>
-            <p class="text-sm sm:text-base text-gray-600">
-              {{ $t('guestApp.features.andManyMoreDesc') }}
-            </p>
-          </article>
+          </div>
         </div>
       </div>
     </section>
@@ -298,7 +248,7 @@ import guestScreens from '@/assets/mockups/guest/showcase-six.png'
 
           <!-- Right Section - Image -->
           <figure class="flex items-center justify-center">
-            <GuestScreenArtwork :src="guestScreens" alt="Guest app page image" />
+            <GuestScreenArtwork :screens="['nearby', 'services', 'supplies']" />
           </figure>
         </div>
       </div>

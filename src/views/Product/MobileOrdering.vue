@@ -21,7 +21,7 @@
 
           <!-- Right Section - Image -->
           <div class="flex items-center justify-center lg:justify-end min-w-0 overflow-hidden">
-            <GuestScreenArtwork :src="image1" alt="Mobile Ordering obrázek" />
+            <GuestScreenArtwork :screens="['services', 'dining']" />
           </div>
         </div>
       </div>
@@ -35,8 +35,7 @@
     />
 
     <Features
-      :image-src="image2"
-      :image-alt="'Mobile Ordering obrázek'"
+      :screens="['supplies', 'cleaning']"
       :title="$t('mobileOrdering.section3.title')"
       :description="$t('mobileOrdering.section3.desc')"
       :features="mobileOrderingFeatures"
@@ -46,15 +45,13 @@
       :title="$t('mobileOrdering.section4.title')"
       :subtitle="$t('mobileOrdering.section4.subtitle')"
       :steps="mobileOrderingWork"
-      :image="image3"
-      image-alt="Mobile Ordering obrázek"
+      :screens="['wellness', 'massage']"
     />
 
-    <Benefits
+    <Advantages
       :title="$t('mobileOrdering.section5.title')"
-      :items="mobileOrderingBenefits"
-      :rows="2"
-      :columns="3"
+      subtitle=""
+      :features="mobileOrderingBenefits"
     />
   </main>
 </template>
@@ -63,11 +60,7 @@
 import GuestScreenArtwork from '@/components/GuestScreenArtwork.vue'
 import Advantages from '@/components/Advantages.vue'
 import Features from '@/components/Features.vue'
-import image1 from '@/assets/mockups/guest/services-ordering.png'
-import image2 from '@/assets/mockups/guest/menu-home.png'
-import image3 from '@/assets/mockups/guest/showcase-four.png'
 import HowItWorks from '@/components/HowItWorks.vue'
-import Benefits from '@/components/Benefits.vue'
 import Improvement from '@/components/Improvement.vue'
 
 export default {
@@ -77,15 +70,7 @@ export default {
     Advantages,
     Features,
     HowItWorks,
-    Benefits,
     Improvement,
-  },
-  data() {
-    return {
-      image1: image1,
-      image2: image2,
-      image3: image3,
-    }
   },
   computed: {
     mobileOrderingAdvantages() {

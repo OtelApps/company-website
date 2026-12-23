@@ -32,7 +32,7 @@
         <!-- Pravá strana - obrázek -->
         <div class="flex justify-center lg:justify-end min-w-0 overflow-hidden">
           <div class="relative w-full">
-            <GuestScreenArtwork :src="image" :alt="imageAlt" class="w-full h-auto max-h-[min(80vh,720px)] object-contain lg:object-right lg:ml-auto" />
+            <GuestScreenArtwork :screens="screens" />
           </div>
         </div>
       </div>
@@ -62,13 +62,9 @@ export default {
         return steps.every((step) => step.title && step.description)
       },
     },
-    image: {
-      type: String,
+    screens: {
+      type: Array,
       required: true,
-    },
-    imageAlt: {
-      type: String,
-      default: 'How it works illustration',
     },
     backgroundColor: {
       type: String,

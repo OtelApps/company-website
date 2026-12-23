@@ -24,11 +24,7 @@
             data-motion="panel"
             class="relative mx-auto aspect-[6/5] w-full max-w-[min(80svh,40rem)]"
           >
-            <img
-              :src="image1"
-              alt="Analytics & Insights Obrázek"
-              class="absolute w-[43%] left-0"
-            >
+            <GuestPhone screen="dining" class="absolute left-[2%] top-[3%] w-[39%]" />
             <img
               data-motion-layer="chart"
               src="../../assets/home/analytics.png"
@@ -48,8 +44,7 @@
     />
 
     <Features
-      :image-src="image2"
-      :image-alt="'Analytics & Insights Obrázek'"
+      :screens="['wellness', 'supplies', 'massage']"
       :title="$t('analyticsInsights.section3.title')"
       :description="$t('analyticsInsights.section3.desc')"
       :features="analyticsInsightsFeatures"
@@ -59,15 +54,13 @@
       :title="$t('analyticsInsights.section4.title')"
       :subtitle="$t('analyticsInsights.section4.subtitle')"
       :steps="analyticsInsightsWork"
-      :image="image3"
-      image-alt="Analytics & Insights Obrázek"
+      :screens="['room', 'nearby']"
     />
 
-    <Benefits
+    <Advantages
       :title="$t('analyticsInsights.section5.title')"
-      :items="analyticsInsightsBenefits"
-      :rows="2"
-      :columns="3"
+      subtitle=""
+      :features="analyticsInsightsBenefits"
     />
   </main>
 </template>
@@ -75,26 +68,16 @@
 <script>
 import Advantages from '@/components/Advantages.vue'
 import Features from '@/components/Features.vue'
-import image1 from '@/assets/mockups/guest/dashboard.png'
-import image2 from '@/assets/mockups/guest/showcase-four.png'
-import image3 from '@/assets/mockups/guest/showcase-six.png'
+import GuestPhone from '@/components/GuestPhone.vue'
 import HowItWorks from '@/components/HowItWorks.vue'
-import Benefits from '@/components/Benefits.vue'
 
 export default {
   name: 'AnalyticsInsights',
   components: {
+    GuestPhone,
     Advantages,
     Features,
     HowItWorks,
-    Benefits,
-  },
-  data() {
-    return {
-      image1: image1,
-      image2: image2,
-      image3: image3,
-    }
   },
   computed: {
     analyticsInsightsAdvantages() {

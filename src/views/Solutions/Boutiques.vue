@@ -20,7 +20,7 @@
           </div>
 
           <!-- Right Section - Image -->
-          <HotelScreens :left="3" :right="4" alt="Boutigues obrázek" />
+          <HotelScreens left="massage" center="wellness" right="stay" />
         </div>
       </div>
     </section>
@@ -65,7 +65,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <!-- Left visual placeholder -->
           <div class="flex items-center justify-center min-w-0">
-            <GuestScreenArtwork :src="image2" alt="Boutigues obrázek" />
+            <GuestScreenArtwork :screens="['room', 'dining']" />
           </div>
 
           <!-- Right content: title, subtitle, features -->
@@ -108,8 +108,7 @@
       :title="$t('boutiques.howItWorks.title')"
       :subtitle="$t('boutiques.howItWorks.subtitle')"
       :steps="boutiquesWork"
-      :image="image3"
-      image-alt="Boutigues obrázek"
+      :screens="['profile', 'home', 'settings']"
     />
 
     <Benefits
@@ -125,8 +124,6 @@
 import GuestScreenArtwork from '@/components/GuestScreenArtwork.vue'
 import HowItWorks from '@/components/HowItWorks.vue'
 import HotelScreens from '@/components/HotelScreens.vue'
-import image2 from '@/assets/mockups/guest/home-services-rooms.png'
-import image3 from '@/assets/mockups/guest/showcase-six.png'
 import Benefits from '@/components/Benefits.vue'
 
 export default {
@@ -136,12 +133,6 @@ export default {
     HotelScreens,
     HowItWorks,
     Benefits,
-  },
-  data() {
-    return {
-      image2: image2,
-      image3: image3,
-    }
   },
   computed: {
     boutiquesFeatures() {
